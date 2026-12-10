@@ -1,0 +1,84 @@
+{
+  "id": "capes-2026-epreuve2",
+  "titre": "CAPES Externe (Bac+3) - Session 2026 - Épreuve 2",
+  "exercices": [
+    {
+      "id": "ex1",
+      "titre": "Exercice 1 : Analyse de copies d'élèves",
+      "contexte": "Dans cet exercice, on examine des extraits de copies d'élèves de lycée afin d'identifier les erreurs de raisonnement et de proposer une rédaction rigoureuse.",
+      "questions": [
+        {
+          "id": "q1",
+          "enonce": "Un élève écrit : « Pour résoudre $x^3 + x^2 + x + 1 = 0$ dans $\\mathbb{R}$, je factorise par $x$ : $x(x^2 + x + 1) = -1$, donc $x = -1$ ou $x^2 + x + 1 = -1$. » Identifier l'erreur et reconstituer la résolution correcte.",
+          "indice": "La règle du produit nul ($AB = 0 \\iff A = 0 \\text{ ou } B = 0$) ne s'applique pas à $AB = -1$. Chercher plutôt une factorisation par $(x+1)$.",
+          "etapes_ordonnees": [
+            "L'élève applique abusivement la règle du produit nul à une équation de la forme $A \\cdot B = -1$ (alors qu'elle n'est valable que pour $A \\cdot B = 0$).",
+            "Pour résoudre correctement, on regroupe les termes deux à deux : $x^3 + x^2 + x + 1 = x^2(x + 1) + 1(x + 1)$.",
+            "On factorise par $(x + 1)$ : l'équation équivaut à $(x + 1)(x^2 + 1) = 0$.",
+            "Par intégrité de $\\mathbb{R}$, $x + 1 = 0$ ou $x^2 + 1 = 0$. Comme $x^2 + 1 \\ge 1 > 0$ pour tout $x \\in \\mathbb{R}$, l'unique solution réelle est $x = -1$."
+          ],
+          "intrus": [
+            "L'erreur vient du fait que $x = 0$ est aussi solution de l'équation de départ.",
+            "L'équation $x^2 + x + 1 = -1$ admet deux solutions réelles distinctes que l'élève a oublié de calculer."
+          ],
+          "correction_complete": "**Analyse de l'erreur :** L'élève utilise une « règle du produit égal à $-1$ » qui est fausse (par exemple, $2 \\times (-\\frac{1}{2}) = -1$ sans qu'aucun facteur ne vaille $-1$).\n\n**Résolution correcte dans $\\mathbb{R}$ :**\n$$x^3 + x^2 + x + 1 = x^2(x + 1) + (x + 1) = (x + 1)(x^2 + 1)$$\nL'équation devient $(x + 1)(x^2 + 1) = 0$. Comme $x^2 + 1 > 0$ pour tout $x \\in \\mathbb{R}$, on obtient :\n$$x + 1 = 0 \\iff x = -1$$\nAinsi, $S = \\{-1\\}$."
+        },
+        {
+          "id": "q2",
+          "enonce": "Un élève écrit : « Soit $f : \\mathbb{R} \\to \\mathbb{R}$ continue telle que $\\forall x \\in \\mathbb{R},\\ (f(x))^2 = 1$. Alors $f$ est constante égale à $1$ ou à $-1$, car en prenant la racine carrée, $f(x) = \\pm 1$. » Expliquer pourquoi la justification est insuffisante et prouver rigoureusement le résultat.",
+          "indice": "Une fonction prenant les valeurs $1$ et $-1$ pourrait a priori changer de signe ; quel argument topologique/analytique l'en empêche ?",
+          "etapes_ordonnees": [
+            "L'élève montre seulement que $\\forall x \\in \\mathbb{R},\\ f(x) \\in \\{-1, 1\\}$, ce qui n'empêche pas a priori $f$ de valoir $1$ sur une partie de $\\mathbb{R}$ et $-1$ sur le complémentaire.",
+            "Raisonnons par l'absurde en supposant qu'il existe $a, b \\in \\mathbb{R}$ tels que $f(a) = 1$ et $f(b) = -1$.",
+            "Comme $f$ est continue sur $\\mathbb{R}$ et que $0$ est compris entre $-1$ et $1$, le théorème des valeurs intermédiaires assure l'existence de $c$ entre $a$ et $b$ tel que $f(c) = 0$.",
+            "Or $(f(c))^2 = 0 \\neq 1$, ce qui contredit l'hypothèse. Ainsi $f$ est constante sur $\\mathbb{R}$ (égale à $1$ ou à $-1$)."
+          ],
+          "intrus": [
+            "La fonction $f$ étant dérivable par composition, sa dérivée est nulle donc $f$ est constante.",
+            "Le résultat est faux : la fonction signe $\\operatorname{sgn}(x)$ est un contre-exemple continu."
+          ],
+          "correction_complete": "**Critique de la copie :** L'égalité $(f(x))^2 = 1$ implique uniquement $f(x) \\in \\{-1, 1\\}$ *ponctuellement* pour chaque $x$. Sans l'hypothèse de continuité (et de connexité de $\\mathbb{R}$), on pourrait avoir $f(x) = 1$ pour $x \\ge 0$ et $f(x) = -1$ pour $x < 0$.\n\n**Démonstration rigoureuse :**\nSupposons par l'absurde que $f$ ne soit pas constante : il existe $a, b \\in \\mathbb{R}$ avec $f(a) = 1$ et $f(b) = -1$.\nLa fonction $f$ étant continue sur l'intervalle d'extrémités $a$ et $b$, d'après le **théorème des valeurs intermédiaires**, il existe $c$ entre $a$ et $b$ tel que $f(c) = 0$.\nCeci implique $(f(c))^2 = 0 \\neq 1$, contradiction.\nDonc $f$ est constante sur $\\mathbb{R}$, égale à $1$ ou à $-1$."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "titre": "Exercice 2 : Hyperplans et formes linéaires",
+      "contexte": "Soit $E$ un $\\mathbb{K}$-espace vectoriel de dimension finie $n \\ge 1$ ($\\mathbb{K} = \\mathbb{R}$ ou $\\mathbb{C}$). On note $E^* = \\mathcal{L}(E, \\mathbb{K})$ le dual de $E$.",
+      "questions": [
+        {
+          "id": "q3",
+          "enonce": "Démontrer qu'un sous-espace vectoriel $H$ de $E$ est un hyperplan de $E$ (c'est-à-dire $\\dim H = n - 1$) si et seulement s'il existe $\\varphi \\in E^* \\setminus \\{0\\}$ telle que $H = \\ker(\\varphi)$.",
+          "indice": "Pour le sens direct, compléter une base de $H$ en une base de $E$ et définir $\\varphi$ par ses valeurs sur cette base. Pour la réciproque, utiliser le théorème du rang.",
+          "etapes_ordonnees": [
+            "($\\Leftarrow$) Soit $\\varphi \\in E^* \\setminus \\{0\\}$. Comme $\\varphi$ est non nulle et à valeurs dans $\\mathbb{K}$ (de dimension $1$), on a $\\operatorname{im}(\\varphi) = \\mathbb{K}$, donc $\\operatorname{rg}(\\varphi) = 1$.",
+            "D'après le théorème du rang, $\\dim \\ker(\\varphi) = \\dim E - \\operatorname{rg}(\\varphi) = n - 1$, donc $\\ker(\\varphi)$ est bien un hyperplan de $E$.",
+            "($\\Rightarrow$) Réciproquement, si $\\dim H = n - 1$, on choisit une base $(e_1, \\dots, e_{n-1})$ de $H$ que l'on complète en une base $(e_1, \\dots, e_{n-1}, e_n)$ de $E$.",
+            "On définit l'unique forme linéaire $\\varphi \\in E^*$ par $\\varphi(e_i) = 0$ pour $1 \\le i \\le n - 1$ et $\\varphi(e_n) = 1$. Alors $\\varphi \\neq 0$, $H \\subset \\ker(\\varphi)$ et par égalité des dimensions ($n - 1$), $H = \\ker(\\varphi)$."
+          ],
+          "intrus": [
+            "Pour la réciproque, on peut écrire $E = H \\oplus \\ker(\\varphi)$, ce qui prouve que $\\dim H = n - 1$.",
+            "Dans le sens direct, il suffit de poser $\\varphi(x) = \\det(x)$ pour tout $x \\in E$."
+          ],
+          "correction_complete": "**($\\Leftarrow$)** Soit $\\varphi \\in E^* \\setminus \\{0\\}$. L'image $\\operatorname{im}(\\varphi)$ est un sous-espace vectoriel non nul de $\\mathbb{K}$, donc $\\operatorname{im}(\\varphi) = \\mathbb{K}$ et $\\operatorname{rg}(\\varphi) = 1$. Le théorème du rang donne :\n$$\\dim \\ker(\\varphi) = n - 1$$\nAinsi $H = \\ker(\\varphi)$ est un hyperplan de $E$.\n\n**($\\Rightarrow$)** Réciproquement, soit $H$ un hyperplan de $E$. Soit $(e_1, \\dots, e_{n-1})$ une base de $H$, que l'on complète par le théorème de la base incomplète en une base $(e_1, \\dots, e_{n-1}, e_n)$ de $E$.\nOn définit $\\varphi \\in E^*$ en posant $\\varphi(e_i) = 0$ pour $1 \\le i \\le n-1$ et $\\varphi(e_n) = 1$.\nOn a $\\varphi \\neq 0$ (car $\\varphi(e_n) = 1$) et $H = \\operatorname{Vect}(e_1, \\dots, e_{n-1}) \\subset \\ker(\\varphi)$. Comme $\\dim H = n - 1 = \\dim \\ker(\\varphi)$, on conclut $H = \\ker(\\varphi)$."
+        },
+        {
+          "id": "q4",
+          "enonce": "Soient $\\varphi, \\psi \\in E^* \\setminus \\{0\\}$. Démontrer que $\\ker(\\varphi) = \\ker(\\psi)$ si et seulement s'il existe $\\lambda \\in \\mathbb{K}^*$ tel que $\\psi = \\lambda \\varphi$.",
+          "indice": "Pour le sens direct, choisir un vecteur $e_0 \\notin \\ker(\\varphi)$ et décomposer tout $x \\in E$ suivant la somme directe $E = \\ker(\\varphi) \\oplus \\mathbb{K}e_0$.",
+          "etapes_ordonnees": [
+            "($\\Leftarrow$) Si $\\psi = \\lambda \\varphi$ avec $\\lambda \\neq 0$, alors pour tout $x \\in E$, $\\psi(x) = 0 \\iff \\lambda \\varphi(x) = 0 \\iff \\varphi(x) = 0$, donc $\\ker(\\psi) = \\ker(\\varphi)$.",
+            "($\\Rightarrow$) Supposons $\\ker(\\varphi) = \\ker(\\psi) = H$. Comme $\\varphi \\neq 0$, il existe $e_0 \\in E$ tel que $\\varphi(e_0) \\neq 0$.",
+            "Puisque $e_0 \\notin H$ et $\\dim H = n - 1$, on a $E = H \\oplus \\mathbb{K}e_0$. Tout $x \\in E$ s'écrit donc $x = h + \\alpha e_0$ avec $h \\in H$ et $\\alpha \\in \\mathbb{K}$.",
+            "On a alors $\\varphi(x) = \\alpha\\varphi(e_0)$ et $\\psi(x) = \\alpha\\psi(e_0)$, d'où $\\psi(x) = \\lambda \\varphi(x)$ en posant $\\lambda = \\frac{\\psi(e_0)}{\\varphi(e_0)} \\in \\mathbb{K}^*$ (car $e_0 \\notin \\ker(\\psi)$)."
+          ],
+          "intrus": [
+            "Si $\\ker(\\varphi) = \\ker(\\psi)$, alors $\\varphi$ et $\\psi$ ont même matrice dans toute base, donc $\\psi = \\varphi$.",
+            "On applique le théorème de Cauchy-Schwarz aux formes linéaires $\\varphi$ et $\\psi$."
+          ],
+          "correction_complete": "**($\\Leftarrow$)** Si $\\psi = \\lambda\\varphi$ avec $\\lambda \\in \\mathbb{K}^*$, alors $\\psi(x) = 0 \\iff \\varphi(x) = 0$, d'où $\\ker(\\psi) = \\ker(\\varphi)$.\n\n**($\\Rightarrow$)** Supposons $\\ker(\\varphi) = \\ker(\\psi) = H$. Comme $\\varphi \\neq 0$, il existe $e_0 \\in E \\setminus H$, c'est-à-dire $\\varphi(e_0) \\neq 0$ (et donc $\\psi(e_0) \\neq 0$ puisque $H = \\ker(\\psi)$).\n\nComme $H$ est un hyperplan et $e_0 \\notin H$, on a $E = H \\oplus \\mathbb{K}e_0$. Pour tout $x \\in E$, il existe $h \\in H$ et $\\alpha \\in \\mathbb{K}$ tels que $x = h + \\alpha e_0$. Par linéarité :\n$$\\varphi(x) = \\varphi(h) + \\alpha\\varphi(e_0) = \\alpha\\varphi(e_0)$$\n$$\\psi(x) = \\psi(h) + \\alpha\\psi(e_0) = \\alpha\\psi(e_0)$$\nEn posant $\\lambda = \\frac{\\psi(e_0)}{\\varphi(e_0)} \\in \\mathbb{K}^*$, on obtient $\\psi(x) = \\lambda\\varphi(x)$ pour tout $x \\in E$, soit $\\psi = \\lambda\\varphi$."
+        }
+      ]
+    }
+  ]
+}

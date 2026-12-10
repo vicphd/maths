@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="96" y="112" width="320" height="76" rx="20" fill="#ffffff" fill-opacity="0.95" />
+  <rect x="96" y="216" width="240" height="76" rx="20" fill="#e0e7ff" fill-opacity="0.95" />
+  <rect x="96" y="320" width="280" height="76" rx="20" fill="#c7d2fe" fill-opacity="0.95" />
+  <text x="134" y="166" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#4338ca">∀ ε &gt; 0</text>
+  <text x="134" y="270" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#4338ca">∃ N ∈ ℕ</text>
+  <text x="134" y="374" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#4338ca">Q.E.D. ■</text>
+</svg>

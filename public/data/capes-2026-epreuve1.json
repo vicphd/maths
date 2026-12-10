@@ -1,0 +1,83 @@
+{
+  "id": "capes-2026-epreuve1",
+  "titre": "CAPES Externe (Bac+3) - Session 2026 - Épreuve 1",
+  "exercices": [
+    {
+      "id": "ex1",
+      "titre": "Exercice 1 : Vrai / Faux raisonné",
+      "contexte": "Pour chacune des affirmations suivantes, indiquer si elle est vraie ou fausse en justifiant rigoureusement la réponse.",
+      "questions": [
+        {
+          "id": "q1",
+          "enonce": "Affirmation 1 : Pour tout $n \\in \\mathbb{N}^*$, on a $\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{n\\pi}{2}$.",
+          "indice": "Utiliser la relation de linéarisation $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$ ou la $\\pi$-périodicité de $\\sin^2$.",
+          "etapes_ordonnees": [
+            "L'affirmation est VRAIE. On linéarise d'abord l'intégrande : pour tout $x \\in \\mathbb{R}$, $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$.",
+            "Par linéarité de l'intégrale, $\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{1}{2}\\int_0^{n\\pi} 1\\,dx - \\frac{1}{2}\\int_0^{n\\pi} \\cos(2x)\\,dx$.",
+            "On calcule une primitive de $x \\mapsto \\cos(2x)$, soit $x \\mapsto \\frac{\\sin(2x)}{2}$, ce qui donne $\\left[\\frac{\\sin(2x)}{2}\\right]_0^{n\\pi} = \\frac{\\sin(2n\\pi) - \\sin(0)}{2} = 0$.",
+            "Il reste $\\frac{1}{2}[x]_0^{n\\pi} = \\frac{n\\pi}{2}$, ce qui prouve l'égalité pour tout $n \\in \\mathbb{N}^*$."
+          ],
+          "intrus": [
+            "On intègre par parties en posant $u(x) = \\sin(x)$ et $v'(x) = \\sin(x)$, ce qui donne directement $\\int_0^{n\\pi} \\sin^2(x)\\,dx = 0$.",
+            "Comme $\\sin(n\\pi) = 0$, la fonction $\\sin^2$ est impaire et son intégrale sur $[0, n\\pi]$ est nulle."
+          ],
+          "correction_complete": "L'affirmation est **VRAIE**.\n\nPour tout $x \\in \\mathbb{R}$, la formule de duplication $\\cos(2x) = 1 - 2\\sin^2(x)$ donne :\n$$\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$$\n\nEn intégrant sur $[0, n\\pi]$ avec $n \\in \\mathbb{N}^*$ :\n$$\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{1}{2}\\left[x - \\frac{\\sin(2x)}{2}\\right]_0^{n\\pi} = \\frac{1}{2}\\left(n\\pi - \\frac{\\sin(2n\\pi)}{2} - 0\\right) = \\frac{n\\pi}{2}$$\ncar $\\sin(2n\\pi) = 0$ pour tout entier $n$."
+        },
+        {
+          "id": "q2",
+          "enonce": "Affirmation 2 : Pour tout $n \\in \\mathbb{N}^*$, on pose $I_n = \\int_0^1 \\frac{x^n}{1+x^2}\\,dx$. La série $\\sum_{n \\ge 1} I_n$ est convergente.",
+          "indice": "Encadrer $\\frac{x^n}{1+x^2}$ sur $[0, 1]$ et comparer $I_n$ à $\\frac{1}{n+1}$, puis conclure sur la série.",
+          "etapes_ordonnees": [
+            "L'affirmation est FAUSSE. Pour tout $x \\in [0, 1]$, on a $1 \\le 1 + x^2 \\le 2$, donc $\\frac{x^n}{2} \\le \\frac{x^n}{1+x^2}$.",
+            "Par croissance de l'intégrale sur $[0, 1]$, on obtient $I_n \\ge \\frac{1}{2}\\int_0^1 x^n\\,dx = \\frac{1}{2(n+1)}$ pour tout $n \\ge 1$.",
+            "Or la série de terme général $\\frac{1}{2(n+1)}$ est divergente (par comparaison avec la série harmonique $\\sum \\frac{1}{n}$).",
+            "Par le théorème de comparaison pour les séries à termes positifs ($I_n \\ge 0$), la série $\\sum_{n \\ge 1} I_n$ diverge."
+          ],
+          "intrus": [
+            "Comme $\\lim_{n \\to +\\infty} I_n = 0$ par le théorème de convergence dominée, la série $\\sum_{n \\ge 1} I_n$ converge.",
+            "Sur $[0, 1]$, on a $I_n \\le \\int_0^1 x^n\\,dx = \\frac{1}{n+1}$, ce qui suffit pour conclure que la série converge."
+          ],
+          "correction_complete": "L'affirmation est **FAUSSE**.\n\nPour tout $n \\in \\mathbb{N}^*$ et tout $x \\in [0, 1]$, on a $0 \\le x^2 \\le 1$, donc $1 \\le 1 + x^2 \\le 2$. Ainsi :\n$$\\frac{x^n}{2} \\le \\frac{x^n}{1 + x^2}$$\n\nEn intégrant sur $[0, 1]$ :\n$$I_n \\ge \\frac{1}{2}\\int_0^1 x^n\\,dx = \\frac{1}{2(n+1)}$$\n\nLa série harmonique $\\sum_{n \\ge 1} \\frac{1}{n+1}$ étant divergente et les termes étant positifs, le critère de comparaison assure que la série $\\sum_{n \\ge 1} I_n$ est **divergente**."
+        },
+        {
+          "id": "q3",
+          "enonce": "Affirmation 3 : Pour tout entier $n \\ge 2$ et tout entier $a$ premier avec $n$, on a $a^{n-1} \\equiv 1 \\pmod{n}$.",
+          "indice": "Tester l'affirmation sur un entier composé $n$, par exemple $n = 4$ ou $n = 6$, et penser au théorème d'Euler qui fait intervenir $\\varphi(n)$.",
+          "etapes_ordonnees": [
+            "L'affirmation est FAUSSE. Le résultat vrai en général est le théorème d'Euler : $a^{\\varphi(n)} \\equiv 1 \\pmod{n}$ lorsque $\\gcd(a, n) = 1$.",
+            "Pour exhiber un contre-exemple, choisissons $n = 4$ et $a = 3$, qui vérifient bien $\\gcd(3, 4) = 1$.",
+            "On calcule $a^{n-1} = 3^3 = 27$. Or $27 = 6 \\times 4 + 3 \\equiv 3 \\pmod{4}$.",
+            "Comme $3 \\not\\equiv 1 \\pmod{4}$, la congruence $a^{n-1} \\equiv 1 \\pmod{n}$ est en défaut pour $n = 4$ et $a = 3$."
+          ],
+          "intrus": [
+            "L'affirmation est VRAIE d'après le petit théorème de Fermat généralisé à tout anneau $\\mathbb{Z}/n\\mathbb{Z}$."
+          ],
+          "correction_complete": "L'affirmation est **FAUSSE**.\n\nLe petit théorème de Fermat s'applique lorsque $n$ est **premier** (auquel cas $\\varphi(n) = n - 1$). Pour $n$ composé, le théorème d'Euler donne $a^{\\varphi(n)} \\equiv 1 \\pmod{n}$, mais pas nécessairement $a^{n-1} \\equiv 1 \\pmod{n}$.\n\n**Contre-exemple :** Prenons $n = 4$ et $a = 3$. On a $\\gcd(3, 4) = 1$, mais :\n$$3^{4-1} = 3^3 = 27 \\equiv 3 \\not\\equiv 1 \\pmod{4}$$"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "titre": "Exercice 2 : Réduction d'endomorphismes",
+      "contexte": "Soit $E$ un $\\mathbb{R}$-espace vectoriel de dimension finie $d \\ge 1$ et $u \\in \\mathcal{L}(E)$ un endomorphisme de $E$.",
+      "questions": [
+        {
+          "id": "q4",
+          "enonce": "On suppose que $u^2 - 3u + 2\\,\\mathrm{id}_E = 0$. Démontrer que $u$ est diagonalisable.",
+          "indice": "Identifier un polynôme annulateur de $u$ et vérifier s'il est scindé à racines simples sur $\\mathbb{R}$.",
+          "etapes_ordonnees": [
+            "Le polynôme $P(X) = X^2 - 3X + 2$ est un polynôme annulateur de $u$ puisque $P(u) = 0$.",
+            "On factorise $P(X)$ dans $\\mathbb{R}[X]$ : $P(X) = (X - 1)(X - 2)$.",
+            "Le polynôme $P$ est donc scindé sur $\\mathbb{R}$ et ses racines $1$ et $2$ sont simples (distinctes).",
+            "D'après le critère de diagonalisabilité par polynôme annulateur (ou le lemme des noyaux : $E = \\ker(u - \\mathrm{id}_E) \\oplus \\ker(u - 2\\,\\mathrm{id}_E)$), $u$ est diagonalisable."
+          ],
+          "intrus": [
+            "On calcule le polynôme caractéristique $\\chi_u(X) = X^2 - 3X + 2$, ce qui prouve que $\\dim E = 2$.",
+            "Comme $u^2 - 3u + 2\\,\\mathrm{id}_E = 0$, $0$ est valeur propre de $u$."
+          ],
+          "correction_complete": "Considérons le polynôme $P(X) = X^2 - 3X + 2 \\in \\mathbb{R}[X]$. Par hypothèse, $P(u) = u^2 - 3u + 2\\,\\mathrm{id}_E = 0$, donc $P$ est un polynôme annulateur de $u$.\n\nOr $P$ se factorise en :\n$$P(X) = (X - 1)(X - 2)$$\n\nAinsi, $P$ est scindé sur $\\mathbb{R}$ à racines simples ($1 \\neq 2$). Par le lemme des noyaux :\n$$E = \\ker(u - \\mathrm{id}_E) \\oplus \\ker(u - 2\\,\\mathrm{id}_E)$$\nChaque sous-espace propre (éventuellement réduit à $\\{0\\}$ si une des valeurs $1$ ou $2$ n'est pas valeur propre) est en somme directe et leur somme vaut $E$, donc $u$ est **diagonalisable**."
+        }
+      ]
+    }
+  ]
+}
