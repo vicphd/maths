@@ -1,0 +1,823 @@
+{
+  "id": "capes-2026-ebe-mat-2",
+  "titre": "CAPES et CAFEP Concours externe - Session 2026 - Mathématiques (Première épreuve écrite disciplinaire appliquée EBE MAT 2)",
+  "exercices": [
+    {
+      "id": "p1-s1",
+      "titre": "Partie 1 — I. Angles au collège : A. Somme des angles d'un triangle par pliage",
+      "contexte": "Un enseignant propose l'activité présentée dans l'annexe 1.1 pour introduire la propriété de la somme des angles d'un triangle $ABC$ dont les angles $\\hat{B}$ et $\\hat{C}$ sont aigus. On trace $(d)$ la perpendiculaire à $(BC)$ passant par $A$, $H$ le pied de cette hauteur, et on effectue trois pliages selon les droites en pointillés de façon à ramener les trois sommets $A, B, C$ sur le point $H$.",
+      "questions": [
+        {
+          "id": "p1-q1",
+          "enonce": "Quel peut être un intérêt didactique à proposer ce type d'activité aux élèves ?",
+          "indice": "Réfléchir au passage de la manipulation concrète (pliage) à la conjecture visuelle d'un angle plat ($180^\\circ$) avant l'institutionnalisation.",
+          "etapes_ordonnees": [
+            "Cette activité engage les élèves par une manipulation concrète (découpage et pliage), ce qui favorise l'appropriation de la situation et rend l'objectif accessible à tous.",
+            "En ramenant les trois sommets $A, B, C$ autour du point $H$, les trois secteurs angulaires se juxtaposent sans chevauchement pour former visuellement un angle plat de sommet $H$.",
+            "Cette observation permet aux élèves de conjecturer par eux-mêmes que la somme des mesures des angles d'un triangle vaut $180^\\circ$ avant toute démonstration formelle."
+          ],
+          "intrus": [
+            "Le pliage constitue une preuve mathématique rigoureuse valable pour tout triangle, dispensant l'enseignant d'une démonstration déductive au cycle 4."
+          ],
+          "correction_complete": "Proposer cette activité de pliage présente plusieurs intérêts didactiques majeurs au cycle 4 :\n- **Engagement et manipulation concrète :** Le pliage permet une entrée kinesthésique et visuelle dans la notion d'angle (vu comme secteur angulaire), rendant l'activité accessible même aux élèves en difficulté avec l'abstraction.\n- **Émission d'une conjecture par juxtaposition :** En rabattant les sommets $A, B$ et $C$ sur le pied $H$ de la hauteur, les trois angles se juxtaposent autour de $H$ et leurs côtés extrêmes s'alignent le long de la droite $(BC)$.\n- **Sens de la propriété :** L'élève visualise concrètement pourquoi la somme des trois angles équivaut à un angle plat ($180^\\circ$), ce qui donne du sens à la propriété avant son institutionnalisation et sa démonstration."
+        },
+        {
+          "id": "p1-q2a",
+          "enonce": "Rédiger une démonstration de la propriété, qui s'appuie sur l'activité. On pourra utiliser les éléments suivants : $(d')$ la médiatrice du segment $[CH]$ et $M$ le milieu de $[CH]$ ; $(d'')$ la médiatrice du segment $[BH]$ et $N$ le milieu de $[BH]$ ; $I$ l'intersection des droites $(d')$ et $(AC)$, et $J$ l'intersection des droites $(d'')$ et $(AB)$.",
+          "indice": "Utiliser les propriétés des triangles isocèles $IHC$, $JHB$ et $IAJ$ (ou les symétries axiales associées aux pliages) pour exprimer les angles en $H$ en fonction de $\\hat{A}, \\hat{B}, \\hat{C}$.",
+          "etapes_ordonnees": [
+            "La droite $(d')$ est la médiatrice de $[CH]$ et $I \\in (d')$, donc $IC = IH$ : le triangle $IHC$ est isocèle en $I$, d'où $\\widehat{IHC} = \\widehat{ICH} = \\hat{C}$.",
+            "De même, $J$ appartient à la médiatrice $(d'')$ de $[BH]$, donc $JB = JH$ : le triangle $JHB$ est isocèle en $J$, d'où $\\widehat{JHB} = \\widehat{JBH} = \\hat{B}$.",
+            "Le troisième pliage s'effectue selon la médiatrice de $[AH]$ (perpendiculaire à $(AH)$, donc parallèle à $(BC)$), qui passe par les milieux $I$ de $[AC]$ et $J$ de $[AB]$ ; par symétrie axiale d'axe $(IJ)$ (qui conserve les mesures d'angles), on a $\\widehat{IHJ} = \\widehat{IAJ} = \\hat{A}$.",
+            "Les points $B, H, C$ étant alignés dans cet ordre (car $\\hat{B}$ et $\\hat{C}$ sont aigus), l'angle $\\widehat{BHC}$ est plat, donc $\\widehat{JHB} + \\widehat{IHJ} + \\widehat{IHC} = 180^\\circ$, soit $\\hat{B} + \\hat{A} + \\hat{C} = 180^\\circ$."
+          ],
+          "intrus": [
+            "Par le théorème de Thalès appliqué dans le triangle $ABC$, la droite $(IJ)$ est parallèle à $(BC)$, ce qui donne immédiatement $\\hat{A} + \\hat{B} + \\hat{C} = 180^\\circ$."
+          ],
+          "correction_complete": "Les angles $\\hat{B}$ et $\\hat{C}$ étant aigus, le pied $H$ de la hauteur issue de $A$ appartient au segment $[BC]$.\n\n1. **Pliages latéraux :**\n   - La droite $(d')$ est la médiatrice du segment $[CH]$ et $I \\in (d')$. Tout point de la médiatrice d'un segment étant équidistant de ses extrémités, on a $IC = IH$. Le triangle $IHC$ est donc isocèle en $I$, d'où $\\widehat{IHC} = \\widehat{ICH} = \\hat{C}$.\n   - De même, $J$ appartient à la médiatrice $(d'')$ de $[BH]$, donc $JB = JH$. Le triangle $JHB$ est isocèle en $J$, d'où $\\widehat{JHB} = \\widehat{JBH} = \\hat{B}$.\n\n2. **Pliage supérieur :**\n   - La droite $(d')$ est perpendiculaire à $(BC)$, tout comme $(AH)$. Ainsi $(d') \\parallel (AH)$, et comme $(d')$ passe par le milieu $M$ de $[CH]$, elle coupe $[AC]$ en son milieu $I$ (propriété de la droite des milieux). De même, $J$ est le milieu de $[AB]$.\n   - La droite $(IJ)$ est donc la droite des milieux de $ABC$ : elle est parallèle à $(BC)$, donc perpendiculaire à $(AH)$, et passe par le milieu de $[AH]$. La droite $(IJ)$ est ainsi la médiatrice de $[AH]$.\n   - Par la symétrie axiale d'axe $(IJ)$ (qui conserve les angles), l'image de l'angle $\\widehat{JAI}$ est l'angle $\\widehat{JHI}$, donc $\\widehat{IHJ} = \\widehat{IAJ} = \\hat{A}$.\n\n3. **Conclusion :** Les points $B, H, C$ étant alignés dans cet ordre, l'angle $\\widehat{BHC}$ est plat :\n$$\\widehat{JHB} + \\widehat{IHJ} + \\widehat{IHC} = 180^\\circ \\iff \\hat{B} + \\hat{A} + \\hat{C} = 180^\\circ$$"
+        },
+        {
+          "id": "p1-q2b",
+          "enonce": "Proposer une autre démonstration de cette propriété en se référant à l'annexe 1.2.",
+          "indice": "Tracer la parallèle à $(BC)$ passant par $A$ et utiliser les angles alternes-internes (ou correspondants) mentionnés au programme du cycle 4 (annexe 1.2).",
+          "etapes_ordonnees": [
+            "Soit $ABC$ un triangle quelconque. On trace la droite $(d)$ parallèle à $(BC)$ passant par le sommet $A$, et on place deux points $D$ et $E$ sur $(d)$ de part et d'autre de $A$ (avec $D$ du côté de $B$ et $E$ du côté de $C$).",
+            "Les droites $(DE)$ et $(BC)$ étant parallèles et coupées par la sécante $(AB)$, les angles alternes-internes $\\widehat{DAB}$ et $\\widehat{ABC}$ sont égaux.",
+            "De même, les droites parallèles $(DE)$ et $(BC)$ coupées par la sécante $(AC)$ forment deux angles alternes-internes égaux : $\\widehat{EAC} = \\widehat{ACB}$.",
+            "Les points $D, A, E$ étant alignés dans cet ordre, l'angle $\\widehat{DAE}$ est plat ($180^\\circ$), donc $\\widehat{DAB} + \\widehat{BAC} + \\widehat{EAC} = 180^\\circ$, d'où $\\widehat{ABC} + \\widehat{BAC} + \\widehat{ACB} = 180^\\circ$."
+          ],
+          "intrus": [
+            "En inscrivant le triangle $ABC$ dans un cercle, la somme des trois angles inscrits interceptant tout le cercle vaut la moitié de $360^\\circ$, soit $180^\\circ$."
+          ],
+          "correction_complete": "L'annexe 1.2 mentionne la « caractérisation angulaire du parallélisme : angles alternes-internes, angles correspondants ».\n\n**Démonstration :**\nSoit $ABC$ un triangle. Traçons la droite $(xy)$ parallèle à la droite $(BC)$ passant par le point $A$, avec $x$ du même côté de $(AB)$ que $C$ (en fait $x$ du côté opposé à $C$ par rapport à $(AB)$, et $y$ du côté opposé à $B$ par rapport à $(AC)$, de sorte que $x, A, y$ soient alignés dans cet ordre).\n- Les droites $(xy)$ et $(BC)$ sont parallèles et coupées par la sécante $(AB)$. Les angles $\\widehat{xAB}$ et $\\widehat{ABC}$ sont alternes-internes, donc :\n$$\\widehat{xAB} = \\widehat{ABC}$$\n- Les droites $(xy)$ et $(BC)$ sont parallèles et coupées par la sécante $(AC)$. Les angles $\\widehat{yAC}$ et $\\widehat{ACB}$ sont alternes-internes, donc :\n$$\\widehat{yAC} = \\widehat{ACB}$$\n- Enfin, les points $x, A$ et $y$ étant alignés dans cet ordre, l'angle $\\widehat{xAy}$ est plat :\n$$\\widehat{xAB} + \\widehat{BAC} + \\widehat{yAC} = 180^\\circ$$\nEn substituant les égalités d'angles précédentes, on obtient :\n$$\\widehat{ABC} + \\widehat{BAC} + \\widehat{ACB} = 180^\\circ$$"
+        },
+        {
+          "id": "p1-q3",
+          "enonce": "Proposer un énoncé d'exercice de construction d'un triangle, qui amène les élèves à utiliser la propriété de la somme des angles d'un triangle.",
+          "indice": "Donner la longueur d'un côté $[AB]$ et les mesures de l'angle en $A$ et de l'angle opposé en $C$, de sorte que le calcul de $\\hat{B} = 180^\\circ - (\\hat{A} + \\hat{C})$ soit indispensable pour tracer la demi-droite $[Bx)$.",
+          "etapes_ordonnees": [
+            "On choisit de donner la longueur d'un seul côté, par exemple $AB = 7\\text{ cm}$, ainsi que la mesure d'un angle adjacent $\\widehat{BAC} = 40^\\circ$ et de l'angle opposé $\\widehat{ACB} = 65^\\circ$.",
+            "Avec ces seules données, l'élève peut tracer le segment $[AB]$ et la demi-droite $[Ax)$ d'angle $40^\\circ$, mais ne connaît pas l'inclinaison de la demi-droite issue de $B$ ni la position de $C$ sur $[Ax)$.",
+            "Pour achever la construction, l'élève doit mobiliser la propriété de la somme des angles : $\\widehat{ABC} = 180^\\circ - (40^\\circ + 65^\\circ) = 75^\\circ$, puis tracer la demi-droite $[By)$ formant un angle de $75^\\circ$ avec $[BA]$."
+          ],
+          "intrus": [
+            "Construire en vraie grandeur le triangle $ABC$ tel que $AB = 6\\text{ cm}$, $\\widehat{BAC} = 50^\\circ$ et $\\widehat{ABC} = 70^\\circ$."
+          ],
+          "correction_complete": "**Énoncé proposé :**\n« Construire en vraie grandeur un triangle $ABC$ tel que $AB = 7\\text{ cm}$, $\\widehat{BAC} = 40^\\circ$ et $\\widehat{ACB} = 65^\\circ$. Expliquer votre démarche. »\n\n**Analyse didactique :**\nContrairement au cas classique où les deux angles donnés sont adjacents au côté connu $[AB]$, l'élève ne peut pas placer directement le sommet $C$ au rapporteur. Il est contraint de calculer d'abord la mesure du troisième angle :\n$$\\widehat{ABC} = 180^\\circ - (40^\\circ + 65^\\circ) = 75^\\circ$$\npour ensuite tracer la demi-droite issue de $B$ et obtenir $C$ par intersection."
+        }
+      ]
+    },
+    {
+      "id": "p1-s2",
+      "titre": "Partie 1 — I. Angles au collège : B. Figure codée",
+      "contexte": "Un enseignant propose à une classe de quatrième l'exercice figurant en annexe 1.3 (« La figure ci-contre a été tracée à main levée. Quelle est la nature du triangle $KUS$ ? Justifier. »). Sur la figure codée : $KR = RU = UT = TK$, angle droit en $K$, points $K, R, S$ alignés avec $KR = RS$, et $\\widehat{RUS} = 45^\\circ$.",
+      "questions": [
+        {
+          "id": "p1-q4",
+          "enonce": "En s'appuyant sur l'annexe 0, expliquer en quoi les compétences « raisonner » et « communiquer » citées dans l'annexe 1.3 sont mobilisées dans cet exercice.",
+          "indice": "Relier précisément chaque étape du travail de l'élève aux descripteurs officiels de l'annexe 0 (« démontrer : utiliser un raisonnement logique... », « faire le lien entre le langage naturel et le langage algébrique/géométrique, expliquer à l'écrit sa démarche... »).",
+          "etapes_ordonnees": [
+            "**Compétence « Raisonner » :** La figure étant tracée à main levée, l'élève ne peut pas mesurer ; il doit « démontrer : utiliser un raisonnement logique et des règles établies (propriétés, théorèmes, formules) pour parvenir à une conclusion » en enchaînant plusieurs pas déductifs (losange $\\to$ carré $\\to$ angle droit en $R$ $\\to$ nature de $KUS$).",
+            "Il doit également « mobiliser les connaissances nécessaires » (caractérisation du carré, somme des angles ou médiatrice, nature d'un triangle) et « fonder et défendre ses jugements en s'appuyant sur des résultats établis ».",
+            "**Compétence « Communiquer » :** L'élève doit d'abord décoder les symboles graphiques de la figure codée pour les traduire en langage mathématique écrit (« faire le lien entre le langage naturel et le langage mathématique »).",
+            "Il doit ensuite « expliquer à l'écrit sa démarche, son raisonnement » de manière structurée (connecteurs logiques, notations géométriques rigoureuses des segments, droites et angles)."
+          ],
+          "intrus": [
+            "La compétence « Communiquer » est uniquement mobilisée lors de la phase orale de correction au tableau, et non lors de la rédaction écrite individuelle."
+          ],
+          "correction_complete": "En référence aux descripteurs de l'annexe 0 :\n\n1. **Mobilisation de la compétence « Raisonner » :**\n   - La figure étant volontairement tracée à main levée, toute mesure au rapporteur ou à la règle est invalidée. L'élève doit **« démontrer : utiliser un raisonnement logique et des règles établies (propriétés, théorèmes, formules) pour parvenir à une conclusion »**.\n   - La démonstration nécessite un enchaînement déductif à plusieurs étapes (prouver que $KRUT$ est un carré pour obtenir l'angle droit en $R$, puis utiliser $RS = RU$ pour déterminer la nature de $RUS$ et enfin de $KUS$). L'élève doit **« mobiliser les connaissances nécessaires »** et **« fonder et défendre ses jugements en s'appuyant sur des résultats établis »**.\n\n2. **Mobilisation de la compétence « Communiquer » :**\n   - L'élève doit interpréter les codages visuels de la figure pour les formuler par écrit (**« faire le lien entre le langage naturel et le langage mathématique »**).\n   - La consigne « Justifier » impose d'**« expliquer à l'écrit sa démarche, son raisonnement »** de façon claire, structurée (utilisation de connecteurs logiques comme « donc », « comme ») et en respectant les notations géométriques (segments, droites, angles)."
+        },
+        {
+          "id": "p1-q5",
+          "enonce": "Analyser en termes d'erreurs et de réussites la production de l'élève figurant en annexe 1.4.",
+          "indice": "Distinguer la validité du raisonnement déductif et des propriétés géométriques (réussites) des imprécisions de notation ou de justification locale (erreurs/fragilités).",
+          "etapes_ordonnees": [
+            "**Réussites (démarche et raisonnement) :** L'élève décrypte correctement tous les codages, structure une démonstration déductive cohérente en étapes (« Comme... donc... ») et établit rigoureusement que $KRUT$ est un carré puis que $(UR)$ est la médiatrice de $[KS]$.",
+            "**Réussites (mobilisation de la symétrie) :** L'élève a l'idée pertinente d'utiliser la symétrie axiale d'axe $(UR)$ (qui échange $K$ et $S$ tout en laissant $U$ invariant) pour en déduire $KU = US$ et $\\widehat{KUR} = \\widehat{SUR} = 45^\\circ$, concluant justement que $KUS$ est rectangle et isocèle.",
+            "**Erreur de justification :** L'élève affirme sans le démontrer que $\\widehat{KUR} = 45^\\circ$ (alors que c'est $\\widehat{RUS} = 45^\\circ$ qui est donné sur la figure ; il aurait fallu justifier $\\widehat{KUR} = 45^\\circ$ en utilisant que la diagonale $[RU]$ d'un carré est bissectrice de l'angle droit $\\widehat{KUT}$, ou déduire $\\widehat{KUR} = \\widehat{RUS} = 45^\\circ$ par symétrie).",
+            "**Erreurs de notation et de syntaxe :** L'élève confond objets géométriques et notations (« $UR$ est $\\perp$ à $KR$ », « milieu de $KS$ », « médiatrice de $KS$ » sans crochets ni parenthèses), écrit « $KUS = 90^\\circ$ » sans chapeau d'angle et utilise un registre familier (« ça fait que »)."
+          ],
+          "intrus": [
+            "Le raisonnement de l'élève est entièrement faux car le quadrilatère $KRUT$ est seulement un losange et non un carré."
+          ],
+          "correction_complete": "**Réussites :**\n- **Structure déductive :** L'élève a parfaitement compris l'attendu d'une démonstration. Il enchaîne les déductions de manière logique en s'appuyant sur des propriétés mathématiques exactes (4 côtés égaux $\\implies$ losange ; losange avec un angle droit $\\implies$ carré ; milieu et perpendicularité $\\implies$ médiatrice).\n- **Stratégie originale par symétrie :** Plutôt que de passer par les angles de triangles isocèles, il mobilise avec pertinence la symétrie axiale d'axe $(UR)$ pour justifier l'égalité des longueurs $KU = US$ et l'addition des angles.\n- **Conclusion exacte :** Il identifie les deux caractéristiques du triangle $KUS$ (isocèle et rectangle en $U$).\n\n**Erreurs et fragilités :**\n- **Imprécision dans la justification de l'angle :** Sur la figure codée, c'est l'angle $\\widehat{RUS}$ qui vaut $45^\\circ$. L'élève écrit « par symétrie $\\widehat{KUR} = 45^\\circ$ » sans avoir explicitement dit que $K$ et $S$ sont symétriques par rapport à $(UR)$ ni cité que $\\widehat{SUR} = 45^\\circ$ (ou sans avoir justifié $\\widehat{KUR} = 45^\\circ$ par la diagonale du carré $KRUT$).\n- **Erreurs de notations géométriques :** Absence systématique des crochets pour les segments et des parenthèses pour les droites (« $UR$ est $\\perp$ à $KR$ », « milieu de $KS$ », « médiatrice de $KS$ »), et oubli du symbole d'angle sur « $KUS = 45^\\circ + 45^\\circ = 90^\\circ$ ».\n- **Registre de langue :** Emploi répété de la tournure orale « ça fait que » au lieu de connecteurs logiques adaptés (« donc », « par conséquent »)."
+        },
+        {
+          "id": "p1-q6",
+          "enonce": "Énoncer trois propriétés mathématiques requises pour effectuer l'exercice.",
+          "indice": "Lister les propriétés permettant d'identifier le carré $KRUT$, puis d'exploiter les triangles isocèles $KRU$ et $RUS$ (ou la médiatrice).",
+          "etapes_ordonnees": [
+            "**Propriété 1 (nature du quadrilatère) :** Si un quadrilatère a ses quatre côtés de même longueur, alors c'est un losange ; et si un losange possède un angle droit, alors c'est un carré (ou directement : un quadrilatère ayant quatre côtés de même longueur et un angle droit est un carré).",
+            "**Propriété 2 (angles d'un triangle isocèle) :** Dans un triangle isocèle, les angles à la base ont la même mesure (permettant d'obtenir $\\widehat{RKU} = \\widehat{RUK} = 45^\\circ$ dans $KRU$ et $\\widehat{RSU} = \\widehat{RUS} = 45^\\circ$ dans $RUS$).",
+            "**Propriété 3 (somme des angles d'un triangle) :** Dans un triangle, la somme des mesures des trois angles est égale à $180^\\circ$ (permettant de calculer $\\widehat{RKU} = \\frac{180^\\circ - 90^\\circ}{2} = 45^\\circ$ ou $\\widehat{KUS} = 180^\\circ - (45^\\circ + 45^\\circ) = 90^\\circ$)."
+          ],
+          "intrus": [
+            "La réciproque du théorème de Pythagore, qui permet de démontrer que $KS^2 = KU^2 + US^2$."
+          ],
+          "correction_complete": "Trois propriétés mathématiques essentielles pour résoudre cet exercice sont :\n1. **Caractérisation du carré :** Un quadrilatère ayant quatre côtés de même longueur est un losange, et un losange ayant un angle droit est un carré (en particulier, ses côtés consécutifs sont perpendiculaires).\n2. **Propriété angulaire du triangle isocèle :** Si un triangle est isocèle, alors ses deux angles à la base ont la même mesure.\n3. **Somme des angles d'un triangle :** Dans tout triangle, la somme des mesures des trois angles est égale à $180^\\circ$.\n*(On peut également citer la caractérisation d'un triangle rectangle isocèle ou les propriétés de conservation de la symétrie axiale.)*"
+        }
+      ]
+    },
+    {
+      "id": "p1-s3",
+      "titre": "Partie 1 — I. Angles au collège : C. Circonférence terrestre par la méthode d'Ératosthène",
+      "contexte": "Un enseignant propose à une classe de troisième l'exercice figurant en annexe 1.5 : Ératosthène mesure l'ombre ($6,33\\text{ m}$) d'un obélisque vertical de $50\\text{ m}$ à Alexandrie ($A$) au solstice d'été à midi, alors que les rayons éclairent le fond d'un puits vertical à Syène ($S$). La distance entre Syène et Alexandrie est évaluée à $5\\,000$ stades ($1\\text{ stade} = 157,5\\text{ m}$).",
+      "questions": [
+        {
+          "id": "p1-q7",
+          "enonce": "Pour permettre de traiter la question a. de l'exercice, qu'a-t-on implicitement admis dans la modélisation proposée ?",
+          "indice": "Pour utiliser la trigonométrie dans le triangle formé par l'obélisque, son ombre et le rayon solaire, quelle hypothèse géométrique faut-il faire sur l'obélisque et le sol ?",
+          "etapes_ordonnees": [
+            "Pour déterminer la mesure de l'angle $\\hat{a}$ à l'aide de la tangente dans un triangle rectangle, il faut modéliser la situation par un triangle rectangle.",
+            "On admet donc implicitement que l'obélisque est vertical (perpendiculaire au sol horizontal) et que l'ombre est portée sur un sol plan et horizontal, c'est-à-dire que le triangle formé par le sommet de l'obélisque, son pied et l'extrémité de son ombre est rectangle au pied de l'obélisque."
+          ],
+          "intrus": [
+            "On a implicitement admis que la distance entre Syène et Alexandrie est égale à $5\\,000$ stades."
+          ],
+          "correction_complete": "Dans la modélisation proposée pour traiter la question a) (qui nécessite l'usage de la trigonométrie dans le triangle rectangle), on a implicitement admis que :\n- **l'obélisque est parfaitement vertical** (aligné avec un rayon terrestre) et **le sol à Alexandrie est localement plan et horizontal**, de sorte que **l'obélisque est perpendiculaire au sol** (triangle rectangle au pied de l'obélisque) ;\n- on néglige également la courbure de la Terre sur la longueur de l'ombre ($6,33\\text{ m}$), assimilant l'arc d'ombre au segment rectiligne constituant le côté opposé à l'angle $\\hat{a}$."
+        },
+        {
+          "id": "p1-q8",
+          "enonce": "Pour chacune des questions a), b) et c) de cet exercice, identifier un prérequis nécessaire.",
+          "indice": "Associer à chaque question l'outil mathématique du cycle 4 correspondant : trigonométrie, angles alternes-internes, proportionnalité.",
+          "etapes_ordonnees": [
+            "**Question a) :** Connaître et savoir utiliser la trigonométrie dans le triangle rectangle, en particulier la définition de la tangente d'un angle aigu ($\\tan(\\hat{a}) = \\frac{\\text{côté opposé}}{\\text{côté adjacent}} = \\frac{6,33}{50}$) et la fonction $\\arctan$ de la calculatrice.",
+            "**Question b) :** Connaître la propriété des angles alternes-internes formés par deux droites parallèles (les rayons solaires) et une sécante (la droite $(OA)$ passant par le centre de la Terre et l'obélisque) : deux angles alternes-internes sont égaux ($\\hat{b} = \\hat{a}$).",
+            "**Question c) :** Maîtriser la proportionnalité entre l'angle au centre d'un cercle et la longueur de l'arc intercepté (et savoir convertir des unités de longueur : stades en mètres/kilomètres)."
+          ],
+          "intrus": [
+            "Pour la question b), le prérequis nécessaire est le théorème de Thalès appliqué aux rayons solaires."
+          ],
+          "correction_complete": "- **Pour la question a) :** Savoir calculer la mesure d'un angle aigu dans un triangle rectangle à l'aide de la **trigonométrie** (ici la tangente : $\\tan(\\hat{a}) = \\frac{6,33}{50}$, d'où $\\hat{a} \\approx 7,2^\\circ$).\n- **Pour la question b) :** Connaître la **caractérisation angulaire du parallélisme** : si deux droites parallèles (les rayons du Soleil) sont coupées par une sécante (le rayon terrestre $(OA)$ passant par l'obélisque), alors les **angles alternes-internes** qu'elles déterminent sont égaux ($\\hat{b} = \\hat{a} \\approx 7,2^\\circ$).\n- **Pour la question c) :** Maîtriser la **proportionnalité** entre la mesure d'un angle au centre et la longueur de l'arc de cercle qu'il intercepte (un tour complet correspond à un angle de $360^\\circ$), ainsi que le changement d'unités (conversion stades $\\to$ mètres/kilomètres)."
+        },
+        {
+          "id": "p1-q9",
+          "enonce": "En s'appuyant sur l'annexe 1.6, proposer $3$ questions flash qui pourraient être données en amont et qui permettraient de réactiver les prérequis précédemment cités.",
+          "indice": "Concevoir trois courtes questions (une par prérequis) réalisables mentalement ou rapidement en début de séance.",
+          "etapes_ordonnees": [
+            "**Question flash 1 (trigonométrie) :** « Soit $ABC$ un triangle rectangle en $B$ tel que $AB = 10\\text{ cm}$ et $BC = 4\\text{ cm}$. Écrire l'égalité permettant de calculer $\\tan(\\widehat{BAC})$ et donner une valeur approchée de $\\widehat{BAC}$ au dixième de degré près. »",
+            "**Question flash 2 (angles alternes-internes) :** « Sur la figure ci-dessous, les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$. L'un des angles mesure $32^\\circ$. Quelle est la mesure de l'angle alterne-interne marqué d'un point d'interrogation ? Justifier en une phrase. »",
+            "**Question flash 3 (proportionnalité et arc de cercle) :** « Sur un cercle, un angle au centre de $36^\\circ$ intercepte un arc de longueur $4\\text{ cm}$. Quelle est la circonférence totale de ce cercle ? »"
+          ],
+          "intrus": [
+            "Question flash : « Rédiger une démonstration complète du théorème de Pythagore et expliquer comment Ératosthène a mesuré la Terre. »"
+          ],
+          "correction_complete": "Conformément à l'annexe 1.6, les questions flash doivent être courtes (quelques minutes), ciblées sur un automatisme ou une connaissance précise et mobilisables rapidement :\n\n1. **Réactivation de la trigonométrie (prérequis a) :**\n   *Énoncé :* « $EFG$ est un triangle rectangle en $F$ tel que $EF = 10\\text{ cm}$ et $FG = 3\\text{ cm}$. Exprimer $\\tan(\\widehat{FEG})$ puis donner la mesure de l'angle $\\widehat{FEG}$ arrondie au dixième. »\n2. **Réactivation des angles alternes-internes (prérequis b) :**\n   *Énoncé (accompagné d'un schéma rapide) :* « Les droites $(d)$ et $(d')$ sont parallèles. Un angle formé avec la sécante $(\\Delta)$ mesure $15^\\circ$. Donner la mesure de l'angle alterne-interne correspondant et citer la propriété utilisée. »\n3. **Réactivation de la proportionnalité arc/angle au centre (prérequis c) :**\n   *Énoncé :* « Sur un cercle de centre $O$, un angle au centre de $10^\\circ$ intercepte un arc de longueur $2,5\\text{ cm}$. Quel est le périmètre de ce cercle ? »"
+        }
+      ]
+    },
+    {
+      "id": "p1-s4",
+      "titre": "Partie 1 — II. Angles au lycée : A. Fonctions trigonométriques & B. Calcul d'une valeur remarquable",
+      "contexte": "En annexe 1.7 figurent la définition du cosinus dans le triangle rectangle au collège (Mission Indigo 3e) et celle sur le cercle trigonométrique au lycée (Indice Maths 1re). En annexe 1.8 figure un exercice de 1re spécialité sur le calcul de $\\cos\\left(\\frac{\\pi}{6}\\right)$ connaissant $\\sin\\left(\\frac{\\pi}{6}\\right)$.",
+      "questions": [
+        {
+          "id": "p1-q10",
+          "enonce": "Expliquer pourquoi, pour un angle compris entre l'angle nul et l'angle droit, les définitions du cosinus données dans ces manuels au collège et au lycée sont cohérentes entre elles.",
+          "indice": "Appliquer la définition du collège dans le triangle $OAM$ rectangle en $A$ sur le cercle trigonométrique de rayon $OI = OM = 1$.",
+          "etapes_ordonnees": [
+            "Soit $a \\in \\left[0, \\frac{\\pi}{2}\\right]$ la mesure en radians d'un angle compris entre l'angle nul et l'angle droit, et $M$ le point du cercle trigonométrique $\\mathcal{C}$ de centre $O$ associé à $a$.",
+            "Comme le cercle trigonométrique est de rayon $1$, la longueur de l'arc $\\widehat{IM}$ vaut $1 \\times a = a$, ce qui correspond à l'angle géométrique $\\widehat{IOM} = a$ radians.",
+            "Soit $A$ le projeté orthogonal de $M$ sur l'axe des abscisses $(OI)$. Comme $a \\in \\left[0, \\frac{\\pi}{2}\\right]$, $M$ est dans le premier quadrant, donc son abscisse est positive et égale à la longueur $OA$.",
+            "Dans le triangle $OAM$ rectangle en $A$ (pour $a \\in \\left]0, \\frac{\\pi}{2}\\right[$), la définition du collège donne $\\cos(\\widehat{AOM}) = \\frac{\\text{côté adjacent}}{\\text{hypoténuse}} = \\frac{OA}{OM} = \\frac{x_M}{1} = x_M = \\cos(a)$ (et pour $a = 0$ ou $a = \\frac{\\pi}{2}$, on retrouve $1$ et $0$ par passage à la limite)."
+          ],
+          "intrus": [
+            "Les deux définitions sont cohérentes car le cercle trigonométrique a pour rayon $100$, ce qui permet de calculer des pourcentages."
+          ],
+          "correction_complete": "Soit un angle géométrique de mesure $a$ radians compris entre l'angle nul et l'angle droit, c'est-à-dire $a \\in \\left[0, \\frac{\\pi}{2}\\right]$.\nSur le cercle trigonométrique $\\mathcal{C}$ de centre $O$ et de rayon $R = 1$, la longueur de l'arc $\\widehat{IM}$ est égale à $R \\times a = a$. Le point $M$ associé au réel $a$ appartient donc au premier quart de cercle.\n\n- **Cas $a \\in \\left]0, \\frac{\\pi}{2}\\right[$ :** Soit $A$ le projeté orthogonal de $M$ sur $(OI)$. Le triangle $OAM$ est rectangle en $A$, d'hypoténuse $OM = 1$ (rayon du cercle trigonométrique). Comme $M$ est dans le premier quadrant, son abscisse $x_M$ est positive et égale à la longueur $OA$.\nD'après la définition du collège dans le triangle $OAM$ rectangle en $A$ :\n$$\\cos(\\widehat{IOM}) = \\frac{\\text{côté adjacent}}{\\text{hypoténuse}} = \\frac{OA}{OM} = \\frac{x_M}{1} = x_M$$\nce qui coïncide exactement avec la définition du lycée ($\cos(a) = x_M$).\n- **Cas limites :** Pour $a = 0$, $M = I(1, 0)$ donc $\\cos(0) = 1$ ; pour $a = \\frac{\\pi}{2}$, $M = J(0, 1)$ donc $\\cos\\left(\\frac{\\pi}{2}\\right) = 0$, ce qui prolonge continûment les valeurs du triangle rectangle."
+        },
+        {
+          "id": "p1-q11",
+          "enonce": "Donner une définition de la tangente d'un nombre réel en précisant le domaine de définition.",
+          "indice": "Définir $\\tan(x)$ comme le quotient $\\frac{\\sin(x)}{\\cos(x)}$ pour les réels $x$ tels que $\\cos(x) \\ne 0$.",
+          "etapes_ordonnees": [
+            "La fonction cosinus s'annule sur $\\mathbb{R}$ si et seulement si $x \\equiv \\frac{\\pi}{2} \\pmod{\\pi}$, c'est-à-dire pour $x \\in \\left\\{\\frac{\\pi}{2} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$.",
+            "On définit ainsi le domaine de définition $\\mathcal{D}_{\\tan} = \\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$.",
+            "Pour tout nombre réel $x \\in \\mathcal{D}_{\\tan}$, la tangente de $x$, notée $\\tan(x)$, est définie par le rapport $\\tan(x) = \\frac{\\sin(x)}{\\cos(x)}$."
+          ],
+          "intrus": [
+            "La tangente d'un réel $x$ est définie sur $\\mathbb{R}$ tout entier par $\\tan(x) = \\frac{\\cos(x)}{\\sin(x)}$."
+          ],
+          "correction_complete": "**Domaine de définition :**\nLa fonction cosinus s'annule pour les réels de la forme $\\frac{\\pi}{2} + k\\pi$ avec $k \\in \\mathbb{Z}$. Le domaine de définition de la fonction tangente est donc :\n$$\\mathcal{D}_{\\tan} = \\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi \\;\\middle|\\; k \\in \\mathbb{Z}\\right\\}$$\n\n**Définition :**\nPour tout nombre réel $x \\in \\mathcal{D}_{\\tan}$, la tangente du réel $x$, notée $\\tan(x)$, est le nombre réel défini par :\n$$\\tan(x) = \\frac{\\sin(x)}{\\cos(x)}$$\n*(Géométriquement, sur le cercle trigonométrique, $\\tan(x)$ est l'ordonnée du point d'intersection de la droite $(OM)$ avec la tangente au cercle au point $I(1, 0)$.)*"
+        },
+        {
+          "id": "p1-q12",
+          "enonce": "Donner une démonstration de la détermination de la valeur exacte de $\\sin\\left(\\frac{\\pi}{6}\\right)$ telle qu'elle pourrait figurer dans un cahier d'élève.",
+          "indice": "Placer sur le cercle trigonométrique les points $M$ et $M'$ associés à $\\frac{\\pi}{6}$ et $-\\frac{\\pi}{6}$, et montrer que le triangle $OMM'$ est équilatéral.",
+          "etapes_ordonnees": [
+            "Dans un repère orthonormé $(O; I, J)$, considérons le cercle trigonométrique $\\mathcal{C}$ de centre $O$ et de rayon $1$, ainsi que les points $M$ et $M'$ associés respectivement aux réels $\\frac{\\pi}{6}$ et $-\\frac{\\pi}{6}$.",
+            "Par symétrie par rapport à l'axe des abscisses $(OI)$, le point $M'$ a même abscisse $\\cos\\left(\\frac{\\pi}{6}\\right)$ que $M$ et une ordonnée opposée $-\\sin\\left(\\frac{\\pi}{6}\\right)$, de sorte que la distance $MM'$ vaut $2\\sin\\left(\\frac{\\pi}{6}\\right)$.",
+            "De plus, l'angle géométrique $\\widehat{M'OM}$ mesure $\\frac{\\pi}{6} + \\frac{\\pi}{6} = \\frac{\\pi}{3}$ radians ($60^\\circ$).",
+            "Comme $OM = OM' = 1$, le triangle $OMM'$ est isocèle en $O$ avec un angle au sommet de $\\frac{\\pi}{3}$ : il est donc équilatéral, d'où $MM' = OM = 1$, soit $2\\sin\\left(\\frac{\\pi}{6}\\right) = 1$ et $\\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}$."
+          ],
+          "intrus": [
+            "D'après le théorème de Pythagore, $\\sin\\left(\\frac{\\pi}{6}\\right) = \\sqrt{1 - \\cos^2\\left(\\frac{\\pi}{6}\\right)} = \\sqrt{1 - \\frac{3}{4}} = \\frac{1}{2}$."
+          ],
+          "correction_complete": "**Propriété :** $\\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}$.\n\n**Démonstration :**\nDans un repère orthonormé $(O; I, J)$, on considère le cercle trigonométrique $\\mathcal{C}$ de centre $O$ et de rayon $1$.\nSoient $M$ le point de $\\mathcal{C}$ associé au réel $\\frac{\\pi}{6}$ et $M'$ le point de $\\mathcal{C}$ associé au réel $-\\frac{\\pi}{6}$.\n- Les points $M$ et $M'$ sont symétriques par rapport à l'axe des abscisses $(OI)$. Ils ont donc la même abscisse $\\cos\\left(\\frac{\\pi}{6}\\right)$ et des ordonnées opposées : $y_M = \\sin\\left(\\frac{\\pi}{6}\\right) > 0$ et $y_{M'} = -\\sin\\left(\\frac{\\pi}{6}\\right)$.\n- La longueur du segment $[MM']$ est donc :\n$$MM' = y_M - y_{M'} = 2\\sin\\left(\\frac{\\pi}{6}\\right)$$\n- Par ailleurs, dans le triangle $OMM'$, on a $OM = OM' = 1$ (rayons du cercle trigonométrique), donc $OMM'$ est isocèle en $O$. L'angle $\\widehat{M'OM}$ mesure $\\frac{\\pi}{6} + \\frac{\\pi}{6} = \\frac{\\pi}{3}$ radians.\n- Un triangle isocèle ayant un angle de $\\frac{\\pi}{3}$ ($60^\\circ$) est **équilatéral**.\n\nOn en déduit que $MM' = OM = 1$, c'est-à-dire :\n$$2\\sin\\left(\\frac{\\pi}{6}\\right) = 1 \\iff \\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}$$"
+        },
+        {
+          "id": "p1-q13",
+          "enonce": "Proposer une correction de la question 1 de l'annexe 1.8 (« Montrer que pour tout $\\theta \\in \\mathbb{R}$, $\\cos^2(\\theta) + \\sin^2(\\theta) = 1$ »).",
+          "indice": "Exprimer la distance $OM^2$ dans le repère orthonormé $(O, I, J)$ en utilisant les coordonnées $(\\cos(\\theta), \\sin(\\theta))$ du point $M$ du cercle trigonométrique.",
+          "etapes_ordonnees": [
+            "Soit $\\theta \\in \\mathbb{R}$ et $M$ le point du cercle trigonométrique $\\mathcal{C}$ associé au réel $\\theta$.",
+            "Par définition, dans le repère orthonormé $(O, I, J)$, le point $M$ a pour coordonnées $M\\big(\\cos(\\theta) ; \\sin(\\theta)\\big)$.",
+            "Le point $M$ appartenant au cercle $\\mathcal{C}$ de centre $O(0 ; 0)$ et de rayon $1$, on a $OM = 1$, d'où $OM^2 = 1$.",
+            "Or, dans le repère orthonormé $(O, I, J)$, $OM^2 = (x_M - 0)^2 + (y_M - 0)^2 = \\cos^2(\\theta) + \\sin^2(\\theta)$, ce qui donne $\\cos^2(\\theta) + \\sin^2(\\theta) = 1$."
+          ],
+          "intrus": [
+            "Dans le triangle rectangle $OAM$, le théorème de Pythagore donne $\\cos^2(\\theta) + \\sin^2(\\theta) = 1$, mais cette preuve n'est valable que pour $\\theta \\in \\left]0, \\frac{\\pi}{2}\\right[$."
+          ],
+          "correction_complete": "Soit $\\theta$ un nombre réel quelconque et $M$ le point du cercle trigonométrique $\\mathcal{C}$ associé à $\\theta$.\nPar définition du cosinus et du sinus d'un nombre réel, dans le repère orthonormé $(O, I, J)$, les coordonnées du point $M$ sont :\n$$M\\big(\\cos(\\theta) ; \\sin(\\theta)\\big)$$\nComme $M$ appartient au cercle trigonométrique de centre $O(0 ; 0)$ et de rayon $1$, la distance $OM$ vaut $1$, donc $OM^2 = 1$.\nOr, dans un repère orthonormé, la formule de la distance donne :\n$$OM^2 = (x_M - x_O)^2 + (y_M - y_O)^2 = \\cos^2(\\theta) + \\sin^2(\\theta)$$\nOn conclut que pour tout réel $\\theta$ :\n$$\\cos^2(\\theta) + \\sin^2(\\theta) = 1$$"
+        }
+      ]
+    },
+    {
+      "id": "p1-s5",
+      "titre": "Partie 1 — II. Angles au lycée : C. La formule d'Al-Kashi",
+      "contexte": "En annexe 1.9 figure un verbatim d'ouverture de séance en première spécialité accompagné d'une figure ($AB = 6$, cercle de centre $B$ et de rayon $4$, angle $\\widehat{BAC} = 25^\\circ$, le cercle coupant la demi-droite $[AC)$ en deux points $C$ et $D$). En annexe 1.10 figure un exercice visant à démontrer la formule d'Al-Kashi.",
+      "questions": [
+        {
+          "id": "p1-q14a",
+          "enonce": "Pourquoi la figure présentée par l'enseignant en annexe 1.9 permet-elle à l'élève de répondre à la dernière question posée (« Et si l'angle donné n'est pas celui entre les deux longueurs ? ») ?",
+          "indice": "Observer que les deux triangles $ABC$ et $ABD$ partagent les mêmes données ($AB = 6$, $BC = BD = 4$ et $\\widehat{BAC} = \\widehat{BAD} = 25^\\circ$) tout en n'étant pas isométriques.",
+          "etapes_ordonnees": [
+            "Sur la figure, les points $C$ et $D$ appartiennent tous deux au cercle de centre $B$ et de rayon $4$, donc $BC = BD = 4$.",
+            "De plus, les points $A, C, D$ sont alignés dans cet ordre sur la demi-droite formant un angle de $25^\\circ$ avec $[AB]$, donc $\\widehat{BAC} = \\widehat{BAD} = 25^\\circ$.",
+            "Les deux triangles distincts $ABC$ et $ABD$ possèdent exactement les mêmes données (deux côtés de longueurs $6$ et $4$, et l'angle non compris de $25^\\circ$), mais leurs troisièmes côtés $AC$ et $AD$ ont des longueurs différentes.",
+            "L'élève peut donc répondre par la négative : la donnée de deux longueurs et d'un angle non compris entre elles ne suffit pas à déterminer de façon unique la troisième longueur."
+          ],
+          "intrus": [
+            "La figure montre que le triangle $BCD$ est équilatéral, ce qui permet de calculer directement la longueur $CD$."
+          ],
+          "correction_complete": "Sur la figure projetée par l'enseignant :\n- Le segment $[AB]$ mesure $6$.\n- Le cercle de centre $B$ et de rayon $4$ coupe la demi-droite formant un angle de $25^\\circ$ avec $[AB]$ en deux points distincts $C$ et $D$.\n\nOn obtient ainsi **deux triangles non superposables**, $ABC$ et $ABD$, qui partagent pourtant exactement les mêmes trois grandeurs :\n- un côté commun $AB = 6$,\n- un second côté de longueur $BC = BD = 4$ (rayons du cercle),\n- un angle non compris entre ces deux côtés de mesure $\\widehat{BAC} = \\widehat{BAD} = 25^\\circ$.\n\nComme $AC \\ne AD$, ce contre-exemple visuel permet à l'élève de répondre que **la troisième longueur n'est pas déterminée de façon unique** lorsque l'angle connu n'est pas celui compris entre les deux côtés connus."
+        },
+        {
+          "id": "p1-q14b",
+          "enonce": "En quoi ces échanges légitiment-ils l'introduction de la formule d'Al-Kashi ?",
+          "indice": "Montrer comment le dialogue fait émerger le besoin d'un outil algébrique calculatoire pour généraliser Pythagore au cas d'un triangle quelconque dont on connaît deux côtés et l'angle compris.",
+          "etapes_ordonnees": [
+            "Les échanges identifient d'abord la limite du théorème de Pythagore, qui ne permet de calculer le troisième côté que dans le cas particulier d'un triangle rectangle.",
+            "Ils montrent ensuite que lorsque le triangle est quelconque, la donnée de deux longueurs et de l'angle compris entre elles détermine un unique triangle (cas d'égalité des triangles vu au collège) : la troisième longueur est donc théoriquement déterminée.",
+            "Or, sans la formule d'Al-Kashi, l'élève ne dispose que d'une construction géométrique (au compas et au rapporteur) et d'aucune formule de calcul exact.",
+            "La formule d'Al-Kashi apparaît ainsi comme l'outil algébrique nécessaire pour calculer cette troisième longueur à partir des deux autres côtés et de l'angle compris entre eux."
+          ],
+          "intrus": [
+            "Ces échanges légitiment la formule d'Al-Kashi en montrant qu'elle permet de résoudre le cas ambigu où l'angle n'est pas compris entre les deux côtés."
+          ],
+          "correction_complete": "Ce dialogue pédagogique légitime l'introduction de la formule d'Al-Kashi en créant un besoin mathématique précis :\n1. **Dépassement du cadre rectangle :** L'élève rappelle que le théorème de Pythagore résout le problème lorsque l'angle compris est droit ($90^\\circ$).\n2. **Existence et unicité géométrique :** Lorsque le triangle n'est pas rectangle, la connaissance de deux côtés et de l'angle compris entre eux assure l'unicité du triangle à isométrie près (et la figure du cercle élimine le cas ambigu où l'angle n'est pas compris entre les deux côtés).\n3. **Passage de la construction au calcul :** L'élève sait *construire* ce triangle unique, mais ne possède pas de formule pour *calculer* algébriquement la troisième longueur. La formule d'Al-Kashi vient précisément combler ce manque en reliant les trois côtés et un angle dans un triangle quelconque."
+        },
+        {
+          "id": "p1-q15",
+          "enonce": "Montrer que la formule d'Al-Kashi est une généralisation du théorème de Pythagore.",
+          "indice": "Appliquer la formule $b^2 = c^2 + a^2 - 2ac\\cos(\\widehat{ABC})$ dans le cas particulier où le triangle $ABC$ est rectangle en $B$ ($\\widehat{ABC} = \\frac{\\pi}{2}$).",
+          "etapes_ordonnees": [
+            "Dans un triangle $ABC$ quelconque avec $BC = a$, $AC = b$ et $AB = c$, la formule d'Al-Kashi s'écrit $b^2 = c^2 + a^2 - 2ac\\cos(\\widehat{ABC})$.",
+            "Supposons que le triangle $ABC$ soit rectangle en $B$ ; alors l'angle $\\widehat{ABC}$ est droit, soit $\\widehat{ABC} = \\frac{\\pi}{2}$ radians ($90^\\circ$).",
+            "On a alors $\\cos(\\widehat{ABC}) = \\cos\\left(\\frac{\\pi}{2}\\right) = 0$.",
+            "Le terme rectangle $-2ac\\cos(\\widehat{ABC})$ s'annule et la formule devient $b^2 = c^2 + a^2$, soit $AC^2 = AB^2 + BC^2$, qui est l'énoncé du théorème de Pythagore."
+          ],
+          "intrus": [
+            "Lorsque le triangle est rectangle en $B$, on a $\\cos(\\widehat{ABC}) = 1$, ce qui donne $b^2 = (c - a)^2$."
+          ],
+          "correction_complete": "La formule d'Al-Kashi s'applique à **tout** triangle $ABC$ (rectangle ou non) et s'énonce :\n$$AC^2 = AB^2 + BC^2 - 2 \\times AB \\times BC \\times \\cos(\\widehat{ABC})$$\nDans le cas particulier où le triangle $ABC$ est rectangle en $B$, l'angle $\\widehat{ABC}$ mesure $\\frac{\\pi}{2}$ radians ($90^\\circ$). Or $\\cos\\left(\\frac{\\pi}{2}\\right) = 0$.\nEn remplaçant dans la formule d'Al-Kashi, le terme correctif $-2 \\times AB \\times BC \\times \\cos(\\widehat{ABC})$ s'annule, et l'on retrouve :\n$$AC^2 = AB^2 + BC^2$$\nqui est exactement l'égalité du théorème de Pythagore. La formule d'Al-Kashi étend donc le théorème de Pythagore à tous les triangles."
+        },
+        {
+          "id": "p1-q16a",
+          "enonce": "En annexe 1.10 est proposé un exercice visant à démontrer la formule d'Al-Kashi. Donner deux prérequis nécessaires à la résolution de l'exercice.",
+          "indice": "Repérer les outils utilisés aux questions 1, 2 et 3 de l'annexe 1.10 : calcul dans les triangles rectangles $AHB$ et $AHC$, identités remarquables et cosinus d'un angle aigu.",
+          "etapes_ordonnees": [
+            "**Prérequis 1 (géométrie du triangle rectangle) :** Le théorème de Pythagore (utilisé deux fois : dans $AHB$ pour exprimer $c^2 = x^2 + h^2$, puis dans $AHC$ pour exprimer $b^2 = h^2 + HC^2$).",
+            "**Prérequis 2 (trigonométrie dans le triangle rectangle) :** La définition du cosinus d'un angle aigu dans un triangle rectangle ($\\cos(\\widehat{ABC}) = \\frac{HB}{AB} = \\frac{x}{c}$), ainsi que le développement d'une identité remarquable $(a - x)^2 = a^2 - 2ax + x^2$."
+          ],
+          "intrus": [
+            "Le produit scalaire de deux vecteurs et la relation de Chasles sont nécessaires pour traiter la question 2 de l'annexe 1.10."
+          ],
+          "correction_complete": "Pour résoudre l'exercice de l'annexe 1.10, deux prérequis essentiels du cycle 4 sont nécessaires :\n1. **Le théorème de Pythagore** (appliqué successivement dans les triangles rectangles $AHB$ et $AHC$).\n2. **La trigonométrie dans le triangle rectangle**, plus précisément la définition du cosinus d'un angle aigu : $\\cos(\\widehat{ABC}) = \\frac{\\text{côté adjacent}}{\\text{hypoténuse}} = \\frac{HB}{AB}$.\n*(On mobilise également le calcul littéral avec le développement de l'identité remarquable $(a - x)^2 = a^2 - 2ax + x^2$.)*"
+        },
+        {
+          "id": "p1-q16b",
+          "enonce": "Proposer une démonstration dans le cas où l'angle $\\widehat{ABC}$ est obtus.",
+          "indice": "Lorsque $\\widehat{ABC}$ est obtus, le pied $H$ de la hauteur est extérieur à $[BC]$ du côté de $B$, donc $HC = a + x$ et $\\widehat{ABH} = \\pi - \\widehat{ABC}$ avec $\\cos(\\pi - \\theta) = -\\cos(\\theta)$.",
+          "etapes_ordonnees": [
+            "Lorsque l'angle $\\widehat{ABC}$ est obtus, le pied $H$ de la hauteur issue de $A$ appartient à la demi-droite opposée à $[BC)$, donc les points $H, B, C$ sont alignés dans cet ordre et $HC = HB + BC = x + a$.",
+            "Dans les triangles $AHB$ et $AHC$ rectangles en $H$, le théorème de Pythagore donne $c^2 = x^2 + h^2$ et $b^2 = h^2 + (a + x)^2 = h^2 + x^2 + a^2 + 2ax = c^2 + a^2 + 2ax$.",
+            "Dans le triangle $AHB$ rectangle en $H$, l'angle aigu $\\widehat{ABH}$ vérifie $\\cos(\\widehat{ABH}) = \\frac{HB}{AB} = \\frac{x}{c}$, d'où $x = c\\cos(\\widehat{ABH})$.",
+            "Or $\\widehat{ABH} = \\pi - \\widehat{ABC}$, donc $\\cos(\\widehat{ABH}) = -\\cos(\\widehat{ABC})$ et $x = -c\\cos(\\widehat{ABC})$ ; en remplaçant dans $b^2$, on obtient $b^2 = c^2 + a^2 - 2ac\\cos(\\widehat{ABC})$."
+          ],
+          "intrus": [
+            "Lorsque l'angle $\\widehat{ABC}$ est obtus, on a $HC = x - a$ et $\\cos(\\pi - \\widehat{ABC}) = \\cos(\\widehat{ABC})$."
+          ],
+          "correction_complete": "Supposons que l'angle $\\widehat{ABC}$ soit obtus ($\\frac{\\pi}{2} < \\widehat{ABC} < \\pi$).\nAlors le pied $H$ de la hauteur issue de $A$ se situe sur la droite $(BC)$ à l'extérieur du segment $[BC]$, du côté de $B$ : les points $H, B, C$ sont alignés dans cet ordre, donc $HC = HB + BC = x + a$.\n\n1. **Application du théorème de Pythagore :**\n   - Dans $AHB$ rectangle en $H$ : $c^2 = x^2 + h^2$.\n   - Dans $AHC$ rectangle en $H$ :\n$$b^2 = h^2 + HC^2 = h^2 + (a + x)^2 = h^2 + a^2 + 2ax + x^2 = c^2 + a^2 + 2ax$$\n\n2. **Expression trigonométrique de $x$ :**\n   - Dans le triangle $AHB$ rectangle en $H$, l'angle $\\widehat{ABH}$ est aigu et vérifie $\\cos(\\widehat{ABH}) = \\frac{HB}{AB} = \\frac{x}{c}$, soit $x = c\\cos(\\widehat{ABH})$.\n   - Les angles $\\widehat{ABH}$ et $\\widehat{ABC}$ étant supplémentaires ($\\widehat{ABH} = \\pi - \\widehat{ABC}$), on a $\\cos(\\widehat{ABH}) = \\cos(\\pi - \\widehat{ABC}) = -\\cos(\\widehat{ABC})$.\n   - D'où $x = -c\\cos(\\widehat{ABC})$.\n\n3. **Conclusion :** En substituant $x$ dans l'expression de $b^2$ :\n$$b^2 = c^2 + a^2 + 2a\\big(-c\\cos(\\widehat{ABC})\\big) = c^2 + a^2 - 2ac\\cos(\\widehat{ABC})$$"
+        },
+        {
+          "id": "p1-q17",
+          "enonce": "Proposer une démonstration de la formule d'Al-Kashi à l'aide du produit scalaire.",
+          "indice": "Écrire $\\overrightarrow{AC} = \\overrightarrow{AB} + \\overrightarrow{BC}$ (ou $\\overrightarrow{AC} = \\overrightarrow{BC} - \\overrightarrow{BA}$) et développer le carré scalaire $AC^2 = \\overrightarrow{AC}^2$.",
+          "etapes_ordonnees": [
+            "Dans le triangle $ABC$, d'après la relation de Chasles, on écrit $\\overrightarrow{AC} = \\overrightarrow{BC} - \\overrightarrow{BA}$.",
+            "On exprime le carré de la longueur $AC$ comme un carré scalaire : $AC^2 = \\|\\overrightarrow{AC}\\|^2 = (\\overrightarrow{BC} - \\overrightarrow{BA})^2$.",
+            "Par bilinéarité et symétrie du produit scalaire, $AC^2 = \\|\\overrightarrow{BC}\\|^2 + \\|\\overrightarrow{BA}\\|^2 - 2\\overrightarrow{BC} \\cdot \\overrightarrow{BA} = BC^2 + AB^2 - 2\\overrightarrow{BC} \\cdot \\overrightarrow{BA}$.",
+            "Or, par définition trigonométrique du produit scalaire, $\\overrightarrow{BC} \\cdot \\overrightarrow{BA} = BC \\times BA \\times \\cos(\\widehat{ABC})$, d'où $b^2 = a^2 + c^2 - 2ac\\cos(\\widehat{ABC})$."
+          ],
+          "intrus": [
+            "En développant $(\\overrightarrow{AB} + \\overrightarrow{BC})^2 = AB^2 + BC^2 + 2\\overrightarrow{AB} \\cdot \\overrightarrow{BC}$, on obtient $b^2 = c^2 + a^2 + 2ac\\cos(\\widehat{ABC})$."
+          ],
+          "correction_complete": "Dans un triangle $ABC$ quelconque (avec $BC = a$, $AC = b$ et $AB = c$), utilisons la relation de Chasles :\n$$\\overrightarrow{AC} = \\overrightarrow{BC} - \\overrightarrow{BA}$$\nCalculons le carré de la longueur $AC$ à l'aide du carré scalaire :\n$$\\begin{aligned}\nb^2 = AC^2 = \\overrightarrow{AC}^2 &= \\big(\\overrightarrow{BC} - \\overrightarrow{BA}\\big)^2 \\\\\n&= \\overrightarrow{BC}^2 - 2\\,\\overrightarrow{BC} \\cdot \\overrightarrow{BA} + \\overrightarrow{BA}^2 \\\\\n&= BC^2 + AB^2 - 2\\,\\overrightarrow{BC} \\cdot \\overrightarrow{BA}\n\\end{aligned}$$\nOr, par définition du produit scalaire de deux vecteurs non nuls :\n$$\\overrightarrow{BC} \\cdot \\overrightarrow{BA} = BC \\times BA \\times \\cos(\\widehat{ABC}) = ac\\cos(\\widehat{ABC})$$\nOn en conclut directement la formule d'Al-Kashi :\n$$b^2 = c^2 + a^2 - 2ac\\cos(\\widehat{ABC})$$"
+        }
+      ]
+    },
+    {
+      "id": "p1-s6",
+      "titre": "Partie 1 — II. Angles au lycée : D. Optimisation",
+      "contexte": "En annexe 1.11, un cylindre droit de hauteur $h$ et de rayon $r$ est inscrit dans une demi-sphère de rayon $R = 1$. Soit $M$ un point du cercle supérieur du cylindre, $H$ son projeté orthogonal sur le plan de base et $\\alpha = \\widehat{HOM} \\in \\left]0, \\frac{\\pi}{2}\\right[$. Une production d'élève est présentée en annexe 1.12.",
+      "questions": [
+        {
+          "id": "p1-q18",
+          "enonce": "Comment amener l'élève à constater que la formule « $V = \\pi A$ » est erronée ?",
+          "indice": "Utiliser une analyse dimensionnelle (comparaison des unités de volume en $\\text{m}^3$ et d'aire en $\\text{m}^2$) ou tester sur un exemple numérique simple ($r = 1, h = 1$).",
+          "etapes_ordonnees": [
+            "**Piste 1 (analyse dimensionnelle / unités) :** L'énoncé précise que l'unité est le mètre ; $A$ étant l'aire d'un rectangle, elle s'exprime en $\\text{m}^2$, alors que le volume $V$ du cylindre doit s'exprimer en $\\text{m}^3$, donc l'égalité $V = \\pi A$ n'est pas homogène.",
+            "**Piste 2 (test numérique) :** Demander à l'élève de calculer séparément le volume du cylindre ($V = \\pi r^2 h$) et la quantité $\\pi A = \\pi (2rh)$ pour des valeurs simples comme $r = 2\\text{ m}$ et $h = 1\\text{ m}$ : il trouve $V = 4\\pi\\text{ m}^3$ contre $\\pi A = 4\\pi\\text{ m}^2$, puis pour $r = 3\\text{ m}, h = 1\\text{ m}$, $V = 9\\pi \\ne 6\\pi$.",
+            "**Piste 3 (identification de l'origine de l'erreur) :** Faire comparer les formules littérales $V = \\pi r^2 h$ et $\\pi A = \\pi (2rh) = 2\\pi r h$ pour qu'il repère lui-même la confusion entre $r^2$ et $2r$."
+          ],
+          "intrus": [
+            "Dire directement à l'élève que la formule est fausse parce que $\\alpha = \\frac{\\pi}{4}$ n'est pas le bon angle optimal."
+          ],
+          "correction_complete": "Pour amener l'élève à prendre conscience par lui-même de son erreur sans lui donner directement la réponse, plusieurs leviers didactiques sont pertinents :\n1. **L'analyse des unités (homogénéité) :** L'énoncé indique explicitement que l'unité est le mètre. On peut lui demander : « En quelle unité s'exprime l'aire $A$ du rectangle ? Et en quelle unité s'exprime le volume $V$ du cylindre ? ». Le constat que $A$ est en $\\text{m}^2$ et $V$ en $\\text{m}^3$ invalide immédiatement $V = \\pi A$ ($\pi$ étant sans dimension).\n2. **Le test sur des valeurs numériques :** Lui proposer de calculer $V$ et $\\pi A$ pour un cylindre de rayon $r = 3\\text{ m}$ et de hauteur $h = 1\\text{ m}$ : il obtiendra $V = \\pi \\times 3^2 \\times 1 = 9\\pi$ alors que $\\pi A = \\pi \\times (2 \\times 3 \\times 1) = 6\\pi$.\n3. **La confrontation des formules littérales :** Lui faire réécrire la formule du volume du cylindre ($V = \\pi r^2 h$) à côté de son expression $\\pi A = 2\\pi r h$ afin qu'il identifie la confusion classique entre le carré $r^2$ et le double $2r$."
+        },
+        {
+          "id": "p1-q19",
+          "enonce": "En s'appuyant sur l'annexe 0, donner trois éléments dans la production de l'élève attestant de la mobilisation de la compétence « Chercher ».",
+          "indice": "Repérer les initiatives de l'élève : découpage en sous-problème (ramener le 3D à une section plane), usage d'outils numériques (GeoGebra, calculatrice) pour conjecturer et vérifier.",
+          "etapes_ordonnees": [
+            "**Décomposer un problème en sous-problèmes :** L'élève ramène l'étude du solide en dimension $3$ (cylindre inscrit dans une demi-sphère) à l'étude d'une section plane (le rectangle $PHMN$ inscrit dans un demi-cercle), en introduisant de lui-même les points $P$ et $N$.",
+            "**Expérimenter à l'aide de logiciels et émettre une conjecture :** L'élève utilise le logiciel GeoGebra pour explorer la situation géométrique (« Avec GeoGebra je conjecture que l'aire du rectangle... »).",
+            "**Tester et contrôler ses résultats :** L'élève utilise sa calculatrice pour tracer la courbe représentative de la fonction $A$ afin de vérifier graphiquement que le maximum est bien atteint en $\\alpha = \\frac{\\pi}{4}$."
+          ],
+          "intrus": [
+            "L'élève dérive la fonction $A$ et résout l'équation $\\cos^2(\\alpha) = \\sin^2(\\alpha)$, ce qui relève uniquement de la compétence « Chercher »."
+          ],
+          "correction_complete": "En s'appuyant sur les descripteurs de l'annexe 0, trois éléments de la production de l'élève attestent de la mobilisation de la compétence **« Chercher »** :\n1. **« Décomposer un problème en sous-problèmes » / « simplifier une situation » :** L'élève fait un schéma en coupe plane en introduisant de sa propre initiative les sommets $P$ et $N$ du rectangle $PHMN$ pour ramener le problème d'optimisation spatiale à un problème plan.\n2. **« Expérimenter à l'aide de logiciels, émettre une conjecture » :** Il utilise le logiciel de géométrie dynamique GeoGebra pour conjecturer l'expression de l'aire du rectangle en fonction de $\\alpha$.\n3. **« Tester » / vérifier une piste de résolution :** À la fin de son raisonnement analytique, il trace la courbe de la fonction $A$ à la calculatrice pour contrôler la validité de la valeur $\\alpha = \\frac{\\pi}{4}$ trouvée par dérivation."
+        },
+        {
+          "id": "p1-q20",
+          "enonce": "Quelle aide peut-on proposer à un élève qui ne parvient pas à s'engager dans la résolution de l'exercice ?",
+          "indice": "Guider l'élève étape par étape : rappeler la formule du volume d'un cylindre, l'inviter à travailler dans le triangle rectangle $OHM$ pour exprimer $r$ et $h$ en fonction de $\\alpha$.",
+          "etapes_ordonnees": [
+            "**Étape 1 (formule cible) :** Lui demander d'écrire la formule du volume $V$ d'un cylindre de rayon $r$ et de hauteur $h$ ($V = \\pi r^2 h$) pour identifier les deux grandeurs à exprimer en fonction de $\\alpha$.",
+            "**Étape 2 (exploitation de la figure en coupe) :** Attirer son attention sur le triangle $OHM$ de la figure en coupe : lui demander quelle est la nature du triangle $OHM$ (rectangle en $H$ car $H$ est le projeté orthogonal de $M$) et quelles sont les longueurs connues ($OM = R = 1$, $OH = r$, $HM = h$).",
+            "**Étape 3 (lien trigonométrique) :** L'inviter à utiliser la trigonométrie dans le triangle $OHM$ rectangle en $H$ pour exprimer $r = OH$ et $h = HM$ en fonction de l'angle $\\alpha = \\widehat{HOM}$."
+          ],
+          "intrus": [
+            "Lui donner directement la fonction $V(\\alpha) = \\pi \\cos^2(\\alpha)\\sin(\\alpha)$ et lui demander de calculer sa dérivée."
+          ],
+          "correction_complete": "Pour aider un élève bloqué sans dénaturer la tâche de recherche, on peut lui proposer un étayage progressif :\n1. **Identifier l'objectif :** « Quelle est la formule qui donne le volume d'un cylindre de rayon $r$ et de hauteur $h$ ? De quelles grandeurs as-tu besoin ? » ($V = \\pi r^2 h$).\n2. **Exploiter la section plane :** « Observe le triangle $OHM$ sur la figure en coupe. Quelle est sa nature ? Quelles longueurs connais-tu dans ce triangle ? » ($OHM$ est rectangle en $H$ avec $OM = 1$, $OH = r$ et $MH = h$).\n3. **Introduire la variable $\\alpha$ :** « Comment peux-tu exprimer $OH$ et $MH$ à l'aide de l'angle $\\alpha$ et de l'hypoténuse $OM = 1$ ? » (trigonométrie dans le triangle rectangle)."
+        },
+        {
+          "id": "p1-q21",
+          "enonce": "Rédiger une correction de cet exercice telle qu'elle pourrait figurer dans un cahier d'élève.",
+          "indice": "Exprimer $r = \\cos(\\alpha)$ et $h = \\sin(\\alpha)$, poser $V(\\alpha) = \\pi \\cos^2(\\alpha)\\sin(\\alpha)$ sur $\\left]0, \\frac{\\pi}{2}\\right[$, dériver et étudier le signe de $V'(\\alpha)$ pour trouver le maximum.",
+          "etapes_ordonnees": [
+            "Dans le triangle $OHM$ rectangle en $H$ d'hypoténuse $OM = 1$ et d'angle aigu $\\widehat{HOM} = \\alpha \\in \\left]0, \\frac{\\pi}{2}\\right[$, on a $r = OH = \\cos(\\alpha)$ et $h = HM = \\sin(\\alpha)$.",
+            "Le volume du cylindre vaut $V(\\alpha) = \\pi r^2 h = \\pi \\cos^2(\\alpha)\\sin(\\alpha)$ pour $\\alpha \\in \\left]0, \\frac{\\pi}{2}\\right[$.",
+            "La fonction $V$ est dérivable sur $\\left]0, \\frac{\\pi}{2}\\right[$ et $V'(\\alpha) = \\pi\\big[2\\cos(\\alpha)(-\\sin\\alpha)\\sin(\\alpha) + \\cos^2(\\alpha)\\cos(\\alpha)\\big] = \\pi\\cos(\\alpha)\\big(\\cos^2(\\alpha) - 2\\sin^2(\\alpha)\\big)$.",
+            "Sur $\\left]0, \\frac{\\pi}{2}\\right[$, $\\pi\\cos(\\alpha) > 0$, donc $V'(\\alpha)$ est du signe de $\\cos^2(\\alpha) - 2\\sin^2(\\alpha) = 1 - 3\\sin^2(\\alpha)$ : $V'(\\alpha) = 0 \\iff \\sin(\\alpha) = \\frac{1}{\\sqrt{3}}$ (car $\\sin\\alpha > 0$), qui correspond à un maximum, d'où $h = \\frac{\\sqrt{3}}{3}\\text{ m}$ et $r = \\sqrt{1 - \\frac{1}{3}} = \\frac{\\sqrt{6}}{3}\\text{ m}$."
+          ],
+          "intrus": [
+            "Le volume est maximal lorsque $\\alpha = \\frac{\\pi}{4}$, ce qui donne $r = \\frac{\\sqrt{2}}{2}\\text{ m}$ et $h = \\frac{\\sqrt{2}}{2}\\text{ m}$."
+          ],
+          "correction_complete": "**1. Expression du volume en fonction de $\\alpha$ :**\nPar définition du projeté orthogonal, le triangle $OHM$ est rectangle en $H$. De plus, $M$ appartient à la demi-sphère de centre $O$ et de rayon $R = 1$, donc $OM = 1$.\nDans le triangle $OHM$ rectangle en $H$, avec $\\widehat{HOM} = \\alpha \\in \\left]0, \\frac{\\pi}{2}\\right[$ :\n$$r = OH = OM\\cos(\\alpha) = \\cos(\\alpha) \\quad \\text{et} \\quad h = HM = OM\\sin(\\alpha) = \\sin(\\alpha)$$\nLe volume du cylindre de rayon $r$ et de hauteur $h$ est donné par :\n$$V(\\alpha) = \\pi r^2 h = \\pi \\cos^2(\\alpha)\\sin(\\alpha)$$\n\n**2. Étude des variations de la fonction $V$ sur $\\left]0, \\frac{\\pi}{2}\\right[$ :**\nLa fonction $V$ est dérivable sur $\\left]0, \\frac{\\pi}{2}\\right[$ comme produit et composée de fonctions dérivables. Pour tout $\\alpha \\in \\left]0, \\frac{\\pi}{2}\\right[$ :\n$$\\begin{aligned}\nV'(\\alpha) &= \\pi \\Big[ 2\\cos(\\alpha)\\big(-\\sin(\\alpha)\\big)\\sin(\\alpha) + \\cos^2(\\alpha)\\cos(\\alpha) \\Big] \\\\\n&= \\pi\\cos(\\alpha)\\big(\\cos^2(\\alpha) - 2\\sin^2(\\alpha)\\big)\n\\end{aligned}$$\nEn utilisant $\\cos^2(\\alpha) = 1 - \\sin^2(\\alpha)$, il vient :\n$$V'(\\alpha) = \\pi\\cos(\\alpha)\\big(1 - 3\\sin^2(\\alpha)\\big)$$\nSur $\\left]0, \\frac{\\pi}{2}\\right[$, on a $\\pi\\cos(\\alpha) > 0$ et $\\sin(\\alpha) > 0$, donc $V'(\\alpha)$ est du signe de $1 - 3\\sin^2(\\alpha)$ :\n- $V'(\\alpha) = 0 \\iff \\sin^2(\\alpha) = \\frac{1}{3} \\iff \\sin(\\alpha) = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$.\n- Comme la fonction $\\sin$ est strictement croissante sur $\\left]0, \\frac{\\pi}{2}\\right[$, notons $\\alpha_0$ l'unique réel de $\\left]0, \\frac{\\pi}{2}\\right[$ tel que $\\sin(\\alpha_0) = \\frac{\\sqrt{3}}{3}$. On a $V'(\\alpha) > 0$ sur $]0, \\alpha_0[$ et $V'(\\alpha) < 0$ sur $\\left]\\alpha_0, \\frac{\\pi}{2}\\right[$.\n\n**3. Conclusion :**\nLa fonction $V$ est strictement croissante sur $]0, \\alpha_0]$ puis strictement décroissante sur $\\left[\\alpha_0, \\frac{\\pi}{2}\\right[$ : elle atteint donc son maximum en $\\alpha_0$.\nLes dimensions optimales du cylindre sont :\n$$h = \\sin(\\alpha_0) = \\frac{\\sqrt{3}}{3}\\text{ m} \\quad \\text{et} \\quad r = \\cos(\\alpha_0) = \\sqrt{1 - \\sin^2(\\alpha_0)} = \\sqrt{1 - \\frac{1}{3}} = \\frac{\\sqrt{6}}{3}\\text{ m}$$"
+        },
+        {
+          "id": "p1-q22",
+          "enonce": "Proposer deux fonctions différentes (dont l'une n'utilise pas de fonction trigonométrique), selon la variable choisie, permettant d'exprimer le volume du cylindre.",
+          "indice": "Utiliser la relation de Pythagore $r^2 + h^2 = 1$ dans le triangle $OHM$ pour exprimer le volume uniquement en fonction de $h$, ou uniquement en fonction de $r$.",
+          "etapes_ordonnees": [
+            "Dans le triangle $OHM$ rectangle en $H$ d'hypoténuse $OM = 1$, le théorème de Pythagore donne $OH^2 + HM^2 = OM^2$, soit $r^2 + h^2 = 1$.",
+            "**Fonction 1 (variable $h \\in ]0, 1[$, sans trigonométrie) :** On substitue $r^2 = 1 - h^2$ dans $V = \\pi r^2 h$, ce qui donne la fonction polynomiale $f(h) = \\pi(1 - h^2)h = \\pi(h - h^3)$ sur $]0, 1[$.",
+            "**Fonction 2 (variable $r \\in ]0, 1[$, sans trigonométrie) :** On substitue $h = \\sqrt{1 - r^2}$ dans $V = \\pi r^2 h$, ce qui donne la fonction $g(r) = \\pi r^2 \\sqrt{1 - r^2}$ sur $]0, 1[$."
+          ],
+          "intrus": [
+            "En choisissant la hauteur $h$ comme variable, le volume s'exprime par $f(h) = \\pi (1 - h)^2 h$ sur $]0, 1[$."
+          ],
+          "correction_complete": "Dans le triangle $OHM$ rectangle en $H$, le théorème de Pythagore donne la relation :\n$$OH^2 + HM^2 = OM^2 \\iff r^2 + h^2 = 1$$\nOn peut ainsi exprimer le volume du cylindre sans aucune fonction trigonométrique selon deux choix de variable :\n\n1. **En fonction de la hauteur $h \\in ]0, 1[$ (fonction polynomiale) :**\n   On a $r^2 = 1 - h^2$, d'où :\n   $$V_1(h) = \\pi (1 - h^2) h = \\pi(h - h^3) \\quad \\text{pour } h \\in ]0, 1[$$\n\n2. **En fonction du rayon $r \\in ]0, 1[$ :**\n   Comme $h > 0$, on a $h = \\sqrt{1 - r^2}$, d'où :\n   $$V_2(r) = \\pi r^2 \\sqrt{1 - r^2} \\quad \\text{pour } r \\in ]0, 1[$$\n*(Remarque : la fonction polynomiale $V_1$ est particulièrement avantageuse au lycée car sa dérivation $V_1'(h) = \\pi(1 - 3h^2)$ est immédiate.)*"
+        }
+      ]
+    },
+    {
+      "id": "p2-s1",
+      "titre": "Partie 2 — A. Des patterns",
+      "contexte": "L'annexe 2.1 définit les patterns répétitifs et évolutifs. L'annexe 2.2 présente quatre patterns (n°1 : suite de figures géométriques ; n°2 : ABCBABCB / ABCBABCBABCB / ABCB ; n°3 : grilles carrées $1\\times 1$, $2\\times 2$, $3\\times 3$ ; n°4 : suite numérique $1, 3, 7, 15, 31$). L'annexe 2.3 propose une activité de généralisation avec des maisons en allumettes en classe de 4e.",
+      "questions": [
+        {
+          "id": "p2-q1",
+          "enonce": "L'annexe 2.1 définit la notion de pattern et distingue deux types de patterns. Parmi les patterns présentés dans l'annexe 2.2, en donner un de type répétitif et un de type évolutif.",
+          "indice": "Observer si le pattern répète à l'identique un même motif de base (répétitif) ou si la structure grandit/se transforme d'un rang à l'autre (évolutif).",
+          "etapes_ordonnees": [
+            "**Pattern de type répétitif :** Le pattern n°2 (suite de lettres `ABCBABCB...`) est répétitif car il est constitué de la répétition périodique du même motif de base de longueur $4$, à savoir `ABCB`.",
+            "**Pattern de type évolutif :** Le pattern n°3 (grilles carrées de côtés $1, 2, 3$) est évolutif car le nombre de petits carrés augmente d'un rang à l'autre selon la règle $n^2$ au rang $n$ (de même que les patterns n°1 et n°4)."
+          ],
+          "intrus": [
+            "Le pattern n°3 est répétitif car il est toujours composé uniquement de carrés identiques."
+          ],
+          "correction_complete": "D'après les définitions de l'annexe 2.1 :\n- **Pattern de type répétitif :** Le **pattern n°2** est un pattern répétitif. Il consiste en la répétition périodique du motif de base `ABCB` (répété $2$ fois au rang 1, $3$ fois au rang 2, $1$ fois au rang 3).\n- **Pattern de type évolutif :** Le **pattern n°3** est un pattern évolutif : au rang $n$, on obtient un quadrillage de $n \\times n = n^2$ petits carrés (les patterns n°1 et n°4 sont également des patterns évolutifs)."
+        },
+        {
+          "id": "p2-q2",
+          "enonce": "Pour chaque pattern présenté dans l'annexe 2.2, un enseignant pose la question suivante : « Quel serait l'élément au rang suivant ? ». Proposer deux réponses différentes dans le cas du pattern n°1.",
+          "indice": "Analyser les premiers termes visibles du pattern n°1 (qui commence souvent par un point/segment/triangle ou un nombre de sommets/éléments) et montrer que toute suite finie admet plusieurs prolongements logiques plausibles.",
+          "etapes_ordonnees": [
+            "Un début fini de pattern ne détermine jamais de façon unique une règle mathématique ; plusieurs régularités peuvent correspondre aux premiers rangs observés.",
+            "**Première interprétation (ajout d'un côté / polygone régulier) :** Si le pattern représente des polygones réguliers dont le nombre de sommets augmente de $1$ à chaque rang (ou partant du triangle, carré, pentagone...), l'élément au rang suivant est le polygone à $n + 1$ côtés (par exemple l'hexagone régulier après le pentagone).",
+            "**Seconde interprétation (doublement ou répétition alternée / ajout d'un motif) :** Si l'on interprète la règle comme le doublement du nombre d'éléments ou une alternance périodique des motifs déjà vus, on obtient au rang suivant soit une figure comportant deux fois plus d'éléments que la précédente, soit le retour du premier motif."
+          ],
+          "intrus": [
+            "Il n'existe qu'une seule réponse mathématiquement valide au rang suivant car un pattern possède une unique règle de structure."
+          ],
+          "correction_complete": "Le prolongement d'une suite finie d'éléments n'est jamais unique d'un point de vue mathématique. Pour le pattern n°1 (annexe 2.2), on peut par exemple proposer les deux réponses suivantes selon la règle identifiée :\n1. **Règle additive sur les côtés/sommets (pattern évolutif linéaire) :** Si l'on observe l'augmentation d'un côté (ou d'un élément) à chaque rang (triangle $\\to$ carré $\\to$ pentagone, ou $1 \\to 2 \\to 3$ éléments), l'élément au rang suivant comporte un côté (ou un élément) de plus (par exemple un hexagone).\n2. **Règle multiplicative ou périodique :** Si l'on interprète les premiers rangs comme un doublement à chaque étape ($1 \\to 2 \\to 4$) ou comme le début d'une répétition cyclique des motifs, l'élément au rang suivant comportera soit le double d'éléments du rang précédent, soit le premier motif à nouveau."
+        },
+        {
+          "id": "p2-q3",
+          "enonce": "Un enseignant propose l'activité présentée en annexe 2.3 à une classe de quatrième. Selon l'annexe 2.4, à quel type de tâche correspond cette activité ?",
+          "indice": "Comparer l'énoncé très ouvert de l'annexe 2.3 (« Déterminer le nombre d'allumettes nécessaires à la construction du motif selon le rang ») aux catégories listées dans l'annexe 2.4.",
+          "etapes_ordonnees": [
+            "L'énoncé de l'annexe 2.3 est volontairement très ouvert : il ne précise ni valeur numérique particulière du rang, ni méthode de calcul, ni introduction explicite d'une lettre.",
+            "L'élève doit explorer les premiers rangs, identifier une régularité géométrique ou numérique, prendre l'initiative de choisir une stratégie de dénombrement et introduire une variable pour généraliser.",
+            "Selon la typologie de l'annexe 2.4, cette activité correspond donc à un **problème ouvert favorisant la prise d'initiatives** (ainsi qu'à une **production d'écrits individuels formalisant une démarche ou un raisonnement**)."
+          ],
+          "intrus": [
+            "Cette activité correspond à une « question flash » visant l'acquisition d'automatismes de calcul littéral."
+          ],
+          "correction_complete": "En référence à l'extrait du programme du cycle 4 (annexe 2.4), cette activité correspond à un **exercice ou problème ouvert favorisant la prise d'initiatives**.\n\nEn effet :\n- La consigne (« Déterminer le nombre d'allumettes nécessaires à la construction du motif selon le rang ») n'indique aucune méthode ni aucune variable à utiliser.\n- Elle invite l'élève à expérimenter sur des cas particuliers (rangs $1, 2, 3, 4\\dots$), à repérer une structure géométrique et à prendre l'initiative d'une écriture généralisatrice.\n- Elle donne également lieu à une **production d'écrits individuels formalisant une démarche** suivie d'un **débat et d'une mise au point collective** (annexe 2.6)."
+        },
+        {
+          "id": "p2-q4a",
+          "enonce": "Sans modifier le type de tâche, proposer une question intermédiaire qui faciliterait l'engagement des élèves dans la résolution de cette activité.",
+          "indice": "Demander aux élèves de calculer le nombre d'allumettes pour un rang proche (rang 4 ou 5) puis pour un rang éloigné mais concret (comme le rang 20 ou 50) avant le rang quelconque.",
+          "etapes_ordonnees": [
+            "Pour permettre aux élèves de s'approprier la construction par comptage direct sans dénaturer le problème ouvert, on peut d'abord leur demander : « Combien faut-il d'allumettes pour réaliser la figure au rang 4 ? ».",
+            "Pour provoquer le passage du comptage un par un à la recherche d'une structure générale (sans encore imposer de lettre), on ajoute la question : « Combien faut-il d'allumettes pour réaliser la figure au rang 25 (ou 50) ? Explique ta méthode. »",
+            "Cette étape intermédiaire incite l'élève à dégager un procédé de calcul générique qu'il pourra ensuite exprimer pour un rang quelconque."
+          ],
+          "intrus": [
+            "Question intermédiaire : « Montrer que le nombre d'allumettes au rang $n$ est égal à $5n + 1$. »"
+          ],
+          "correction_complete": "Pour faciliter l'entrée dans l'activité tout en conservant son caractère de problème ouvert (sans donner la formule ni imposer le calcul littéral trop tôt), on peut introduire la question intermédiaire suivante :\n\n> **« 1. Déterminer le nombre d'allumettes nécessaires au rang 4, puis au rang 30. Expliquer votre méthode. »**\n> **« 2. Déterminer le nombre d'allumettes nécessaires à la construction du motif selon le rang. »**\n\nLe rang $4$ permet une entrée immédiate par dessin ou comptage, tandis que le rang $30$ (trop grand pour être dessiné facilement) contraint l'élève à identifier une régularité structurelle."
+        },
+        {
+          "id": "p2-q4b",
+          "enonce": "En vous référant à l'annexe 2.5, proposer une modification du pattern pour faciliter le traitement de l'activité.",
+          "indice": "Utiliser des couleurs différentes pour distinguer les parties invariantes (par exemple la première allumette verticale) et les motifs répétés à chaque rang.",
+          "etapes_ordonnees": [
+            "L'annexe 2.5 souligne que les activités de généralisation visent à « faire identifier et exprimer des régularités » pour formuler un moyen général.",
+            "Dans le pattern initial en noir et blanc, toutes les allumettes sont identiques, ce qui masque la décomposition géométrique du motif.",
+            "En coloriant différemment les allumettes selon leur rôle (par exemple : l'allumette verticale de gauche en rouge, et chaque bloc de $5$ allumettes ajouté à droite en bleu ; ou bien les toits en rouge, les horizontales en bleu et les verticales en vert), on rend immédiatement visible la régularité de construction."
+          ],
+          "intrus": [
+            "Remplacer les allumettes par des nombres dans un tableau sans aucun dessin géométrique."
+          ],
+          "correction_complete": "En référence à l'annexe 2.5, le levier principal consiste à aider les élèves à **« identifier des régularités »** visuelles sur la figure. On peut modifier la présentation du pattern en **utilisant un code couleur** sur les allumettes :\n- Par exemple, colorier en **rouge** la première allumette verticale tout à gauche, puis en **bleu** chacun des blocs de $5$ allumettes qui s'ajoutent successivement pour former chaque maison (ce qui conduit naturellement à l'expression $1 + 5n$).\n- Ou encore, colorier en **trois couleurs distinctes** les allumettes des toits, les allumettes horizontales et les allumettes verticales (ce qui mène directement à la décomposition $2n + 2n + (n + 1)$)."
+        },
+        {
+          "id": "p2-q5",
+          "enonce": "Lors de la correction, quatre élèves présentent leur solution au tableau (annexe 2.6). Donner deux intérêts de confronter, dans le cadre de cette activité, plusieurs réponses d'élèves.",
+          "indice": "Exploiter la diversité des décompositions géométriques (élèves 1, 2, 3) et la présence d'une erreur (élève 4) pour donner du sens au calcul littéral et à l'équivalence d'expressions.",
+          "etapes_ordonnees": [
+            "**Intérêt 1 (donner du sens au calcul littéral et à l'équivalence d'expressions) :** Les productions justes des élèves 1, 2 et 3 traduisent trois découpages géométriques différents d'une même figure ($2n + 2n + (n + 1)$, $6n - (n - 1)$ et $5n + 1$), montrant concrètement que des expressions littérales différentes peuvent être égales et justifiant l'utilité de la réduction/développement pour le prouver.",
+            "**Intérêt 2 (développer l'esprit critique et le statut de l'erreur) :** La confrontation avec la production erronée de l'élève 4 ($4x + 4$) permet d'exercer les élèves à tester une formule sur des petites valeurs ($x = 1 \\to 8 \\ne 6$ ; $x = 2 \\to 12 \\ne 11$) pour invalider une conjecture par un contre-exemple."
+          ],
+          "intrus": [
+            "Confronter plusieurs réponses permet de montrer aux élèves qu'il n'y a qu'une seule bonne méthode attendue par le professeur."
+          ],
+          "correction_complete": "Confronter ces quatre productions d'élèves (annexe 2.6) présente deux intérêts didactiques majeurs :\n1. **Donner du sens aux transformations d'écritures algébriques :** Les élèves 1, 2 et 3 aboutissent à trois formules d'apparences différentes ($2n + 2n + n + 1$, $6n - (n - 1)$ et $5n + 1$) qui correspondent chacune à une façon légitime de voir la figure. Le calcul littéral (développer, réduire) prend alors tout son sens comme outil permettant de prouver que ces trois formules donnent toujours le même résultat.\n2. **Développer l'esprit critique et l'utilisation du contre-exemple :** L'analyse de la proposition de l'élève 4 ($4x + 4$) permet d'engager un débat argumenté et de montrer comment invalider une formule en la testant sur les premiers rangs (au rang $1$, $4 \\times 1 + 4 = 8 \\ne 6$)."
+        },
+        {
+          "id": "p2-q6",
+          "enonce": "Identifier, parmi les quatre réponses d'élèves de l'annexe 2.6, celles qui sont justes.",
+          "indice": "Traduire chaque proposition en expression algébrique en fonction du rang $n$ et comparer à la valeur exacte $5n + 1$.",
+          "etapes_ordonnees": [
+            "**Élève 1 (juste) :** $2n$ (toits) $+ 2n$ (horizontales) $+ (n + 1)$ (verticales) $= 5n + 1$, ce qui correspond bien au nombre d'allumettes au rang $n$.",
+            "**Élève 2 (juste) :** $6 \\times \\text{rang} - (\\text{rang} - 1) = 6n - (n - 1) = 6n - n + 1 = 5n + 1$, ce qui est également exact.",
+            "**Élève 3 (juste) :** Multiplier le rang par $5$ et ajouter $1$ donne directement $5n + 1$, ce qui est exact.",
+            "**Élève 4 (faux) :** $4x + 4$ donne $8$ au rang $1$ (au lieu de $6$) et $12$ au rang $2$ (au lieu de $11$), donc les réponses justes sont celles des **élèves 1, 2 et 3**."
+          ],
+          "intrus": [
+            "Seule la réponse de l'élève 3 est juste car c'est la seule qui donne l'expression réduite $5n + 1$."
+          ],
+          "correction_complete": "Les réponses justes sont celles des **élèves 1, 2 et 3** :\n- **Élève 1 (juste) :** Il décompose la figure selon l'orientation des allumettes : $2n$ pour les toits, $2n$ pour les segments horizontaux et $n + 1$ pour les segments verticaux, soit un total de $2n + 2n + (n + 1) = 5n + 1$.\n- **Élève 2 (juste) :** Il compte $n$ maisons complètes à $6$ allumettes ($6n$) et retire les $n - 1$ allumettes verticales communes entre deux maisons adjacentes, soit $6n - (n - 1) = 5n + 1$.\n- **Élève 3 (juste) :** Il repère directement que l'on part d'une allumette verticale et que chaque maison ajoute $5$ allumettes, soit $5n + 1$.\n- **Élève 4 (faux) :** La formule $4x + 4$ ne fonctionne qu'au rang $3$ ($4 \\times 3 + 4 = 16$), mais échoue dès le rang $1$ ($4 \\times 1 + 4 = 8 \\ne 6$)."
+        },
+        {
+          "id": "p2-q7",
+          "enonce": "L'enseignant souhaite rédiger un bilan de l'activité qui s'appuie sur les productions des élèves pour les convaincre que différentes stratégies sont envisageables. Rédiger un tel bilan comme il pourrait figurer dans un cahier d'élève.",
+          "indice": "Présenter les trois stratégies géométriques validées avec leur traduction littérale, puis montrer par le calcul littéral qu'elles sont toutes égales à $5n + 1$.",
+          "etapes_ordonnees": [
+            "Introduire la lettre $n$ pour désigner le rang de la figure ($n$ un entier supérieur ou égal à $1$).",
+            "Présenter les trois stratégies de comptage : par type d'allumettes ($2n + 2n + n + 1$), par maisons entières moins les côtés communs ($6n - (n - 1)$), et par ajout répété d'un motif de $5$ allumettes à partir d'une allumette initiale ($1 + 5n$).",
+            "Conclure en montrant que le calcul littéral permet de réduire ces trois expressions à la même forme $5n + 1$, prouvant qu'elles sont équivalentes pour tout rang $n$."
+          ],
+          "intrus": [
+            "Bilan : Pour résoudre un problème de géométrie, il faut toujours compter le nombre total d'éléments et soustraire les doublons."
+          ],
+          "correction_complete": "**Bilan de l'activité : Plusieurs façons de compter, une même formule !**\n\nPour calculer le nombre d'allumettes nécessaires à la construction du motif au **rang $n$** (où $n$ désigne le numéro du rang), plusieurs stratégies géométriques sont possibles :\n- **Méthode 1 (par famille d'allumettes) :** On compte $2n$ allumettes pour les toits, $2n$ allumettes horizontales et $n + 1$ allumettes verticales, soit :\n$$2n + 2n + (n + 1)$$\n- **Méthode 2 (par maisons complètes en retirant les côtés communs) :** Chaque maison demande $6$ allumettes, mais deux maisons voisines partagent $1$ allumette verticale (il y a $n - 1$ côtés communs), soit :\n$$6n - (n - 1)$$\n- **Méthode 3 (de proche en proche) :** On place d'abord $1$ allumette verticale à gauche, puis on ajoute $5$ allumettes pour chacune des $n$ maisons, soit :\n$$1 + 5n$$\n\n**À retenir :** Grâce aux règles du calcul littéral, on montre que ces trois expressions sont égales pour n'importe quel rang $n$ :\n$$2n + 2n + (n + 1) = 5n + 1 \\quad \\text{et} \\quad 6n - (n - 1) = 6n - n + 1 = 5n + 1$$\nIl existe donc plusieurs démarches valides pour modéliser une même situation géométrique."
+        },
+        {
+          "id": "p2-q8",
+          "enonce": "Proposer un critère qui permettrait de distinguer les réponses des élèves 2 et 3 concernant la compétence « Communiquer » (définie en annexe 0).",
+          "indice": "Observer que l'élève 2 explicite sa démarche géométrique et utilise une écriture symbolique avec variable (« rang »), alors que l'élève 3 livre uniquement un programme de calcul brut sans justification.",
+          "etapes_ordonnees": [
+            "D'après l'annexe 0, la compétence « Communiquer » consiste notamment à « expliquer à l'écrit sa démarche, son raisonnement » et à « faire le lien entre le langage naturel et le langage algébrique ».",
+            "**Critère proposé :** *Explicitation de la démarche géométrique et passage au langage algébrique/symbolique*.",
+            "L'élève 2 explique l'origine géométrique de son calcul (« Une maison contient 6 allumettes mais il faut enlever les allumettes des bords communs ») et amorce une écriture algébrique symbolique ($6 \\times \\text{rang} - (\\text{rang} - 1)$), alors que l'élève 3 donne uniquement un programme de calcul en langue naturelle sans expliquer comment il l'a obtenu."
+          ],
+          "intrus": [
+            "L'élève 3 communique mieux que l'élève 2 parce que sa phrase est plus courte et ne contient pas de parenthèses."
+          ],
+          "correction_complete": "En s'appuyant sur l'annexe 0, un critère pertinent pour distinguer ces deux productions au regard de la compétence **« Communiquer »** est :\n> **« Expliciter le lien entre la situation géométrique et le calcul proposé (justifier sa démarche) et amorcer une symbolisation algébrique. »**\n\n- **L'élève 2** satisfait ce critère : il justifie la construction de sa formule par le contexte géométrique (« Une maison contient 6 allumettes mais il faut enlever les allumettes des bords communs ») et opère une première transition vers le langage symbolique en introduisant le mot-variable `rang` dans une expression mathématique.\n- **L'élève 3** énonce une règle de calcul exacte en langue naturelle (« Je multiplie le rang par 5 et je rajoute 1 »), mais ne communique aucune explication sur son raisonnement géométrique ni aucune écriture algébrique."
+        },
+        {
+          "id": "p2-q9",
+          "enonce": "En utilisant ce pattern, proposer une question qui conduit à mobiliser la notion d'équation.",
+          "indice": "Donner un nombre total d'allumettes utilisées (par exemple $136$) et demander quel est le rang de la figure correspondante.",
+          "etapes_ordonnees": [
+            "Pour mobiliser la notion d'équation, il faut inverser le problème : donner le nombre total d'allumettes disponibles et demander de retrouver le rang $n$ correspondant.",
+            "**Question proposée :** « On dispose d'une boîte contenant $136$ allumettes et on souhaite construire la figure d'un certain rang en utilisant toutes les allumettes. Quel est le rang de la figure obtenue ? »",
+            "Cette question conduit les élèves à poser et résoudre l'équation du premier degré $5n + 1 = 136$, ce qui donne $5n = 135$, soit $n = 27$."
+          ],
+          "intrus": [
+            "Calculer le nombre d'allumettes nécessaires pour construire la figure au rang $27$."
+          ],
+          "correction_complete": "**Question proposée :**\n> « Avec exactement $136$ allumettes, quel rang de ce pattern peut-on construire en utilisant toutes les allumettes ? »\n\n**Résolution attendue :**\nEn notant $n$ le rang cherché, le nombre d'allumettes nécessaires est $5n + 1$. On est ainsi amené à résoudre l'équation :\n$$5n + 1 = 136 \\iff 5n = 135 \\iff n = \\frac{135}{5} = 27$$\nOn peut donc construire la figure du **rang 27**."
+        }
+      ]
+    },
+    {
+      "id": "p2-s2",
+      "titre": "Partie 2 — B. Une suite linéaire récurrente",
+      "contexte": "L'annexe 2.7 présente un exercice sur la suite de Fibonacci ($u_1 = 1$, $u_2 = 1$, $u_n = u_{n-1} + u_{n-2}$, déterminer le nombre au rang $50$) en 1re spécialité. L'annexe 2.8 donne l'extrait du programme correspondant, l'annexe 2.9 une feuille de tableur d'élève, et l'annexe 2.10 un script Python d'élève.",
+      "questions": [
+        {
+          "id": "p2-q10",
+          "enonce": "Reformuler l'énoncé de l'annexe 2.7 en utilisant le langage des suites numériques.",
+          "indice": "Nommer la suite $(u_n)_{n \\in \\mathbb{N}^*}$, préciser les deux premiers termes $u_1$ et $u_2$, donner la relation de récurrence pour tout $n \\ge 1$ (ou $n \\ge 3$) et demander de calculer $u_{50}$.",
+          "etapes_ordonnees": [
+            "On définit une suite numérique $(u_n)_{n \\in \\mathbb{N}^*}$ (indicée à partir de $n = 1$).",
+            "Les deux premiers termes sont donnés par $u_1 = 1$ et $u_2 = 1$, et pour tout entier naturel $n \\ge 1$, $u_{n+2} = u_{n+1} + u_n$ (ou pour tout $n \\ge 3$, $u_n = u_{n-1} + u_{n-2}$).",
+            "La question posée se reformule alors : « Déterminer la valeur du terme $u_{50}$. »"
+          ],
+          "intrus": [
+            "Soit la fonction $u$ définie sur $\\mathbb{R}$ par $u(x) = u(x-1) + u(x-2)$ avec $u(0) = 1$ ; calculer $u(50)$."
+          ],
+          "correction_complete": "**Reformulation de l'énoncé :**\n> « Soit $(u_n)_{n \\in \\mathbb{N}^*}$ la suite numérique définie par :\n> $$\\begin{cases} u_1 = 1, \\quad u_2 = 1 \\\\ \\forall n \\in \\mathbb{N}^*, \\quad u_{n+2} = u_{n+1} + u_n \\end{cases}$$\n> Calculer le terme $u_{50}$. »"
+        },
+        {
+          "id": "p2-q11",
+          "enonce": "Au regard des éléments de programme de l'annexe 2.8, peut-on exiger d'un de ces élèves qu'il détermine une formule explicite de la suite précédemment définie ?",
+          "indice": "Vérifier dans l'annexe 2.8 les seules familles de suites pour lesquelles le calcul du terme général est au programme de 1re spécialité, et noter la mention explicite de la suite de Fibonacci dans la rubrique algorithmes.",
+          "etapes_ordonnees": [
+            "**Non, on ne peut pas l'exiger.** D'après l'annexe 2.8, les seules suites au programme de première spécialité pour lesquelles le calcul du terme général (formule explicite) est attendu sont les **suites arithmétiques** et les **suites géométriques**.",
+            "La suite définie ici (suite de Fibonacci) est une suite récurrente linéaire d'ordre $2$, qui n'est ni arithmétique ni géométrique (la formule de Binet faisant intervenir le nombre d'or n'est pas exigible).",
+            "De plus, la rubrique « Exemples d'algorithme » de l'annexe 2.8 cite explicitement la **suite de Fibonacci** pour le calcul de termes par un algorithme, confirmant que $u_{50}$ doit être obtenu par voie algorithmique ou sur tableur."
+          ],
+          "intrus": [
+            "Oui, car la formule explicite de toute suite récurrente linéaire d'ordre 2 est un attendu du programme de première spécialité."
+          ],
+          "correction_complete": "**Non, on ne peut pas l'exiger.**\n\nL'analyse de l'extrait du programme de première spécialité (annexe 2.8) montre deux points déterminants :\n1. Les capacités attendues et démonstrations concernant le calcul du terme général (formule explicite) portent exclusivement sur les **suites arithmétiques** et les **suites géométriques**. Or la suite de Fibonacci est définie par une relation de récurrence linéaire double et n'est ni arithmétique ni géométrique.\n2. Dans la rubrique *« Exemples d'algorithme »*, il est explicitement mentionné : *« Liste des premiers termes d'une suite : suites de Syracuse, suite de Fibonacci »*. L'objectif institutionnel en classe de première est donc de calculer les termes de cette suite par **itération** (à l'aide d'un tableur ou d'un algorithme en Python), et non via une formule explicite."
+        },
+        {
+          "id": "p2-q12",
+          "enonce": "Un élève utilise le tableur pour traiter la question tel que présenté dans l'annexe 2.9. Quelle correction pourrait-on apporter qui exploite les fonctionnalités du tableur ?",
+          "indice": "Remplacer les valeurs numériques figées `=3+2` en cellule `B6` par une formule utilisant les références des cellules précédentes (`=B5+B4`), puis étirer vers le bas.",
+          "etapes_ordonnees": [
+            "Dans la cellule `B6`, l'élève a saisi `=3+2` avec des valeurs constantes écrites en dur au lieu de référencer les cellules contenant les termes précédents.",
+            "S'il recopie cette formule vers le bas, toutes les cellules suivantes afficheront `5` au lieu de calculer les termes suivants de la suite.",
+            "Il faut saisir en cellule `B4` (correspondant au rang $3$) la formule `=B3+B2` (ou en `B6` la formule `=B5+B4`), puis utiliser la poignée de recopie (étirer la formule vers le bas) jusqu'à la ligne `51` pour obtenir $u_{50}$."
+          ],
+          "intrus": [
+            "Il faut saisir en cellule `B6` la formule `=$B$5+$B$4` avec des références absolues et l'étirer jusqu'à la ligne 51."
+          ],
+          "correction_complete": "**Analyse de l'erreur :**\nDans la cellule `B6` (rang $5$), l'élève a écrit `=3+2`, utilisant des constantes numériques figées au lieu de références relatives aux cellules précédentes. Cette formule ne peut pas être automatisée par recopie.\n\n**Correction exploitant le tableur :**\n1. Saisir les valeurs initiales `1` en cellule `B2` (rang $1$) et `1` en cellule `B3` (rang $2$).\n2. Saisir en cellule `B4` (rang $3$) la formule dynamique avec références relatives :\n   ```excel\n   =B3+B2\n   ```\n3. Sélectionner la cellule `B4` et **étirer la formule vers le bas** (à l'aide de la poignée de recopie) jusqu'à la ligne `51` (qui correspond au rang $50$) pour lire directement la valeur de $u_{50}$."
+        },
+        {
+          "id": "p2-q13",
+          "enonce": "Quelle question supplémentaire pourrait-on poser aux élèves pour les inciter à utiliser un algorithme ?",
+          "indice": "Poser une question de recherche de seuil (déterminer le plus petit rang $n$ tel que $u_n$ dépasse une grande valeur donnée), conformément à l'annexe 2.8.",
+          "etapes_ordonnees": [
+            "Pour inciter les élèves à concevoir un algorithme (notamment avec une boucle conditionnelle `while`), on peut poser un problème de **recherche de seuil** (mentionné dans l'annexe 2.8).",
+            "**Question proposée :** « À partir de quel rang $n$ le terme de la suite dépasse-t-il $10^{12}$ (ou un milliard) ? »",
+            "On peut également demander d'écrire une fonction `fibonacci(n)` prenant en paramètre un entier $n$ quelconque et renvoyant la liste des $n$ premiers termes (ou le terme $u_n$ pour une valeur très grande comme $n = 1000$)."
+          ],
+          "intrus": [
+            "Demander aux élèves de calculer à la main le terme de rang $5$ de la suite."
+          ],
+          "correction_complete": "En s'appuyant sur la rubrique *« Exemples d'algorithme : Calcul de termes d'une suite, de sommes de termes, de seuil »* de l'annexe 2.8, on peut poser la question suivante :\n> **« Déterminer le plus petit rang $n$ pour lequel le nombre obtenu dépasse $10^{12}$ (mille milliards). »**\n\n*(Une autre possibilité consiste à demander d'écrire une fonction Python `terme(n)` renvoyant la valeur au rang $n$ pour n'importe quel entier $n \\ge 1$, ou d'afficher la liste des $50$ premiers termes.)*"
+        },
+        {
+          "id": "p2-q14a",
+          "enonce": "Un autre élève rédige un programme en langage Python présenté en annexe 2.10 et l'exécute avec la valeur $4$. L'élève fait le choix d'utiliser une boucle « for ». Pourquoi cette boucle est à privilégier ici par rapport à une boucle « while » ?",
+          "indice": "Le nombre d'itérations nécessaire pour atteindre le rang $n$ est connu à l'avance (boucle bornée).",
+          "etapes_ordonnees": [
+            "Pour calculer le terme d'indice $n$ fixé à l'avance ($n = 4$ ou $n = 50$), on connaît exactement le nombre d'étapes à effectuer (à savoir $n - 2$ itérations à partir des rangs $1$ et $2$).",
+            "La boucle bornée `for` est précisément conçue pour répéter un bloc d'instructions un nombre connu et déterminé de fois.",
+            "De plus, elle gère automatiquement l'incrémentation de l'indice de boucle `i` et évite tout risque de boucle infinie lié à un oubli de mise à jour du compteur dans une boucle `while`."
+          ],
+          "intrus": [
+            "La boucle `while` n'existe pas en langage Python pour manipuler des nombres entiers."
+          ],
+          "correction_complete": "La boucle bornée `for` est à privilégier ici pour deux raisons principales :\n1. **Nombre d'itérations connu à l'avance :** Lorsqu'on appelle `suite(n)`, on connaît dès le départ le nombre exact d'étapes nécessaires pour atteindre le rang $n$ (il faut effectuer $n - 2$ passages dans la boucle pour $n \\ge 3$). La structure `for` est l'outil algorithmique naturellement adapté aux répétitions de longueur connue.\n2. **Sécurité et lisibilité :** La boucle `for` automatise l'initialisation, le test d'arrêt et l'incrémentation du compteur `i`, éliminant le risque d'oubli d'incrémentation (et donc de boucle infinie) fréquent chez les élèves avec une boucle non bornée `while`."
+        },
+        {
+          "id": "p2-q14b",
+          "enonce": "Son programme (annexe 2.10) est-il correct ? Sinon, le corriger.",
+          "indice": "Suivre pas à pas les variables `u` et `v` : en écrivant `u = v` puis `v = u + v`, l'ancienne valeur de `u` est écrasée avant d'être additionnée à `v`.",
+          "etapes_ordonnees": [
+            "**Non, le programme est incorrect.** Pour $n = 4$, le terme attendu est $u_4 = 3$ (puisque $u_1 = 1, u_2 = 1, u_3 = 2, u_4 = 3$), alors que la console affiche `4`.",
+            "**Explication de l'erreur :** Dans la boucle, l'instruction `u = v` écrase l'ancienne valeur de `u` par celle de `v` ; ainsi l'instruction suivante `v = u + v` calcule en réalité `v + v = 2 * v` (les puissances de $2$ : $2, 4, \\dots$) au lieu d'additionner les deux termes précédents.",
+            "**Correction :** Il faut soit utiliser une variable temporaire `temp` pour mémoriser l'ancienne valeur de `u` (ou la somme `u + v`), soit effectuer une affectation simultanée `u, v = v, u + v`."
+          ],
+          "intrus": [
+            "Le programme est incorrect uniquement à cause de la borne `n + 1` dans `range(3, n + 1)` qu'il faut remplacer par `n`."
+          ],
+          "correction_complete": "**Non, le programme est incorrect.** En effet, pour $n = 4$, la suite vaut $u_1 = 1$, $u_2 = 1$, $u_3 = 2$, $u_4 = 3$, alors que le script renvoie `4`.\n\n**Origine de l'erreur :**\nÀ l'intérieur de la boucle `for`, l'affectation séquentielle :\n```python\nu = v\nv = u + v\n```\nécrase l'ancienne valeur de `u` avant le calcul de la nouvelle valeur de `v`. Ainsi, `v = u + v` revient à exécuter `v = v + v`, ce qui double `v` à chaque itération ($2^1 = 2$, puis $2^2 = 4$).\n\n**Corrections possibles :**\n- **Avec une affectation simultanée (idiomatique en Python) :**\n```python\ndef suite(n):\n    u = 1\n    v = 1\n    for i in range(3, n + 1):\n        u, v = v, u + v\n    return v\n```\n- **Avec une variable temporaire (plus explicite pour les élèves) :**\n```python\ndef suite(n):\n    u = 1\n    v = 1\n    for i in range(3, n + 1):\n        temp = u + v\n        u = v\n        v = temp\n    return v\n```"
+        },
+        {
+          "id": "p2-q15",
+          "enonce": "Comment appelle-t-on la suite de l'annexe 2.7 et la constante réelle qui apparaît dans sa formule explicite ?",
+          "indice": "Nommer la célèbre suite de Léonard de Pise et le nombre irrationnel $\\varphi = \\frac{1 + \\sqrt{5}}{2}$.",
+          "etapes_ordonnees": [
+            "La suite définie par $u_1 = 1$, $u_2 = 1$ et $u_{n+2} = u_{n+1} + u_n$ est appelée la **suite de Fibonacci**.",
+            "La constante réelle $\\varphi = \\frac{1 + \\sqrt{5}}{2}$ (racine positive de $x^2 - x - 1 = 0$) qui apparaît dans sa formule explicite $u_n = \\frac{1}{\\sqrt{5}}\\big(\\varphi^n - (-\\varphi)^{-n}\\big)$ est appelée le **nombre d'or**."
+          ],
+          "intrus": [
+            "Il s'agit de la suite de Syracuse et de la constante d'Euler $e$."
+          ],
+          "correction_complete": "- Cette suite est appelée la **suite de Fibonacci** (du nom du mathématicien italien Léonard de Pise, dit Fibonacci, XIIIe siècle).\n- La constante réelle $\\varphi = \\frac{1 + \\sqrt{5}}{2} \\approx 1,618$ qui intervient dans sa formule explicite (formule de Binet) est appelée le **nombre d'or**."
+        },
+        {
+          "id": "p2-q16",
+          "enonce": "Donner une raison qui justifie que cette activité privilégie le développement de la pensée algorithmique. On pourra s'appuyer sur l'annexe 2.5.",
+          "indice": "Utiliser la distinction établie à la fin de l'annexe 2.5 : la pensée algébrique permet d'anticiper directement un rang éloigné via une formule générale, tandis que ici l'absence de formule explicite accessible oblige à procéder par itération pas à pas.",
+          "etapes_ordonnees": [
+            "D'après l'annexe 2.5, la pensée algébrique consiste à formuler une expression générale permettant « d'anticiper, de prédire ce qui se passe pour chaque élément, quel que soit son rang dans le pattern, même éloigné et non atteignable directement ».",
+            "Dans l'activité de l'annexe 2.7, l'élève de première ne dispose pas de formule explicite (pensée algébrique directe) pour calculer directement $u_{50}$ sans passer par les termes intermédiaires.",
+            "Pour atteindre le rang éloigné $50$, l'élève est donc contraint de concevoir un processus itératif pas à pas (mise à jour séquentielle des deux termes précédents à l'aide d'un tableur ou d'une boucle), ce qui relève précisément du **mode de pensée algorithmique**."
+          ],
+          "intrus": [
+            "Cette activité développe la pensée algorithmique parce qu'elle permet de trouver immédiatement $u_{50}$ par simple calcul mental."
+          ],
+          "correction_complete": "D'après l'annexe 2.5, la **pensée algébrique** permet d'anticiper et de prédire directement le résultat pour un rang éloigné grâce à une formule explicite générale en fonction de $n$.\n\nIci, au contraire, aucune formule explicite n'est accessible aux élèves de première pour la suite de Fibonacci : on ne peut pas sauter directement au rang $50$. Pour obtenir $u_{50}$, l'élève doit obligatoirement **automatiser une procédure itérative pas à pas** (calculer $u_3$, puis $u_4$, ..., jusqu'à $u_{50}$) en gérant la mémoire des deux états précédents (via un tableur ou des variables dans une boucle). Cette nécessité d'organiser un traitement séquentiel et répétitif privilégie directement le **mode de pensée algorithmique**."
+        }
+      ]
+    },
+    {
+      "id": "p2-s3",
+      "titre": "Partie 2 — C. Une figure fractale (Flocon de Koch)",
+      "contexte": "Un enseignant propose à des élèves de terminale spécialité l'étude du périmètre $p_n$ et de l'aire $a_n$ du Flocon de Koch (annexe 2.11). L'annexe 2.12 présente les productions de trois groupes d'élèves à la question 1 (limite du périmètre).",
+      "questions": [
+        {
+          "id": "p2-q17",
+          "enonce": "Citer deux prérequis sur les suites nécessaires à la réalisation de l'activité.",
+          "indice": "Identifier les outils sur les suites utilisés pour étudier le périmètre et l'aire : suites géométriques (terme général et limite de $q^n$) et opérations sur les limites.",
+          "etapes_ordonnees": [
+            "**Prérequis 1 (suites géométriques) :** Connaître la définition d'une suite géométrique, l'expression de son terme général $u_n = u_0 q^n$ et le théorème sur la limite de $(q^n)_{n \\in \\mathbb{N}}$ selon les valeurs de la raison $q$ (notamment $\\lim q^n = +\\infty$ pour $q > 1$ et $\\lim q^n = 0$ pour $|q| < 1$).",
+            "**Prérequis 2 (opérations sur les limites) :** Savoir déterminer la limite d'une suite par opérations algébriques (produit d'une suite tendant vers $+\\infty$ par une constante strictement positive, limite d'une somme et d'un produit avec une suite tendant vers $0$)."
+          ],
+          "intrus": [
+            "La formule de Stirling et le théorème de Cesàro sont deux prérequis indispensables."
+          ],
+          "correction_complete": "Deux prérequis essentiels sur les suites (figurant dans l'annexe 2.14) sont nécessaires pour mener cette activité :\n1. **Les suites géométriques :** Reconnaître une suite géométrique, exprimer son terme général sous la forme $u_n = u_0 q^n$ et connaître le comportement asymptotique de $(q^n)$ selon la valeur de la raison $q$ (divergence vers $+\\infty$ lorsque $q > 1$ pour le périmètre, convergence vers $0$ lorsque $-1 < q < 1$ pour l'aire).\n2. **Les opérations sur les limites de suites :** Savoir calculer la limite d'un produit par une constante ou d'une combinaison linéaire de suites convergentes ou divergentes."
+        },
+        {
+          "id": "p2-q18a",
+          "enonce": "En annexe 2.12 sont présentées les réponses de trois groupes d'élèves à la question 1 (de l'annexe 2.11). Citer une réussite et une erreur dans la proposition du groupe 2.",
+          "indice": "Observer dans la production du groupe 2 la bonne compréhension de l'évolution séparée du nombre de côtés ($\\times 4$) et de leur longueur ($\\div 3$), puis repérer l'erreur d'indice dans la formule finale $u_{n+1} = 4u_n \\div 3^{n+1}$.",
+          "etapes_ordonnees": [
+            "**Réussite :** Le groupe 2 discrimine pertinemment les informations utiles (écarter le nombre de triangles pour se concentrer sur le nombre de segments et leur taille) et identifie exactement les deux lois d'évolution : le nombre de segments est multiplié par $4$ à chaque étape ($3, 12, 48, 192$) tandis que la longueur d'un segment est divisée par $3$ à chaque étape ($\\frac{1}{3}, \\frac{1}{3^2}, \\frac{1}{3^3}$).",
+            "**Erreur :** Dans sa synthèse finale, le groupe 2 mélange relation de récurrence et formule explicite en écrivant $u_{n+1} = 4u_n \\div 3^{n+1}$ (il applique simultanément la multiplication par $4$ au terme précédent $u_n$ et la division par $3^{n+1}$ comme si l'on partait de $u_0$, ce qui divise par $3^{n+1}$ au lieu de diviser par $3$)."
+          ],
+          "intrus": [
+            "Le groupe 2 réussit à calculer correctement la limite du périmètre mais se trompe en affirmant que le nombre de segments est multiplié par 4."
+          ],
+          "correction_complete": "- **Réussite du groupe 2 :** Les élèves font preuve d'une excellente analyse du problème : ils écartent volontairement la grandeur parasite (« le nb de triangles ») pour se focaliser sur les deux grandeurs pertinentes (nombre de segments et taille d'un segment) et dégagent correctement leurs lois d'évolution respectives ($\\times 4$ à chaque étape pour le nombre de segments ; $\\div 3$ à chaque étape pour la longueur d'un segment).\n- **Erreur du groupe 2 :** En voulant combiner ces deux informations en une seule formule, ils confondent **expression explicite** et **relation de récurrence** et écrivent : $u_{n+1} = 4u_n \\div 3^{n+1}$. En partant de $u_n$ (qui a déjà été divisé par $3^n$), il fallait seulement diviser par $3$ (et non par $3^{n+1}$) pour obtenir $u_{n+1} = \\frac{4}{3}u_n$ (ou écrire $u_{n+1} = 3 \\times 4^{n+1} \\div 3^{n+1}$)."
+        },
+        {
+          "id": "p2-q18b",
+          "enonce": "Donner un intérêt qu'il y a à présenter à l'ensemble de la classe le travail du groupe 1 et celui du groupe 3.",
+          "indice": "Comparer les deux démarches : le groupe 1 modélise séparément deux suites (nombre de côtés et longueur d'un côté) pour obtenir une formule explicite, tandis que le groupe 3 raisonne directement par récurrence globale sur le périmètre.",
+          "etapes_ordonnees": [
+            "La présentation conjointe des travaux des groupes 1 et 3 met en lumière **deux modes de génération et de modélisation complémentaires** d'une même suite géométrique.",
+            "Le **groupe 1** décompose le problème en deux suites auxiliaires ($u_n$ pour la longueur d'un côté et $S_n$ pour le nombre de côtés) pour obtenir directement une **formule explicite** du périmètre $P_n = 3a\\left(\\frac{4}{3}\\right)^n$ (et introduit un paramètre $a > 0$ pour le côté initial).",
+            "Le **groupe 3** raisonne globalement d'une étape à la suivante par **relation de récurrence** ($U_{n+1} = \\frac{4}{3}U_n$), ce qui permet d'identifier immédiatement une suite géométrique sans avoir à compter séparément les côtés (tout en offrant l'occasion de souligner que la conjecture $U_{n+1} = \\frac{4}{3}U_n$ doit être démontrée)."
+          ],
+          "intrus": [
+            "Présenter les groupes 1 et 3 permet de montrer que le groupe 1 a raison et que le groupe 3 a tort."
+          ],
+          "correction_complete": "Confronter les productions des groupes 1 et 3 permet de valoriser **deux stratégies mathématiques complémentaires** conduisant au même résultat :\n- **Approche par décomposition et formule explicite (groupe 1) :** Le groupe 1 modélise séparément la longueur d'un côté ($u_n = \\frac{a}{3^n}$) et le nombre de côtés ($S_n = 3 \\times 4^n$), puis en déduit l'expression explicite du périmètre $P_n = u_n \\times S_n = 3a\\left(\\frac{4}{3}\\right)^n$. On peut aussi valoriser l'introduction d'une lettre $a$ pour la longueur initiale.\n- **Approche globale par récurrence (groupe 3) :** Le groupe 3 étudie directement l'évolution du périmètre d'un rang au suivant en constatant que chaque segment de longueur $\\ell$ est remplacé par $4$ segments de longueur $\\frac{\\ell}{3}$, soit un coefficient multiplicateur global de $\\frac{4}{3}$ ($U_{n+1} = \\frac{4}{3}U_n$). Cela permet de reconnaître immédiatement une suite géométrique (tout en rappelant en classe la nécessité de justifier rigoureusement cette relation de récurrence)."
+        },
+        {
+          "id": "p2-q19a",
+          "enonce": "Démontrer l'inégalité de Bernoulli énoncée en annexe 2.13 : « Pour tout réel $a$ strictement positif et pour tout entier naturel $n$, $(1 + a)^n \\ge 1 + na$ ».",
+          "indice": "Procéder par récurrence sur $n \\in \\mathbb{N}$ en multipliant l'hypothèse de récurrence par $1 + a > 0$ et en utilisant que $na^2 \\ge 0$.",
+          "etapes_ordonnees": [
+            "Soit $a > 0$ un réel fixé. Démontrons par récurrence sur $n \\in \\mathbb{N}$ la propriété $\\mathcal{P}(n) : (1 + a)^n \\ge 1 + na$.",
+            "**Initialisation ($n = 0$) :** $(1 + a)^0 = 1$ et $1 + 0 \\times a = 1$. Comme $1 \\ge 1$, $\\mathcal{P}(0)$ est vraie.",
+            "**Hérédité :** Supposons $\\mathcal{P}(n)$ vraie pour un entier $n \\in \\mathbb{N}$. Comme $a > 0$, on a $1 + a > 0$, donc en multipliant $(1 + a)^n \\ge 1 + na$ par $1 + a$, le sens de l'inégalité est conservé : $(1 + a)^{n+1} \\ge (1 + na)(1 + a) = 1 + (n + 1)a + na^2$.",
+            "Comme $n \\ge 0$ et $a^2 > 0$, on a $na^2 \\ge 0$, d'où $(1 + a)^{n+1} \\ge 1 + (n + 1)a$, ce qui achève la récurrence."
+          ],
+          "intrus": [
+            "En développant par la formule du binôme de Newton, $(1 + a)^n = 1 + na$ car tous les termes suivants sont nuls."
+          ],
+          "correction_complete": "Soit $a$ un réel strictement positif. Démontrons par récurrence sur $n \\in \\mathbb{N}$ que $(1 + a)^n \\ge 1 + na$.\n\n- **Initialisation ($n = 0$) :**\n$$(1 + a)^0 = 1 \\quad \\text{et} \\quad 1 + 0 \\times a = 1$$\nL'inégalité $1 \\ge 1$ étant vraie, la propriété est initialisée au rang $0$.\n\n- **Hérédité :** Soit $n \\in \\mathbb{N}$ un entier tel que $(1 + a)^n \\ge 1 + na$.\nPuisque $a > 0$, on a $1 + a > 0$. En multipliant les deux membres de l'inégalité par $1 + a > 0$ :\n$$(1 + a)^{n+1} = (1 + a)^n (1 + a) \\ge (1 + na)(1 + a) = 1 + a + na + na^2 = 1 + (n + 1)a + na^2$$\nOr $n \\in \\mathbb{N}$ et $a^2 > 0$, donc $na^2 \\ge 0$. On en déduit :\n$$1 + (n + 1)a + na^2 \\ge 1 + (n + 1)a$$\nd'où $(1 + a)^{n+1} \\ge 1 + (n + 1)a$. La propriété est héréditaire.\n\n**Conclusion :** Pour tout réel $a > 0$ et tout entier naturel $n$, $(1 + a)^n \\ge 1 + na$."
+        },
+        {
+          "id": "p2-q19b",
+          "enonce": "Le groupe 1 affirme que $\\lim_{n \\to +\\infty} \\left(\\frac{4}{3}\\right)^n = +\\infty$. Démontrer ce résultat à l'aide de l'inégalité de Bernoulli.",
+          "indice": "Écrire $\\frac{4}{3} = 1 + \\frac{1}{3}$ avec $a = \\frac{1}{3} > 0$, appliquer l'inégalité de Bernoulli puis le théorème de comparaison des limites.",
+          "etapes_ordonnees": [
+            "On écrit $\\frac{4}{3} = 1 + \\frac{1}{3}$ et on pose $a = \\frac{1}{3}$, qui est un réel strictement positif.",
+            "D'après l'inégalité de Bernoulli démontrée à la question 19a, pour tout entier naturel $n$, $\\left(\\frac{4}{3}\\right)^n = \\left(1 + \\frac{1}{3}\\right)^n \\ge 1 + \\frac{1}{3}n$.",
+            "Or $\\frac{1}{3} > 0$, donc $\\lim_{n \\to +\\infty} \\left(1 + \\frac{1}{3}n\\right) = +\\infty$.",
+            "D'après le théorème de comparaison des limites, on conclut que $\\lim_{n \\to +\\infty} \\left(\\frac{4}{3}\\right)^n = +\\infty$."
+          ],
+          "intrus": [
+            "Comme $\\frac{4}{3} > 0$, toute suite géométrique de raison strictement positive tend vers $+\\infty$."
+          ],
+          "correction_complete": "Remarquons que $\\frac{4}{3} = 1 + \\frac{1}{3}$. En appliquant l'inégalité de Bernoulli (question 19a) au réel strictement positif $a = \\frac{1}{3}$, on obtient pour tout $n \\in \\mathbb{N}$ :\n$$\\left(\\frac{4}{3}\\right)^n = \\left(1 + \\frac{1}{3}\\right)^n \\ge 1 + \\frac{1}{3}n$$\nOr, comme $\\frac{1}{3} > 0$, on a :\n$$\\lim_{n \\to +\\infty} \\left(1 + \\frac{1}{3}n\\right) = +\\infty$$\nD'après le théorème de comparaison des limites, il en résulte que :\n$$\\lim_{n \\to +\\infty} \\left(\\frac{4}{3}\\right)^n = +\\infty$$"
+        },
+        {
+          "id": "p2-q19c",
+          "enonce": "Un élève affirme qu'une suite géométrique a toujours une limite finie ou infinie. A-t-il raison ?",
+          "indice": "Tester le cas d'une suite géométrique de raison $q \\le -1$ et de premier terme non nul (par exemple $u_n = (-1)^n$).",
+          "etapes_ordonnees": [
+            "**Non, l'élève a tort.** Une suite géométrique peut n'admettre aucune limite (ni finie, ni infinie).",
+            "**Contre-exemple :** Considérons la suite géométrique $(u_n)_{n \\in \\mathbb{N}}$ de premier terme $u_0 = 1$ et de raison $q = -1$, définie par $u_n = (-1)^n$.",
+            "Les termes pairs valent $u_{2p} = 1$ (tendant vers $1$) tandis que les termes impairs valent $u_{2p+1} = -1$ (tendant vers $-1$) : la suite oscille indéfiniment entre $1$ et $-1$ et n'admet donc pas de limite (de même pour tout $q \\le -1$ lorsque $u_0 \\ne 0$)."
+          ],
+          "intrus": [
+            "Oui, l'élève a raison car par définition une suite géométrique est monotone."
+          ],
+          "correction_complete": "**Non, l'élève a tort.**\n\nLorsque la raison $q$ est inférieure ou égale à $-1$ et que le premier terme $u_0$ est non nul, la suite géométrique $u_n = u_0 q^n$ change de signe à chaque rang et **n'admet pas de limite** (ni finie, ni infinie).\n\n**Contre-exemple :** Pour $u_0 = 1$ et $q = -1$, la suite définie par $u_n = (-1)^n$ prend alternativement les valeurs $1$ (pour $n$ pair) et $-1$ (pour $n$ impair). Elle ne converge pas vers un réel et ne tend ni vers $+\\infty$ ni vers $-\\infty$."
+        },
+        {
+          "id": "p2-q19d",
+          "enonce": "Énoncer, telle que cela pourrait figurer dans un cahier d'élève, la propriété et la démonstration concernant la convergence d'une suite géométrique $(q^n)_{n \\in \\mathbb{N}}$ où $q \\in \\mathbb{R}$.",
+          "indice": "Distinguer les 4 cas pour $q \\in \\mathbb{R}$ ($q > 1$, $q = 1$, $-1 < q < 1$, $q \\le -1$) et démontrer chaque cas à l'aide de l'inégalité de Bernoulli et du passage à l'inverse.",
+          "etapes_ordonnees": [
+            "**Énoncé de la propriété :** Soit $q \\in \\mathbb{R}$. Si $q > 1$, $\\lim_{n \\to +\\infty} q^n = +\\infty$ ; si $q = 1$, $\\lim_{n \\to +\\infty} q^n = 1$ ; si $-1 < q < 1$, $\\lim_{n \\to +\\infty} q^n = 0$ ; si $q \\le -1$, $(q^n)$ n'a pas de limite.",
+            "**Preuve pour $q > 1$ et $q = 1$ :** Si $q > 1$, on pose $a = q - 1 > 0$, et l'inégalité de Bernoulli donne $q^n = (1 + a)^n \\ge 1 + na \\to +\\infty$, donc $\\lim q^n = +\\infty$ par comparaison. Si $q = 1$, $q^n = 1$ pour tout $n$, donc la limite est $1$.",
+            "**Preuve pour $-1 < q < 1$ :** Si $q = 0$, $q^n = 0$ pour $n \\ge 1$, donc $\\lim q^n = 0$. Si $0 < |q| < 1$, alors $Q = \\frac{1}{|q|} > 1$, d'où $\\lim_{n \\to +\\infty} Q^n = +\\infty$, et par passage à l'inverse $|q^n| = \\frac{1}{Q^n} \\to 0$, soit $-|q|^n \\le q^n \\le |q|^n \\to 0$ (gendarmes).",
+            "**Preuve pour $q \\le -1$ :** $|q| \\ge 1$ donc $|q^n| = |q|^n \\ge 1$, tandis que $q^{2p} \\ge 1$ et $q^{2p+1} \\le -1$ : la suite ne peut tendre ni vers $0$ ni vers $\\pm\\infty$, et n'admet pas de limite finie non nulle (sinon $q = \\frac{q^{n+1}}{q^n} \\to 1$, absurde)."
+          ],
+          "intrus": [
+            "Pour démontrer le cas $-1 < q < 1$, il suffit d'appliquer directement l'inégalité de Bernoulli $(1 + a)^n \\ge 1 + na$ avec $a = q - 1 < 0$."
+          ],
+          "correction_complete": "**Propriété (Limite de $(q^n)_{n \\in \\mathbb{N}}$) :**\nSoit $q$ un nombre réel.\n- Si $q > 1$, alors $\\lim_{n \\to +\\infty} q^n = +\\infty$.\n- Si $q = 1$, alors $\\lim_{n \\to +\\infty} q^n = 1$.\n- Si $-1 < q < 1$, alors $\\lim_{n \\to +\\infty} q^n = 0$.\n- Si $q \\le -1$, alors la suite $(q^n)$ n'a pas de limite.\n\n**Démonstration :**\n1. **Cas $q > 1$ :** Posons $a = q - 1 > 0$. D'après l'inégalité de Bernoulli, pour tout $n \\in \\mathbb{N}$, $q^n = (1 + a)^n \\ge 1 + na$. Comme $a > 0$, $\\lim_{n \\to +\\infty} (1 + na) = +\\infty$, donc par comparaison $\\lim_{n \\to +\\infty} q^n = +\\infty$.\n2. **Cas $q = 1$ :** Pour tout $n \\in \\mathbb{N}$, $1^n = 1$, donc $\\lim_{n \\to +\\infty} q^n = 1$.\n3. **Cas $-1 < q < 1$ :**\n   - Si $q = 0$, alors pour tout $n \\ge 1$, $q^n = 0$, donc $\\lim_{n \\to +\\infty} q^n = 0$.\n   - Si $0 < |q| < 1$, alors $Q = \\frac{1}{|q|} > 1$. D'après le cas 1, $\\lim_{n \\to +\\infty} Q^n = +\\infty$. Par passage à l'inverse, $\\lim_{n \\to +\\infty} |q|^n = \\lim_{n \\to +\\infty} \\frac{1}{Q^n} = 0$. Comme $-|q|^n \\le q^n \\le |q|^n$, le théorème des gendarmes donne $\\lim_{n \\to +\\infty} q^n = 0$.\n4. **Cas $q \\le -1$ :** On a $|q| \\ge 1$, donc $|q^n| = |q|^n \\ge 1$ pour tout $n$. De plus, $q^{2p} = (q^2)^p \\ge 1$ et $q^{2p+1} = q \\cdot q^{2p} \\le -1$ : la suite prend alternativement des valeurs supérieures à $1$ et inférieures à $-1$, elle ne peut donc admettre ni limite finie ni limite infinie."
+        },
+        {
+          "id": "p2-q20",
+          "enonce": "En se référant à l'annexe 2.14, sur quelle propriété du programme de terminale l'enseignant peut-il prendre appui pour convaincre que le Flocon de Koch a une aire finie sans avoir à utiliser l'expression de $a_n$ en fonction de $n$ ?",
+          "indice": "Citer le théorème de convergence monotone (« toute suite croissante majorée converge ») figurant dans l'annexe 2.14, en justifiant géométriquement que la suite d'aires $(a_n)$ est croissante et majorée par l'aire du cercle circonscrit au triangle initial.",
+          "etapes_ordonnees": [
+            "L'annexe 2.14 énonce le théorème admis au programme de terminale : **« toute suite croissante majorée converge »**.",
+            "**Croissance de $(a_n)$ :** À chaque étape de construction, on ajoute des triangles équilatéraux à l'extérieur du polygone précédent sans rien retirer, donc le polygone au rang $n$ est inclus dans celui au rang $n + 1$, ce qui assure que $a_{n+1} > a_n$ : la suite $(a_n)$ est croissante.",
+            "**Majoration de $(a_n)$ :** Géométriquement, tous les flocons successifs restent entièrement contenus à l'intérieur du cercle circonscrit au triangle équilatéral initial de rang $0$ (ou dans un hexagone régulier circonscrit).",
+            "Ainsi, pour tout $n \\in \\mathbb{N}$, $a_n$ est majoré par l'aire de ce disque ; étant croissante et majorée, la suite $(a_n)$ converge vers une limite finie."
+          ],
+          "intrus": [
+            "L'enseignant peut s'appuyer sur le théorème des gendarmes en encadrant $a_n$ entre $0$ et le périmètre $p_n$."
+          ],
+          "correction_complete": "L'enseignant peut s'appuyer sur le **théorème de convergence monotone** cité dans l'annexe 2.14 :\n> **« Toute suite croissante majorée converge. »**\n\nEn effet, sans aucun calcul explicite :\n1. **La suite $(a_n)$ est croissante :** À chaque étape $n \\to n + 1$, on ajoute de nouveaux triangles équilatéraux sur les côtés existants ; le domaine polygonal de rang $n$ est donc inclus dans celui de rang $n + 1$, d'où $a_n \\le a_{n+1}$.\n2. **La suite $(a_n)$ est majorée :** On peut montrer géométriquement que chaque étape de construction reste strictement à l'intérieur du cercle circonscrit au triangle équilatéral initial (ou de l'hexagone régulier obtenu en prolongeant les côtés du triangle initial). L'aire $a_n$ est donc majorée pour tout $n \\in \\mathbb{N}$ par l'aire de ce disque.\n\nÉtant croissante et majorée, la suite $(a_n)$ converge nécessairement vers un nombre réel fini : l'aire du Flocon de Koch est donc finie."
+        },
+        {
+          "id": "p2-q21",
+          "enonce": "Proposer une correction de la question 2 de l'annexe 2.11 telle qu'elle pourrait figurer dans un cahier d'élève en admettant la formule de l'aire donnée en annexe 2.15.",
+          "indice": "Utiliser que $-1 < \\frac{4}{9} < 1$ pour déterminer $\\lim_{n \\to +\\infty} \\left(\\frac{4}{9}\\right)^n = 0$, puis calculer la limite de $a_n$ par opérations sur les limites.",
+          "etapes_ordonnees": [
+            "D'après l'annexe 2.15, pour tout $n \\in \\mathbb{N}$, $a_n = \\frac{\\sqrt{3}}{4}\\ell^2 \\left[1 + \\frac{3}{5}\\left(1 - \\left(\\frac{4}{9}\\right)^n\\right)\\right]$ où $\\ell > 0$ est la longueur d'un côté au rang $0$.",
+            "La suite $\\left(\\left(\\frac{4}{9}\\right)^n\\right)_{n \\in \\mathbb{N}}$ est géométrique de raison $q = \\frac{4}{9}$. Comme $-1 < \\frac{4}{9} < 1$, on a $\\lim_{n \\to +\\infty} \\left(\\frac{4}{9}\\right)^n = 0$.",
+            "Par opérations sur les limites, $\\lim_{n \\to +\\infty} \\left[1 + \\frac{3}{5}\\left(1 - \\left(\\frac{4}{9}\\right)^n\\right)\\right] = 1 + \\frac{3}{5}(1 - 0) = \\frac{8}{5}$.",
+            "En multipliant par la constante $\\frac{\\sqrt{3}}{4}\\ell^2$, on obtient $\\lim_{n \\to +\\infty} a_n = \\frac{\\sqrt{3}}{4}\\ell^2 \\times \\frac{8}{5} = \\frac{2\\sqrt{3}}{5}\\ell^2$ (soit $\\frac{8}{5}$ de l'aire du triangle initial)."
+          ],
+          "intrus": [
+            "Comme $\\lim_{n \\to +\\infty} \\left(\\frac{4}{9}\\right)^n = +\\infty$, l'aire délimitée par le Flocon de Koch est infinie."
+          ],
+          "correction_complete": "**Correction de la question 2 :**\n\nD'après la formule admise (annexe 2.15), pour tout entier naturel $n$ :\n$$a_n = \\frac{\\sqrt{3}}{4}\\ell^2 \\left[1 + \\frac{3}{5}\\left(1 - \\left(\\frac{4}{9}\\right)^n\\right)\\right]$$\nLa suite $\\left(\\left(\\frac{4}{9}\\right)^n\\right)_{n \\in \\mathbb{N}}$ est géométrique de raison $q = \\frac{4}{9}$.\nComme $-1 < \\frac{4}{9} < 1$, on a :\n$$\\lim_{n \\to +\\infty} \\left(\\frac{4}{9}\\right)^n = 0$$\nPar opérations sur les limites :\n$$\\lim_{n \\to +\\infty} \\left(1 - \\left(\\frac{4}{9}\\right)^n\\right) = 1 \\implies \\lim_{n \\to +\\infty} \\left[1 + \\frac{3}{5}\\left(1 - \\left(\\frac{4}{9}\\right)^n\\right)\\right] = 1 + \\frac{3}{5} = \\frac{8}{5}$$\nEn multipliant par la constante $\\frac{\\sqrt{3}}{4}\\ell^2$ :\n$$\\lim_{n \\to +\\infty} a_n = \\frac{\\sqrt{3}}{4}\\ell^2 \\times \\frac{8}{5} = \\frac{2\\sqrt{3}}{5}\\ell^2$$\n\n**Conclusion :** L'aire délimitée par le Flocon de Koch est égale à $\\frac{2\\sqrt{3}}{5}\\ell^2$ unités d'aire (soit les $\\frac{8}{5}$ de l'aire du triangle équilatéral initial)."
+        },
+        {
+          "id": "p2-q22",
+          "enonce": "Rédiger un énoncé d'exercice qui permettrait à des élèves de terminale suivant l'enseignement de spécialité mathématiques de démontrer l'expression de $a_n$ donnée en annexe 2.15.",
+          "indice": "Structurer l'exercice en questions progressives : calcul de $a_0$, détermination du nombre de côtés $c_n$ et de la longueur $u_n$ d'un côté au rang $n$, calcul de l'aire ajoutée $a_{n+1} - a_n$, puis sommation géométrique télescopique.",
+          "etapes_ordonnees": [
+            "**Questions 1 et 2 (initialisation et grandeurs géométriques au rang $n$) :** Faire calculer l'aire $a_0 = \\frac{\\sqrt{3}}{4}\\ell^2$ du triangle initial, puis demander d'exprimer en fonction de $n \\in \\mathbb{N}$ le nombre de côtés $c_n = 3 \\times 4^n$ et la longueur d'un côté $u_n = \\frac{\\ell}{3^n}$ du polygone de rang $n$.",
+            "**Question 3 (aire ajoutée entre les rangs $n$ et $n + 1$) :** Faire établir l'aire d'un des nouveaux petits triangles équilatéraux construits à l'étape $n + 1$ (de côté $u_{n+1}$), puis en déduire que pour tout $n \\in \\mathbb{N}$, $a_{n+1} - a_n = c_n \\times \\frac{\\sqrt{3}}{4} u_{n+1}^2 = \\frac{\\sqrt{3}}{12}\\ell^2 \\left(\\frac{4}{9}\\right)^n$.",
+            "**Question 4 (somme des termes d'une suite géométrique) :** En remarquant que $a_n = a_0 + \\sum_{k=0}^{n-1} (a_{k+1} - a_k)$ pour $n \\ge 1$, faire appliquer la formule de la somme des termes consécutifs d'une suite géométrique de raison $\\frac{4}{9}$ pour obtenir la formule de l'annexe 2.15."
+          ],
+          "intrus": [
+            "Énoncé : « Montrer directement sans question intermédiaire que $a_n = \\frac{\\sqrt{3}}{4}\\ell^2 \\left[1 + \\frac{3}{5}\\left(1 - \\left(\\frac{4}{9}\\right)^n\\right)\\right]$. »"
+          ],
+          "correction_complete": "**Énoncé d'exercice proposé (Terminale Spécialité Mathématiques) :**\n\n> On considère un triangle équilatéral de côté $\\ell > 0$ au rang $0$, et l'on note $a_n$ l'aire du polygone obtenu à l'étape $n$ de la construction du Flocon de Koch ($n \\in \\mathbb{N}$).\n>\n> **1.** Démontrer que l'aire du triangle initial vaut $a_0 = \\frac{\\sqrt{3}}{4}\\ell^2$.\n> **2.** Pour tout entier naturel $n$, on note $c_n$ le nombre de côtés du polygone de rang $n$ et $u_n$ la longueur d'un de ces côtés.\n>    a) Déterminer la nature des suites $(c_n)$ et $(u_n)$, puis exprimer $c_n$ et $u_n$ en fonction de $n$.\n>    b) Justifier que pour passer de l'étape $n$ à l'étape $n + 1$, on ajoute $c_n$ triangles équilatéraux de côté $u_{n+1}$.\n> **3.** En déduire que, pour tout entier naturel $n$ :\n>    $$a_{n+1} - a_n = \\frac{\\sqrt{3}}{12}\\ell^2 \\left(\\frac{4}{9}\\right)^n$$\n> **4.** À l'aide de la formule donnant la somme des termes consécutifs d'une suite géométrique, démontrer que pour tout entier naturel $n$ :\n>    $$a_n = \\frac{\\sqrt{3}}{4}\\ell^2 \\left[1 + \\frac{3}{5}\\left(1 - \\left(\\frac{4}{9}\\right)^n\\right)\\right]$$"
+        }
+      ]
+    }
+  ]
+}

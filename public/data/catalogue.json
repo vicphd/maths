@@ -15,6 +15,20 @@
       "session": "2026",
       "epreuve": "Épreuve 2 : Critique de copies & Hyperplans",
       "url": "./data/capes-2026-epreuve2.json"
+    },
+    {
+      "id": "capes-2026-ebe-mat-1",
+      "titre": "CAPES Troisième concours (Bac+5) - Session 2026 - Épreuve 1",
+      "session": "2026",
+      "epreuve": "Épreuve 1",
+      "url": "./data/capes-5-2026-epreuve1.json"
+    },
+    {
+      "id": "capes-2026-ebe-mat-2",
+      "titre": "CAPES Troisième concours (Bac+5) - Session 2026 - Épreuve 2",
+      "session": "2026",
+      "epreuve": "Épreuve 2",
+      "url": "./data/capes-5-2026-epreuve2.json"
     }
   ]
 }

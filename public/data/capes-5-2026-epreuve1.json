@@ -1,0 +1,1282 @@
+{
+  "id": "capes-2026-ebe-mat-1",
+  "titre": "CAPES et CAFEP Externe - Troisième concours - Session 2026 - Mathématiques (Épreuve disciplinaire EBE MAT 1)",
+  "exercices": [
+    {
+      "id": "pb1",
+      "titre": "Problème 1 : Vrai-Faux",
+      "contexte": "Pour chacun des items suivants, préciser si l'assertion finale est vraie ou fausse et justifier la réponse donnée. Une réponse non argumentée ne sera pas prise en compte. On note $\\mathbb{N}$ l'ensemble des entiers naturels, $\\mathbb{N}^* = \\mathbb{N} \\setminus \\{0\\}$, $\\mathbb{R}$ l'ensemble des réels, $\\mathbb{R}^* = \\mathbb{R} \\setminus \\{0\\}$ et $\\mathbb{C}$ l'ensemble des complexes.",
+      "questions": [
+        {
+          "id": "pb1-q1",
+          "enonce": "Soient $x$ et $y$ deux nombres réels tels que $2 \\le x \\le 6$ et $3 \\le y \\le 4$. On a : $-1 \\le x - y \\le 2$.",
+          "indice": "On ne soustrait pas deux inégalités membre à membre ; il faut d'abord encadrer $-y$ puis additionner.",
+          "etapes_ordonnees": [
+            "Par passage à l'opposé (qui renverse le sens des inégalités), l'encadrement $3 \\le y \\le 4$ devient $-4 \\le -y \\le -3$.",
+            "On additionne membre à membre les inégalités de même sens $2 \\le x \\le 6$ et $-4 \\le -y \\le -3$.",
+            "On obtient ainsi $2 - 4 \\le x - y \\le 6 - 3$, soit $-2 \\le x - y \\le 3$.",
+            "Pour $x = 2$ et $y = 4$, on a $x - y = -2 \\notin [-1, 2]$, donc l'assertion est fausse."
+          ],
+          "intrus": [
+            "En soustrayant membre à membre $2 \\le x \\le 6$ et $3 \\le y \\le 4$, on obtient $2 - 3 \\le x - y \\le 6 - 4$, d'où $-1 \\le x - y \\le 2$."
+          ],
+          "correction_complete": "**Faux.**\n\nOn ne peut pas soustraire membre à membre des encadrements de même sens. On procède par addition après passage à l'opposé :\n- Comme $3 \\le y \\le 4$, on a $-4 \\le -y \\le -3$.\n- En ajoutant membre à membre $2 \\le x \\le 6$ et $-4 \\le -y \\le -3$, on obtient :\n$$2 - 4 \\le x - y \\le 6 - 3 \\iff -2 \\le x - y \\le 3$$\n\n**Contre-exemple :** En prenant $x = 2$ et $y = 4$ (qui vérifient bien les hypothèses), on a $x - y = -2$, qui n'appartient pas à $[-1, 2]$."
+        },
+        {
+          "id": "pb1-q2",
+          "enonce": "La cotisation annuelle d'une assurance automobile a augmenté de $35\\%$ de sa valeur initiale en dix ans. Le taux d'évolution annuel moyen de la cotisation pendant cette période est de $3,5\\%$.",
+          "indice": "Relier le coefficient multiplicateur global sur $10$ ans au coefficient multiplicateur annuel moyen $1 + t_m$.",
+          "etapes_ordonnees": [
+            "Une augmentation globale de $35\\%$ correspond à un coefficient multiplicateur global $C = 1 + 0,35 = 1,35$.",
+            "Si $t_m$ est le taux d'évolution annuel moyen sur $10$ ans, alors $(1 + t_m)^{10} = 1,35$, soit $t_m = 1,35^{1/10} - 1$.",
+            "Or, pour un taux de $3,5\\%$, on aurait $(1 + 0,035)^{10} = 1,035^{10} > 1 + 10 \\times 0,035 = 1,35$ d'après l'inégalité de Bernoulli.",
+            "Ainsi $t_m \\approx 0,03046$ (soit environ $3,05\\% \\ne 3,5\\%$), donc l'assertion est fausse."
+          ],
+          "intrus": [
+            "Sur $10$ ans, le taux moyen s'obtient en divisant le taux global par le nombre d'années, soit $\\frac{35\\%}{10} = 3,5\\%$."
+          ],
+          "correction_complete": "**Faux.**\n\nUne augmentation de $35\\%$ correspond à un coefficient multiplicateur global de $C = 1 + 0,35 = 1,35$.\nLe taux d'évolution annuel moyen $t_m$ sur $10$ ans vérifie :\n$$(1 + t_m)^{10} = 1,35 \\iff t_m = 1,35^{\\frac{1}{10}} - 1$$\nOr, par l'inégalité de Bernoulli (strictement appliquée pour $x = 0,035 > 0$ et $n = 10 \\ge 2$) :\n$$(1 + 0,035)^{10} > 1 + 10 \\times 0,035 = 1,35$$\nOn a donc $t_m < 0,035$ (plus précisément $t_m \\approx 3,05\\%$). L'assertion est donc fausse."
+        },
+        {
+          "id": "pb1-q3",
+          "enonce": "On considère le polynôme $P$ donné par $P(X) = 2X^3 + 5X^2 - X - 6$. Le polynôme $P$ peut être factorisé dans $\\mathbb{R}[X]$ par $(X - 1)$ et $(X - 2)$.",
+          "indice": "Un polynôme est factorisable par $(X - a)$ si et seulement si $a$ est une racine de ce polynôme.",
+          "etapes_ordonnees": [
+            "Dans $\\mathbb{R}[X]$, un polynôme $P$ est divisible par $(X - a)$ si et seulement si $P(a) = 0$.",
+            "On calcule $P(1) = 2(1)^3 + 5(1)^2 - 1 - 6 = 2 + 5 - 1 - 6 = 0$, donc $P$ est factorisable par $(X - 1)$.",
+            "On calcule ensuite $P(2) = 2(2)^3 + 5(2)^2 - 2 - 6 = 16 + 20 - 8 = 28 \\ne 0$.",
+            "Puisque $2$ n'est pas racine de $P$, $P$ n'est pas factorisable par $(X - 2)$ et l'assertion est fausse."
+          ],
+          "intrus": [
+            "On calcule $P(-2) = 2(-8) + 5(4) - (-2) - 6 = 0$, donc $-2$ est racine et $P$ est factorisable par $(X - 2)$."
+          ],
+          "correction_complete": "**Faux.**\n\nUn polynôme $P \\in \\mathbb{R}[X]$ est factorisable par $(X - a)$ si et seulement si $P(a) = 0$.\n- Pour $a = 1$ : $P(1) = 2 + 5 - 1 - 6 = 0$, donc $P$ est bien factorisable par $(X - 1)$.\n- Pour $a = 2$ : $P(2) = 2 \\times 8 + 5 \\times 4 - 2 - 6 = 16 + 20 - 8 = 28 \\ne 0$.\n\nComme $2$ n'est pas racine de $P$, le polynôme $P$ n'est pas factorisable par $(X - 2)$ (il est en revanche factorisable par $(X + 2)$ car $P(-2) = 0$)."
+        },
+        {
+          "id": "pb1-q4",
+          "enonce": "Soient $a, b, c$ trois nombres entiers naturels non nuls, distincts deux à deux. La somme des inverses de ces trois nombres n'est pas un nombre décimal.",
+          "indice": "Tester des petites valeurs d'entiers naturels non nuls distincts (comme des puissances de $2$ et de $5$).",
+          "etapes_ordonnees": [
+            "Un nombre rationnel est décimal s'il peut s'écrire sous la forme $\\frac{k}{10^n}$ avec $k \\in \\mathbb{Z}$ et $n \\in \\mathbb{N}$.",
+            "Choisissons trois entiers naturels non nuls distincts dont les inverses sont des nombres décimaux simples : $a = 1$, $b = 2$ et $c = 4$.",
+            "La somme de leurs inverses vaut $\\frac{1}{1} + \\frac{1}{2} + \\frac{1}{4} = 1 + 0,5 + 0,25 = 1,75 = \\frac{175}{10^2}$.",
+            "Comme $1,75$ est un nombre décimal, ce contre-exemple prouve que l'assertion est fausse."
+          ],
+          "intrus": [
+            "La somme $\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} = \\frac{bc + ac + ab}{abc}$ a un dénominateur divisible par au moins un nombre premier différent de $2$ et $5$, donc elle n'est jamais décimale."
+          ],
+          "correction_complete": "**Faux.**\n\nPour montrer que l'assertion universelle est fausse, il suffit d'exhiber un contre-exemple.\nPrenons $a = 1$, $b = 2$ et $c = 4$, qui sont bien trois entiers naturels non nuls et distincts deux à deux.\nLa somme de leurs inverses est :\n$$\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} = 1 + \\frac{1}{2} + \\frac{1}{4} = 1,75 = \\frac{175}{10^2}$$\nC'est un nombre décimal. L'assertion est donc fausse."
+        },
+        {
+          "id": "pb1-q5",
+          "enonce": "Toute suite numérique réelle convergente est bornée.",
+          "indice": "Utiliser la définition de la convergence avec $\\varepsilon = 1$ pour borner la suite à partir d'un certain rang $N$, puis traiter les premiers termes.",
+          "etapes_ordonnees": [
+            "Soit $(u_n)_{n \\in \\mathbb{N}}$ une suite réelle convergeant vers un réel $\\ell$.",
+            "En appliquant la définition de la convergence pour $\\varepsilon = 1$, il existe un rang $N \\in \\mathbb{N}$ tel que pour tout $n \\ge N$, $|u_n - \\ell| \\le 1$, d'où $|u_n| \\le |\\ell| + 1$.",
+            "Les termes d'indices $0 \\le n < N$ sont en nombre fini ; on pose $M = \\max(|u_0|, |u_1|, \\dots, |u_{N-1}|, |\\ell| + 1)$.",
+            "Alors pour tout $n \\in \\mathbb{N}$, $|u_n| \\le M$, ce qui prouve que $(u_n)$ est bornée et que l'assertion est vraie."
+          ],
+          "intrus": [
+            "Par réciproque du théorème de Bolzano-Weierstrass, toute suite convergente est monotone et donc bornée."
+          ],
+          "correction_complete": "**Vrai.**\n\nSoit $(u_n)_{n \\in \\mathbb{N}}$ une suite réelle convergeant vers une limite finie $\\ell \\in \\mathbb{R}$.\nPar définition de la limite appliquée à $\\varepsilon = 1$, il existe un entier naturel $N$ tel que :\n$$\\forall n \\ge N, \\quad |u_n - \\ell| \\le 1$$\nPar l'inégalité triangulaire, pour tout $n \\ge N$ :\n$$|u_n| = |(u_n - \\ell) + \\ell| \\le |u_n - \\ell| + |\\ell| \\le 1 + |\\ell|$$\nEn posant $M = \\max\\big(|u_0|, |u_1|, \\dots, |u_{N-1}|, 1 + |\\ell|\\big)$ (qui existe car c'est le maximum d'un ensemble fini non vide), on a pour tout $n \\in \\mathbb{N}$, $|u_n| \\le M$. La suite $(u_n)$ est donc bornée."
+        },
+        {
+          "id": "pb1-q6",
+          "enonce": "La fonction $f : x \\mapsto 2^x$ est définie, dérivable sur $\\mathbb{R}$ et sa dérivée est la fonction $f'$ définie, pour tout réel $x$, par $f'(x) = x 2^{x-1}$.",
+          "indice": "Réécrire $2^x$ à l'aide de la fonction exponentielle et du logarithme népérien avant de dériver.",
+          "etapes_ordonnees": [
+            "Par définition de l'exponentielle de base $2$, pour tout $x \\in \\mathbb{R}$, $f(x) = 2^x = e^{x \\ln(2)}$.",
+            "La fonction $f$ est dérivable sur $\\mathbb{R}$ comme composée de fonctions dérivables.",
+            "En appliquant la formule $(e^u)' = u' e^u$ avec $u(x) = x \\ln(2)$, on obtient $f'(x) = \\ln(2) e^{x \\ln(2)} = \\ln(2) 2^x$.",
+            "Pour $x = 0$, $f'(0) = \\ln(2) \\ne 0$, donc l'expression proposée est fausse."
+          ],
+          "intrus": [
+            "D'après la formule de dérivation des fonctions puissances $(x^n)' = n x^{n-1}$, on a bien $(2^x)' = x 2^{x-1}$."
+          ],
+          "correction_complete": "**Faux.**\n\nLa formule $(x^\\alpha)' = \\alpha x^{\\alpha-1}$ s'applique lorsque l'exposant $\\alpha$ est constant et la variable $x$ est à la base, ce qui n'est pas le cas ici.\nPour tout réel $x$, on a :\n$$f(x) = 2^x = e^{x \\ln(2)}$$\nLa fonction $f$ est bien définie et dérivable sur $\\mathbb{R}$, et pour tout $x \\in \\mathbb{R}$ :\n$$f'(x) = \\ln(2) e^{x \\ln(2)} = \\ln(2) \\cdot 2^x$$\nEn particulier, $f'(0) = \\ln(2) \\ne 0$, ce qui contredit la formule proposée."
+        },
+        {
+          "id": "pb1-q7",
+          "enonce": "Soit la suite $(u_n)_{n \\in \\mathbb{N}^*}$ définie pour tout $n \\in \\mathbb{N}^*$ par $u_n = \\frac{1}{n^2} + \\frac{2}{n^2} + \\dots + \\frac{n}{n^2}$. La suite $(u_n)_{n \\in \\mathbb{N}^*}$ converge vers $0$.",
+          "indice": "Calculer la somme des $n$ premiers entiers naturels non nuls au numérateur avant de passer à la limite.",
+          "etapes_ordonnees": [
+            "Pour tout $n \\in \\mathbb{N}^*$, on factorise par $\\frac{1}{n^2}$ : $u_n = \\frac{1 + 2 + \\dots + n}{n^2}$.",
+            "La somme des $n$ premiers entiers naturels non nuls vaut $\\sum_{k=1}^n k = \\frac{n(n+1)}{2}$.",
+            "On simplifie l'expression : $u_n = \\frac{n(n+1)}{2n^2} = \\frac{n+1}{2n} = \\frac{1}{2} + \\frac{1}{2n}$.",
+            "Lorsque $n \\to +\\infty$, $\\lim_{n \\to +\\infty} u_n = \\frac{1}{2} \\ne 0$, donc l'assertion est fausse."
+          ],
+          "intrus": [
+            "Chaque terme $\\frac{k}{n^2}$ tend vers $0$ lorsque $n \\to +\\infty$, donc par somme de limites, $u_n$ converge vers $0$."
+          ],
+          "correction_complete": "**Faux.**\n\nOn ne peut pas appliquer l'opération de limite d'une somme car le nombre de termes de la somme dépend de $n$.\nPour tout $n \\in \\mathbb{N}^*$, on a :\n$$u_n = \\frac{1 + 2 + \\dots + n}{n^2} = \\frac{n(n+1)}{2n^2} = \\frac{n+1}{2n} = \\frac{1}{2} + \\frac{1}{2n}$$\nAinsi, $\\lim_{n \\to +\\infty} u_n = \\frac{1}{2} \\ne 0$. L'assertion est donc fausse."
+        },
+        {
+          "id": "pb1-q8",
+          "enonce": "La fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = x|x|$ est dérivable sur $\\mathbb{R}$.",
+          "indice": "Distinguer les intervalles $]-\\infty, 0[$ et $]0, +\\infty[$, puis étudier le taux d'accroissement de $f$ en $0$.",
+          "etapes_ordonnees": [
+            "Pour $x > 0$, $f(x) = x^2$, donc $f$ est dérivable sur $]0, +\\infty[$ avec $f'(x) = 2x$.",
+            "Pour $x < 0$, $f(x) = -x^2$, donc $f$ est dérivable sur $]-\\infty, 0[$ avec $f'(x) = -2x$.",
+            "En $0$, le taux d'accroissement vaut $\\frac{f(h) - f(0)}{h} = \\frac{h|h|}{h} = |h|$ pour tout $h \\ne 0$.",
+            "Comme $\\lim_{h \\to 0} |h| = 0$, $f$ est dérivable en $0$ avec $f'(0) = 0$, donc $f$ est dérivable sur $\\mathbb{R}$ et l'assertion est vraie."
+          ],
+          "intrus": [
+            "La fonction valeur absolue n'est pas dérivable en $0$, donc par produit, la fonction $x \\mapsto x|x|$ n'est pas dérivable en $0$."
+          ],
+          "correction_complete": "**Vrai.**\n\n- Sur $]0, +\\infty[$, $f(x) = x^2$, donc $f$ est dérivable sur $]0, +\\infty[$ et $f'(x) = 2x$.\n- Sur $]-\\infty, 0[$, $f(x) = -x^2$, donc $f$ est dérivable sur $]-\\infty, 0[$ et $f'(x) = -2x$.\n- En $0$, pour tout $h \\ne 0$, le taux d'accroissement est :\n$$\\frac{f(h) - f(0)}{h} = \\frac{h|h| - 0}{h} = |h|$$\nComme $\\lim_{h \\to 0} |h| = 0$, $f$ est dérivable en $0$ avec $f'(0) = 0$.\n\nPar conséquent, $f$ est dérivable sur $\\mathbb{R}$ tout entier (avec $f'(x) = 2|x|$)."
+        },
+        {
+          "id": "pb1-q9",
+          "enonce": "Soit la suite $(I_n)_{n \\in \\mathbb{N}}$ définie pour tout $n \\in \\mathbb{N}$ par $I_n = \\int_0^1 \\frac{t^n}{1 + t^2} \\, dt$. La suite $(I_n)_{n \\in \\mathbb{N}}$ converge.",
+          "indice": "Encadrer l'intégrande $\\frac{t^n}{1+t^2}$ sur $[0, 1]$ et appliquer le théorème des gendarmes.",
+          "etapes_ordonnees": [
+            "Pour tout $t \\in [0, 1]$ et tout $n \\in \\mathbb{N}$, on a $1 + t^2 \\ge 1 > 0$ et $t^n \\ge 0$.",
+            "On en déduit l'encadrement $0 \\le \\frac{t^n}{1 + t^2} \\le t^n$ sur $[0, 1]$.",
+            "Par croissance de l'intégrale sur $[0, 1]$ ($0 < 1$), on obtient $0 \\le I_n \\le \\int_0^1 t^n \\, dt = \\frac{1}{n+1}$.",
+            "Comme $\\lim_{n \\to +\\infty} \\frac{1}{n+1} = 0$, le théorème des gendarmes assure que $(I_n)$ converge vers $0$, donc l'assertion est vraie."
+          ],
+          "intrus": [
+            "La fonction $t \\mapsto \\frac{t^n}{1 + t^2}$ n'admet pas de primitive explicite élémentaire, donc on ne peut pas conclure à la convergence de $(I_n)$."
+          ],
+          "correction_complete": "**Vrai.**\n\nPour tout entier $n \\in \\mathbb{N}$ et tout réel $t \\in [0, 1]$, on a $t^n \\ge 0$ et $1 + t^2 \\ge 1$, ce qui donne l'encadrement :\n$$0 \\le \\frac{t^n}{1 + t^2} \\le t^n$$\nPar croissance de l'intégrale sur $[0, 1]$ :\n$$0 \\le I_n \\le \\int_0^1 t^n \\, dt = \\left[\\frac{t^{n+1}}{n+1}\\right]_0^1 = \\frac{1}{n+1}$$\nComme $\\lim_{n \\to +\\infty} \\frac{1}{n+1} = 0$, d'après le théorème des gendarmes, la suite $(I_n)_{n \\in \\mathbb{N}}$ converge (et sa limite vaut $0$)."
+        },
+        {
+          "id": "pb1-q10",
+          "enonce": "Soit une fonction $f$ définie et dérivable sur $\\mathbb{R}$. On suppose que la fonction $f$ est paire. La fonction dérivée de la fonction $f$ est impaire.",
+          "indice": "Dériver l'égalité $f(-x) = f(x)$ par rapport à $x$ sur $\\mathbb{R}$.",
+          "etapes_ordonnees": [
+            "L'ensemble $\\mathbb{R}$ est symétrique par rapport à $0$ et $f$ étant paire, on a pour tout $x \\in \\mathbb{R}$, $f(-x) = f(x)$.",
+            "La fonction $g : x \\mapsto f(-x)$ est dérivable sur $\\mathbb{R}$ comme composée de $x \\mapsto -x$ et de $f$.",
+            "En dérivant l'égalité $f(-x) = f(x)$, on obtient pour tout $x \\in \\mathbb{R}$, $-f'(-x) = f'(x)$.",
+            "Ainsi, pour tout $x \\in \\mathbb{R}$, $f'(-x) = -f'(x)$, ce qui prouve que $f'$ est impaire et que l'assertion est vraie."
+          ],
+          "intrus": [
+            "La parité d'une fonction est conservée par dérivation, donc la dérivée d'une fonction paire est également paire."
+          ],
+          "correction_complete": "**Vrai.**\n\nLe domaine de définition $\\mathbb{R}$ est symétrique par rapport à $0$. Comme $f$ est paire, on a :\n$$\\forall x \\in \\mathbb{R}, \\quad f(-x) = f(x)$$\nPar composition de fonctions dérivables sur $\\mathbb{R}$, la fonction $x \\mapsto f(-x)$ est dérivable sur $\\mathbb{R}$ de dérivée $x \\mapsto -f'(-x)$.\nEn dérivant l'égalité précédente pour tout $x \\in \\mathbb{R}$ :\n$$-f'(-x) = f'(x) \\iff f'(-x) = -f'(x)$$\nLa fonction dérivée $f'$ est donc bien impaire."
+        },
+        {
+          "id": "pb1-q11",
+          "enonce": "Soit une fonction $f$ définie et continue sur $\\mathbb{R}$. On suppose que la fonction $f$ est paire. Toute primitive de la fonction $f$ est impaire.",
+          "indice": "Penser au fait que deux primitives d'une même fonction sur $\\mathbb{R}$ diffèrent d'une constante, et qu'une fonction impaire s'annule en $0$.",
+          "etapes_ordonnees": [
+            "Une fonction $F$ impaire définie sur $\\mathbb{R}$ vérifie nécessairement $F(-0) = -F(0)$, soit $F(0) = 0$.",
+            "Prenons pour contre-exemple la fonction constante $f(x) = 1$, qui est continue et paire sur $\\mathbb{R}$.",
+            "La fonction $F$ définie sur $\\mathbb{R}$ par $F(x) = x + 1$ est une primitive de $f$ sur $\\mathbb{R}$.",
+            "Or $F(0) = 1 \\ne 0$ (ou $F(-1) = 0 \\ne -F(1) = -2$), donc $F$ n'est pas impaire et l'assertion est fausse."
+          ],
+          "intrus": [
+            "Comme la dérivée d'une fonction impaire est paire, toute primitive d'une fonction paire est nécessairement impaire."
+          ],
+          "correction_complete": "**Faux.**\n\nSeule l'unique primitive de $f$ s'annulant en $0$ (à savoir $x \\mapsto \\int_0^x f(t)\\,dt$) est impaire ; les autres en diffèrent d'une constante non nulle.\n\n**Contre-exemple :** Soit $f : x \\mapsto 1$, continue et paire sur $\\mathbb{R}$. La fonction $F : x \\mapsto x + 1$ est une primitive de $f$ sur $\\mathbb{R}$. Or $F(0) = 1 \\ne 0$, donc $F$ n'est pas impaire."
+        },
+        {
+          "id": "pb1-q12",
+          "enonce": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x) = e^{x^2}$. On note $F$ une primitive de $f$ sur $\\mathbb{R}$. La fonction $F$ est convexe sur $\\mathbb{R}$.",
+          "indice": "La convexité d'une fonction deux fois dérivable sur un intervalle est liée au signe de sa dérivée seconde.",
+          "etapes_ordonnees": [
+            "Par définition d'une primitive, $F$ est dérivable sur $\\mathbb{R}$ et $F' = f$.",
+            "Or $f : x \\mapsto e^{x^2}$ est dérivable sur $\\mathbb{R}$ comme composée de fonctions dérivables, donc $F$ est deux fois dérivable sur $\\mathbb{R}$.",
+            "Sa dérivée seconde est $F''(x) = f'(x) = 2x e^{x^2}$.",
+            "Pour $x < 0$, $F''(x) < 0$, donc $F$ est concave sur $]-\\infty, 0]$ et non convexe sur $\\mathbb{R}$ : l'assertion est fausse."
+          ],
+          "intrus": [
+            "Comme $F'(x) = f(x) = e^{x^2} > 0$ pour tout $x \\in \\mathbb{R}$, la dérivée de $F$ est strictement positive, donc $F$ est convexe sur $\\mathbb{R}$."
+          ],
+          "correction_complete": "**Faux.**\n\nLa fonction $F$ est une primitive de $f$, donc $F' = f$. Comme $f : x \\mapsto e^{x^2}$ est dérivable sur $\\mathbb{R}$, $F$ est deux fois dérivable sur $\\mathbb{R}$ et pour tout $x \\in \\mathbb{R}$ :\n$$F''(x) = f'(x) = 2x e^{x^2}$$\nComme $e^{x^2} > 0$, $F''(x)$ est du signe de $x$. Pour $x < 0$, on a $F''(x) < 0$, ce qui signifie que $F$ est strictement concave sur $]-\\infty, 0]$. Ainsi, $F$ n'est pas convexe sur $\\mathbb{R}$."
+        },
+        {
+          "id": "pb1-q13",
+          "enonce": "Soit la fonction $f$ définie sur $\\mathbb{R}^*$ par $f(x) = x + \\ln|e^x - 1|$. L'équation $f(x) = 0$ admet exactement deux solutions réelles.",
+          "indice": "Résoudre $f(x) = 0$ en isolant le logarithme et en passant à l'exponentielle, en distinguant les signes de $e^x - 1$.",
+          "etapes_ordonnees": [
+            "Pour $x \\in \\mathbb{R}^*$, $f(x) = 0 \\iff \\ln|e^x - 1| = -x \\iff |e^x - 1| = e^{-x}$.",
+            "Si $x > 0$, alors $e^x > 1$ et l'équation devient $e^x - 1 = e^{-x}$, soit $(e^x)^2 - e^x - 1 = 0$ en multipliant par $e^x$.",
+            "Le trinôme $X^2 - X - 1 = 0$ admet une unique racine strictement supérieure à $1$, à savoir $\\varphi = \\frac{1 + \\sqrt{5}}{2}$, d'où une unique solution $x_1 = \\ln(\\varphi) > 0$.",
+            "Si $x < 0$, alors $e^x < 1$ et l'équation devient $1 - e^x = e^{-x}$, soit $(e^x)^2 - e^x + 1 = 0$, de discriminant $\\Delta = -3 < 0$ (aucune solution) : il y a donc une seule solution réelle et l'assertion est fausse."
+          ],
+          "intrus": [
+            "L'équation $|e^x - 1| = e^{-x}$ équivaut à $e^x - 1 = e^{-x}$ ou $e^x - 1 = -e^{-x}$, ce qui donne deux polynômes du second degré en $e^x$ fournissant chacun une racine."
+          ],
+          "correction_complete": "**Faux.**\n\nSoit $x \\in \\mathbb{R}^*$. On a :\n$$f(x) = 0 \\iff \\ln|e^x - 1| = -x \\iff |e^x - 1| = e^{-x}$$\n- **Cas 1 : $x > 0$.** Alors $e^x > 1$, donc $|e^x - 1| = e^x - 1$. L'équation s'écrit :\n$$e^x - 1 = e^{-x} \\iff e^{2x} - e^x - 1 = 0$$\nPosons $X = e^x > 1$. L'équation $X^2 - X - 1 = 0$ a pour discriminant $\\Delta = 5 > 0$ et admet une unique solution dans $]1, +\\infty[$ : $X_1 = \\frac{1 + \\sqrt{5}}{2}$. D'où une unique solution strictement positive : $x_1 = \\ln\\left(\\frac{1 + \\sqrt{5}}{2}\\right)$.\n\n- **Cas 2 : $x < 0$.** Alors $0 < e^x < 1$, donc $|e^x - 1| = 1 - e^x$. L'équation s'écrit :\n$$1 - e^x = e^{-x} \\iff e^{2x} - e^x + 1 = 0$$\nEn posant $X = e^x$, le discriminant de $X^2 - X + 1 = 0$ est $\\Delta = (-1)^2 - 4 = -3 < 0$. Il n'y a donc aucune solution dans $]-\\infty, 0[$.\n\nL'équation $f(x) = 0$ admet donc une unique solution réelle, et non deux."
+        },
+        {
+          "id": "pb1-q14",
+          "enonce": "Soit $n \\in \\mathbb{N}^*$. Si $n$ est un nombre premier alors $n! + 1$ est premier.",
+          "indice": "Tester les premiers nombres premiers $n = 2, 3, 5, 7, 11$ jusqu'à trouver une factorisation.",
+          "etapes_ordonnees": [
+            "Testons les premières valeurs de nombres premiers $n$ : pour $n = 2$, $2! + 1 = 3$ (premier) ; pour $n = 3$, $3! + 1 = 7$ (premier).",
+            "Pour $n = 5$, $5! + 1 = 121 = 11^2$.",
+            "Or $5$ est bien un nombre premier, mais $121$ est divisible par $11$ et n'est donc pas premier.",
+            "Ce contre-exemple prouve que l'assertion est fausse."
+          ],
+          "intrus": [
+            "Aucun entier $k \\in \\{2, \\dots, n\\}$ ne divise $n! + 1$ car le reste de la division euclidienne de $n! + 1$ par $k$ vaut $1$, donc $n! + 1$ est toujours premier."
+          ],
+          "correction_complete": "**Faux.**\n\nLa démonstration d'Euclide montre seulement que $n! + 1$ n'admet aucun diviseur premier inférieur ou égal à $n$, mais il peut admettre des diviseurs premiers strictement supérieurs à $n$.\n\n**Contre-exemple :** Prenons $n = 5$, qui est un nombre premier. On a :\n$$5! + 1 = 120 + 1 = 121 = 11 \\times 11$$\nAinsi, $5! + 1$ est composé, ce qui infirme l'assertion."
+        },
+        {
+          "id": "pb1-q15",
+          "enonce": "Pour tout $n \\in \\mathbb{N}$, l'entier $n(n^2 + 5)$ est divisible par $3$.",
+          "indice": "Effectuer une disjonction de cas modulo $3$ (ou remarquer que $n^2 + 5 \\equiv n^2 - 1 \\pmod 3$).",
+          "etapes_ordonnees": [
+            "Pour tout $n \\in \\mathbb{N}$, on a $5 \\equiv -1 \\pmod 3$, donc $n(n^2 + 5) \\equiv n(n^2 - 1) = (n - 1)n(n + 1) \\pmod 3$.",
+            "Par disjonction de cas modulo $3$ : si $n \\equiv 0 \\pmod 3$, alors $n(n^2 + 5) \\equiv 0 \\pmod 3$.",
+            "Si $n \\equiv 1 \\pmod 3$ ou $n \\equiv 2 \\pmod 3$, alors $n^2 \\equiv 1 \\pmod 3$, d'où $n^2 + 5 \\equiv 6 \\equiv 0 \\pmod 3$.",
+            "Dans tous les cas, $n(n^2 + 5) \\equiv 0 \\pmod 3$, donc $3$ divise $n(n^2 + 5)$ et l'assertion est vraie."
+          ],
+          "intrus": [
+            "Pour $n = 2$, $n^2 + 5 = 9$ est divisible par $3$, mais pour $n = 3$, $n^2 + 5 = 14$ n'est pas divisible par $3$, donc l'assertion est fausse."
+          ],
+          "correction_complete": "**Vrai.**\n\nRaisonnons par congruences modulo $3$ :\n- Si $n \\equiv 0 \\pmod 3$, alors $n(n^2 + 5) \\equiv 0 \\pmod 3$.\n- Si $n \\equiv 1 \\pmod 3$, alors $n^2 + 5 \\equiv 1^2 + 5 = 6 \\equiv 0 \\pmod 3$, donc $n(n^2 + 5) \\equiv 0 \\pmod 3$.\n- Si $n \\equiv 2 \\pmod 3$, alors $n^2 + 5 \\equiv 2^2 + 5 = 9 \\equiv 0 \\pmod 3$, donc $n(n^2 + 5) \\equiv 0 \\pmod 3$.\n\n(On peut aussi noter que $n(n^2 + 5) = n(n^2 - 1) + 6n = (n-1)n(n+1) + 6n$, somme de $6n$ et du produit de trois entiers consécutifs, tous deux multiples de $3$.)\nDans tous les cas, $n(n^2 + 5)$ est divisible par $3$."
+        },
+        {
+          "id": "pb1-q16",
+          "enonce": "Soit $n$ un entier naturel non nul qui vérifie $\\binom{n}{2} - \\binom{n}{1} = 9$. L'entier $n$ est multiple de $3$.",
+          "indice": "Exprimer les coefficients binomiaux sous forme polynomiale en $n$ et résoudre l'équation du second degré obtenue.",
+          "etapes_ordonnees": [
+            "Pour $n = 1$, $\\binom{1}{2} - \\binom{1}{1} = 0 - 1 = -1 \\ne 9$, donc $n \\ge 2$.",
+            "Pour $n \\ge 2$, $\\binom{n}{2} = \\frac{n(n-1)}{2}$ et $\\binom{n}{1} = n$, donc l'équation s'écrit $\\frac{n(n-1)}{2} - n = 9$.",
+            "En multipliant par $2$, on obtient $n^2 - 3n - 18 = 0$, soit $(n - 6)(n + 3) = 0$.",
+            "Comme $n \\in \\mathbb{N}^*$, la seule solution est $n = 6$, qui est bien un multiple de $3$ : l'assertion est vraie."
+          ],
+          "intrus": [
+            "L'équation $\\frac{n(n-1)}{2} - n = 9$ admet deux solutions $n = 6$ et $n = -3$ ; comme $-3$ n'est pas positif, l'équation n'a pas de solution dans $\\mathbb{N}^*$."
+          ],
+          "correction_complete": "**Vrai.**\n\nSi $n = 1$, $\\binom{1}{2} - \\binom{1}{1} = -1 \\ne 9$. Donc $n \\ge 2$ et l'équation s'écrit :\n$$\\frac{n(n-1)}{2} - n = 9 \\iff n(n-1) - 2n = 18 \\iff n^2 - 3n - 18 = 0$$\nLe discriminant vaut $\\Delta = (-3)^2 - 4 \\times 1 \\times (-18) = 9 + 72 = 81 = 9^2$.\nLes racines sont $n_1 = \\frac{3 + 9}{2} = 6$ et $n_2 = \\frac{3 - 9}{2} = -3$.\nComme $n \\in \\mathbb{N}^*$, on a nécessairement $n = 6$. Or $6 = 3 \\times 2$ est bien un multiple de $3$."
+        },
+        {
+          "id": "pb1-q17",
+          "enonce": "Dans un espace affine euclidien de dimension $3$, muni d'un repère cartésien orthonormé, on considère les deux plans d'équations cartésiennes suivantes : $\\mathcal{P}_1 : x - y - z = 2$ et $\\mathcal{P}_2 : 3x - y + z = 4$. Ces plans sont sécants selon la droite passant par le point $A(1, -1, 0)$, dirigée par le vecteur $\\vec{v}$ de composantes $(1, 2, -1)$.",
+          "indice": "Vérifier que les plans ne sont pas parallèles, que $A$ appartient aux deux plans, et que $\\vec{v}$ est orthogonal aux vecteurs normaux des deux plans.",
+          "etapes_ordonnees": [
+            "Les vecteurs normaux $\\vec{n}_1(1, -1, -1)$ à $\\mathcal{P}_1$ et $\\vec{n}_2(3, -1, 1)$ à $\\mathcal{P}_2$ ne sont pas colinéaires (car $\\frac{3}{1} \\ne \\frac{-1}{-1}$), donc $\\mathcal{P}_1$ et $\\mathcal{P}_2$ sont sécants selon une droite $\\mathcal{D}$.",
+            "On vérifie que $A(1, -1, 0)$ appartient aux deux plans : $1 - (-1) - 0 = 2$ et $3(1) - (-1) + 0 = 4$, donc $A \\in \\mathcal{D}$.",
+            "On calcule les produits scalaires : $\\vec{n}_1 \\cdot \\vec{v} = 1(1) + (-1)(2) + (-1)(-1) = 0$ et $\\vec{n}_2 \\cdot \\vec{v} = 3(1) + (-1)(2) + 1(-1) = 0$.",
+            "Le vecteur non nul $\\vec{v}$ étant orthogonal à $\\vec{n}_1$ et $\\vec{n}_2$, il dirige $\\mathcal{D}$ : l'assertion est vraie."
+          ],
+          "intrus": [
+            "Le produit vectoriel $\\vec{n}_1 \\wedge \\vec{n}_2$ vaut $(-2, -4, -2)$, qui n'est pas colinéaire à $\\vec{v}(1, 2, -1)$, donc l'assertion est fausse."
+          ],
+          "correction_complete": "**Vrai.**\n\n1. **Intersection des plans :** $\\mathcal{P}_1$ admet pour vecteur normal $\\vec{n}_1(1, -1, -1)$ et $\\mathcal{P}_2$ admet pour vecteur normal $\\vec{n}_2(3, -1, 1)$. Ces deux vecteurs ne sont pas colinéaires (leurs deux premières coordonnées ne sont pas proportionnelles), donc $\\mathcal{P}_1$ et $\\mathcal{P}_2$ sont sécants selon une droite $\\mathcal{D}$.\n2. **Appartenance du point $A$ :**\n   - Dans $\\mathcal{P}_1$ : $x_A - y_A - z_A = 1 - (-1) - 0 = 2$.\n   - Dans $\\mathcal{P}_2$ : $3x_A - y_A + z_A = 3(1) - (-1) + 0 = 4$.\n   Donc $A \\in \\mathcal{P}_1 \\cap \\mathcal{P}_2 = \\mathcal{D}$.\n3. **Vecteur directeur :** Le vecteur $\\vec{v}(1, 2, -1)$ est non nul et vérifie :\n   $$\\vec{n}_1 \\cdot \\vec{v} = 1 \\times 1 + (-1) \\times 2 + (-1) \\times (-1) = 1 - 2 + 1 = 0$$\n   $$\\vec{n}_2 \\cdot \\vec{v} = 3 \\times 1 + (-1) \\times 2 + 1 \\times (-1) = 3 - 2 - 1 = 0$$\n   Ainsi $\\vec{v}$ dirige bien la droite $\\mathcal{D}$."
+        },
+        {
+          "id": "pb1-q18",
+          "enonce": "Dans un espace affine euclidien de dimension $3$, on considère un pavé droit $ABCDEFGH$. Le point $I$ est le milieu du segment $[EF]$ et le point $K$ est le milieu du segment $[AE]$. Les droites $(AI)$ et $(KH)$ sont parallèles.",
+          "indice": "Exprimer les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{KH}$ dans la base $(\\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$ du pavé droit.",
+          "etapes_ordonnees": [
+            "Dans la base $(\\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$ de l'espace, on décompose le vecteur $\\overrightarrow{AI} = \\overrightarrow{AE} + \\overrightarrow{EI}$.",
+            "Comme $I$ est le milieu de $[EF]$ et $\\overrightarrow{EF} = \\overrightarrow{AB}$, on obtient $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB} + \\overrightarrow{AE}$.",
+            "De même, $K$ étant le milieu de $[AE]$ et $\\overrightarrow{EH} = \\overrightarrow{AD}$, on a $\\overrightarrow{KH} = \\overrightarrow{KE} + \\overrightarrow{EH} = \\overrightarrow{AD} + \\frac{1}{2}\\overrightarrow{AE}$.",
+            "La famille $(\\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$ étant libre, les vecteurs $\\overrightarrow{AI}$ et $\\overrightarrow{KH}$ ne sont pas colinéaires (les droites ne sont pas coplanaires), donc l'assertion est fausse."
+          ],
+          "intrus": [
+            "Les points $A, I, K, H$ appartiennent tous à la face supérieure et gauche du pavé, et par le théorème des milieux, $(AI)$ et $(KH)$ sont parallèles."
+          ],
+          "correction_complete": "**Faux.**\n\nLe pavé droit $ABCDEFGH$ étant non aplati, la famille $(\\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$ est une base de l'espace vectoriel associé.\nExprimons les vecteurs directeurs $\\overrightarrow{AI}$ et $\\overrightarrow{KH}$ dans cette base :\n- $\\overrightarrow{AI} = \\overrightarrow{AE} + \\overrightarrow{EI} = \\overrightarrow{AE} + \\frac{1}{2}\\overrightarrow{EF} = \\frac{1}{2}\\overrightarrow{AB} + 0\\overrightarrow{AD} + 1\\overrightarrow{AE}$.\n- $\\overrightarrow{KH} = \\overrightarrow{KE} + \\overrightarrow{EH} = \\frac{1}{2}\\overrightarrow{AE} + \\overrightarrow{AD} = 0\\overrightarrow{AB} + 1\\overrightarrow{AD} + \\frac{1}{2}\\overrightarrow{AE}$.\n\nLes coordonnées de $\\overrightarrow{AI}$ sont $\\left(\\frac{1}{2}, 0, 1\\right)$ et celles de $\\overrightarrow{KH}$ sont $\\left(0, 1, \\frac{1}{2}\\right)$. Ces deux vecteurs ne sont pas colinéaires, donc les droites $(AI)$ et $(KH)$ ne sont pas parallèles (elles ne sont même pas coplanaires)."
+        },
+        {
+          "id": "pb1-q19",
+          "enonce": "Dans le plan affine euclidien, on considère deux points distincts $\\Omega$ et $\\Omega'$. Soit $k$ un réel non nul et différent de $1$. La composée de l'homothétie de centre $\\Omega$ et de rapport $k$ et de l'homothétie de centre $\\Omega'$ et de rapport $\\frac{1}{k}$ est l'identité du plan.",
+          "indice": "Calculer l'image du point $\\Omega$ par cette composée (dans les deux ordres de composition possibles) pour voir si c'est un point fixe.",
+          "etapes_ordonnees": [
+            "Soient $h$ l'homothétie de centre $\\Omega$ et de rapport $k$, et $h'$ celle de centre $\\Omega'$ et de rapport $\\frac{1}{k}$.",
+            "On a $h(\\Omega) = \\Omega$, donc $(h' \\circ h)(\\Omega) = h'(\\Omega)$, qui est défini par $\\overrightarrow{\\Omega' h'(\\Omega)} = \\frac{1}{k} \\overrightarrow{\\Omega' \\Omega}$.",
+            "Comme $\\Omega \\ne \\Omega'$ et $k \\ne 1$, on a $\\frac{1}{k} \\overrightarrow{\\Omega' \\Omega} \\ne \\overrightarrow{\\Omega' \\Omega}$, donc $(h' \\circ h)(\\Omega) \\ne \\Omega$.",
+            "De même $(h \\circ h')(\\Omega') \\ne \\Omega'$ : la composée n'est donc pas l'identité (c'est une translation de vecteur non nul), et l'assertion est fausse."
+          ],
+          "intrus": [
+            "Le rapport de la composée de deux homothéties étant le produit de leurs rapports $k \\times \\frac{1}{k} = 1$, la composée est toujours l'identité du plan."
+          ],
+          "correction_complete": "**Faux.**\n\nLa composée de deux homothéties de rapports respectifs $k$ et $\\frac{1}{k}$ est une homothétie ou une translation de rapport $k \\times \\frac{1}{k} = 1$, c'est-à-dire une **translation** (qui n'est l'identité que si son vecteur est nul).\n\nNotons $h = h(\\Omega, k)$ et $h' = h\\left(\\Omega', \\frac{1}{k}\\right)$ :\n- Pour $h' \\circ h$ : on a $h(\\Omega) = \\Omega$, d'où :\n$$\\overrightarrow{\\Omega' (h' \\circ h)(\\Omega)} = \\overrightarrow{\\Omega' h'(\\Omega)} = \\frac{1}{k}\\overrightarrow{\\Omega' \\Omega}$$\nPuisque $\\Omega \\ne \\Omega'$ et $k \\ne 1$, on a $\\frac{1}{k}\\overrightarrow{\\Omega' \\Omega} \\ne \\overrightarrow{\\Omega' \\Omega}$, donc $(h' \\circ h)(\\Omega) \\ne \\Omega$.\n- De même, $(h \\circ h')(\\Omega') = h(\\Omega') \\ne \\Omega'$.\n\nDans les deux ordres de composition, on obtient une translation de vecteur non nul, et non l'identité du plan."
+        },
+        {
+          "id": "pb1-q20",
+          "enonce": "Soit $b \\in \\mathbb{C}$. On considère la transformation du plan complexe qui au point $M$ d'affixe $z$ associe le point $M'$ d'affixe $z'$ tel que $z' = -z + b$. Cette transformation est une symétrie centrale.",
+          "indice": "Rechercher l'unique point invariant $\\Omega$ de cette transformation et exprimer $z' - \\omega$ en fonction de $z - \\omega$.",
+          "etapes_ordonnees": [
+            "On cherche un point invariant $\\Omega$ d'affixe $\\omega$ : $\\omega = -\\omega + b \\iff 2\\omega = b \\iff \\omega = \\frac{b}{2}$.",
+            "On soustrait l'égalité $\\omega = -\\omega + b$ à $z' = -z + b$, ce qui donne $z' - \\omega = -(z - \\omega)$.",
+            "Vectoriellement, cela se traduit par $\\overrightarrow{\\Omega M'} = -\\overrightarrow{\\Omega M}$ pour tout point $M$ du plan.",
+            "La transformation est donc la symétrie centrale de centre $\\Omega\\left(\\frac{b}{2}\\right)$, et l'assertion est vraie."
+          ],
+          "intrus": [
+            "Si $b = 0$, on a $z' = -z$ qui est la symétrie axiale par rapport à l'axe des imaginaires purs, donc ce n'est pas toujours une symétrie centrale."
+          ],
+          "correction_complete": "**Vrai.**\n\nSoit $\\Omega$ le point d'affixe $\\omega = \\frac{b}{2}$. On vérifie que $\\Omega$ est invariant par la transformation car $-\\omega + b = -\\frac{b}{2} + b = \\frac{b}{2} = \\omega$.\nPour tout point $M(z)$ d'image $M'(z')$, on a alors :\n$$z' - \\omega = (-z + b) - \\left(-\\omega + b\\right) = -(z - \\omega)$$\nCela équivaut à l'égalité vectorielle $\\overrightarrow{\\Omega M'} = -\\overrightarrow{\\Omega M}$, qui caractérise la symétrie centrale de centre $\\Omega$ (d'affixe $\\frac{b}{2}$)."
+        },
+        {
+          "id": "pb1-q21",
+          "enonce": "Soient $z$ et $z'$ deux nombres complexes. La contraposée de la proposition « Si les nombres $z$ et $z'$ sont réels alors le produit $zz'$ est réel » est « Si le produit $zz'$ n'est pas réel alors $z$ et $z'$ ne sont pas des nombres réels ».",
+          "indice": "Rappeler que la négation d'une conjonction « $P$ et $Q$ » est la disjonction « non $P$ ou non $Q$ » (loi de De Morgan).",
+          "etapes_ordonnees": [
+            "La contraposée d'une implication $A \\implies B$ est la proposition $\\text{non } B \\implies \\text{non } A$.",
+            "Ici, $A$ est « $z \\in \\mathbb{R}$ et $z' \\in \\mathbb{R}$ » et $B$ est « $zz' \\in \\mathbb{R}$ ».",
+            "Par les lois de De Morgan, la négation de $A$ est « $z \\notin \\mathbb{R}$ **ou** $z' \\notin \\mathbb{R}$ » (au moins l'un des deux n'est pas réel).",
+            "L'énoncé écrit « $z$ et $z'$ ne sont pas des nombres réels » (conjonction au lieu de disjonction), donc l'assertion est fausse."
+          ],
+          "intrus": [
+            "L'implication directe étant vraie et la proposition proposée étant également vraie (par exemple pour $z = i$ et $z' = 2i$, ou $z = 1$ et $z' = i$), il s'agit bien de la contraposée."
+          ],
+          "correction_complete": "**Faux.**\n\nLa contraposée d'une implication $(P \\text{ et } Q) \\implies R$ est $\\text{non}(R) \\implies \\text{non}(P \\text{ et } Q)$.\nOr, d'après les lois de De Morgan, la négation de « $z \\in \\mathbb{R}$ et $z' \\in \\mathbb{R}$ » est :\n« $z \\notin \\mathbb{R}$ **ou** $z' \\notin \\mathbb{R}$ » (c'est-à-dire qu'au moins l'un des deux nombres n'est pas réel).\n\nL'énoncé proposé écrit « $z$ **et** $z'$ ne sont pas des nombres réels » (qui signifie qu'aucun des deux n'est réel), ce qui n'est pas la négation de l'hypothèse. L'assertion est donc fausse."
+        },
+        {
+          "id": "pb1-q22",
+          "enonce": "On dispose d'un sac contenant des jetons indiscernables au toucher : cinq jetons rouges, portant les numéros de $1$ à $5$, et quatre jetons verts, portant les numéros $1$ à $4$. Un tirage consiste à piocher dans le sac $2$ jetons simultanément. Il y a $10$ tirages différents avec exactement un jeton rouge et exactement un jeton portant le numéro $2$.",
+          "indice": "Partitionner les tirages favorables selon que le numéro $2$ est porté par le jeton rouge ou par le jeton vert.",
+          "etapes_ordonnees": [
+            "Un tirage favorable comporte $1$ jeton rouge et $1$ jeton vert, et un seul des deux porte le numéro $2$.",
+            "**Cas 1 :** le jeton rouge porte le numéro $2$ (noté $R_2$, $1$ choix). Le jeton vert ne doit pas porter le numéro $2$ ($3$ choix possibles : $V_1, V_3, V_4$), soit $1 \\times 3 = 3$ tirages.",
+            "**Cas 2 :** le jeton rouge ne porte pas le numéro $2$ ($4$ choix possibles : $R_1, R_3, R_4, R_5$). Le jeton vert doit porter le numéro $2$ ($V_2$, $1$ choix), soit $4 \\times 1 = 4$ tirages.",
+            "Ces deux cas étant disjoints, il y a au total $3 + 4 = 7 \\ne 10$ tirages possibles, donc l'assertion est fausse."
+          ],
+          "intrus": [
+            "Il y a $5$ choix pour le jeton rouge et $2$ jetons portant le numéro $2$ dans le sac, ce qui donne $5 \\times 2 = 10$ tirages possibles."
+          ],
+          "correction_complete": "**Faux.**\n\nUn tirage de $2$ jetons comportant exactement un jeton rouge doit nécessairement être composé d'un jeton rouge et d'un jeton vert. Pour qu'il y ait exactement un jeton portant le numéro $2$, deux cas disjoints se présentent :\n1. **Le jeton rouge est le $R_2$ ($1$ choix) :** le jeton vert ne doit pas être le $V_2$, il est donc choisi parmi $\\{V_1, V_3, V_4\\}$ ($3$ choix). Cela donne $1 \\times 3 = 3$ tirages.\n2. **Le jeton vert est le $V_2$ ($1$ choix) :** le jeton rouge ne doit pas être le $R_2$, il est donc choisi parmi $\\{R_1, R_3, R_4, R_5\\}$ ($4$ choix). Cela donne $4 \\times 1 = 4$ tirages.\n\nAu total, il y a $3 + 4 = 7$ tirages favorables (et non $10$). L'assertion est fausse."
+        },
+        {
+          "id": "pb1-q23",
+          "enonce": "On répartit quatre boules numérotées de $1$ à $4$ dans trois urnes numérotées de $1$ à $3$. Une urne peut donc contenir plusieurs boules. Il y a $3 \\times 2^4$ façons de disposer les boules de sorte qu'au moins une urne soit vide.",
+          "indice": "Appliquer la formule du crible (principe d'inclusion-exclusion) aux événements $E_i$ : « l'urne $i$ est vide » pour $i \\in \\{1, 2, 3\\}$.",
+          "etapes_ordonnees": [
+            "Soit $E_i$ l'ensemble des répartitions où l'urne $i$ est vide ($i \\in \\{1, 2, 3\\}$). On cherche $\\text{Card}(E_1 \\cup E_2 \\cup E_3)$.",
+            "Pour chaque $i$, placer les $4$ boules dans les $2$ autres urnes donne $\\text{Card}(E_i) = 2^4$ façons.",
+            "Pour $i \\ne j$, placer les $4$ boules dans la seule urne restante donne $\\text{Card}(E_i \\cap E_j) = 1^4 = 1$ façon, et $\\text{Card}(E_1 \\cap E_2 \\cap E_3) = 0$.",
+            "Par la formule du crible, $\\text{Card}(E_1 \\cup E_2 \\cup E_3) = 3 \\times 2^4 - 3 \\times 1 + 0 = 45 \\ne 3 \\times 2^4$, donc l'assertion est fausse."
+          ],
+          "intrus": [
+            "Il y a $3$ choix pour l'urne vide, et pour chacune des $4$ boules il reste $2$ urnes possibles, soit $3 \\times 2^4$ répartitions."
+          ],
+          "correction_complete": "**Faux.**\n\nLe raisonnement « $3$ choix pour l'urne vide $\\times 2^4$ choix pour les boules » compte deux fois les configurations où deux urnes sont simultanément vides.\n\nNotons $E_i$ ($i \\in \\{1, 2, 3\\}$) l'ensemble des répartitions pour lesquelles l'urne $i$ est vide.\n- $\\text{Card}(E_i) = 2^4 = 16$ (chaque boule va dans l'une des $2$ autres urnes).\n- Pour $i < j$, $\\text{Card}(E_i \\cap E_j) = 1^4 = 1$ (toutes les boules vont dans la troisième urne).\n- $\\text{Card}(E_1 \\cap E_2 \\cap E_3) = 0$ (les trois urnes ne peuvent pas être vides simultanément).\n\nD'après le principe d'inclusion-exclusion (formule du crible) :\n$$\\text{Card}(E_1 \\cup E_2 \\cup E_3) = 3 \\times 2^4 - 3 \\times 1 + 0 = 48 - 3 = 45 \\ne 3 \\times 2^4$$\nL'assertion est donc fausse."
+        },
+        {
+          "id": "pb1-q24",
+          "enonce": "Une urne opaque contient un jeton vert et un jeton rouge. On tire au hasard un jeton de l'urne : si le jeton tiré est rouge on s'arrête, s'il est vert, on le remet dans l'urne avec un jeton vert supplémentaire et on effectue un nouveau tirage. Soit $X$ la variable aléatoire qui donne le rang d'obtention du jeton rouge. $\\forall n \\in \\mathbb{N}^*$, $P(X = n) = \\frac{1}{n(n+1)}$.",
+          "indice": "Pour que $X = n$, il faut obtenir un jeton vert aux $n-1$ premiers tirages, puis le jeton rouge au $n$-ième tirage.",
+          "etapes_ordonnees": [
+            "Au $k$-ième tirage (si le jeu n'est pas arrêté), l'urne contient $1$ jeton rouge et $k$ jetons verts, soit $k + 1$ jetons au total.",
+            "L'événement $(X = n)$ correspond à l'intersection $V_1 \\cap V_2 \\cap \\dots \\cap V_{n-1} \\cap R_n$, où $V_k$ (resp. $R_k$) est l'obtention d'un jeton vert (resp. rouge) au $k$-ième tirage.",
+            "Par la formule des probabilités composées, $P(X = n) = \\frac{1}{2} \\times \\frac{2}{3} \\times \\dots \\times \\frac{n-1}{n} \\times \\frac{1}{n+1}$.",
+            "Après simplification télescopique des numérateurs et dénominateurs, on obtient $P(X = n) = \\frac{1}{n(n+1)}$, donc l'assertion est vraie."
+          ],
+          "intrus": [
+            "Au $n$-ième tirage, l'urne contient $n + 1$ jetons dont $1$ rouge, donc la probabilité que le jeu s'arrête au rang $n$ vaut simplement $P(X = n) = \\frac{1}{n+1}$."
+          ],
+          "correction_complete": "**Vrai.**\n\nAu début du $k$-ième tirage ($k \\ge 1$), si aucun jeton rouge n'a encore été tiré, l'urne contient $1$ jeton rouge et $k$ jetons verts, soit $k + 1$ jetons équiprobables.\nNotons $V_k$ l'événement « tirer un jeton vert au $k$-ième tirage » et $R_k$ l'événement « tirer le jeton rouge au $k$-ième tirage ».\n\n- Pour $n = 1$ : $P(X = 1) = P(R_1) = \\frac{1}{2} = \\frac{1}{1 \\times 2}$.\n- Pour $n \\ge 2$ : $(X = n) = V_1 \\cap V_2 \\cap \\dots \\cap V_{n-1} \\cap R_n$. Par la formule des probabilités composées :\n$$P(X = n) = P(V_1) P_{V_1}(V_2) \\cdots P_{V_1 \\cap \\dots \\cap V_{n-2}}(V_{n-1}) P_{V_1 \\cap \\dots \\cap V_{n-1}}(R_n)$$\n$$P(X = n) = \\frac{1}{2} \\times \\frac{2}{3} \\times \\dots \\times \\frac{n-1}{n} \\times \\frac{1}{n+1} = \\frac{1}{n(n+1)}$$\nLa formule est donc valable pour tout $n \\in \\mathbb{N}^*$."
+        },
+        {
+          "id": "pb1-q25",
+          "enonce": "Soit $A$ la matrice $2 \\times 2$ à coefficients réels, donnée par $A = \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$. Pour tout $n \\in \\mathbb{N}^*$, $A^n = 2^{n-1} A$.",
+          "indice": "Calculer $A^2$ puis démontrer la propriété par récurrence sur $n \\in \\mathbb{N}^*$.",
+          "etapes_ordonnees": [
+            "Initialisation : pour $n = 1$, $2^{1-1} A = 2^0 A = A = A^1$, la propriété est vraie au rang $1$.",
+            "On calcule $A^2 = \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix} = 2A$.",
+            "Hérédité : supposons $A^n = 2^{n-1} A$ pour un entier $n \\ge 1$. Alors $A^{n+1} = A^n A = 2^{n-1} A^2 = 2^{n-1}(2A) = 2^n A$.",
+            "Par le principe de récurrence, la formule est vraie pour tout $n \\in \\mathbb{N}^*$, donc l'assertion est vraie."
+          ],
+          "intrus": [
+            "En élevant chaque coefficient de $A$ à la puissance $n$, on obtient $A^n = \\begin{pmatrix} 1^n & 1^n \\\\ 1^n & 1^n \\end{pmatrix} = A$, donc l'assertion est fausse."
+          ],
+          "correction_complete": "**Vrai.**\n\nDémontrons cette égalité par récurrence sur $n \\in \\mathbb{N}^*$.\n- **Initialisation :** Pour $n = 1$, $A^1 = A$ et $2^{1-1} A = 2^0 A = A$. La propriété est vraie au rang $1$.\n- **Hérédité :** Supposons que pour un entier $n \\ge 1$, on ait $A^n = 2^{n-1} A$.\nCalculons d'abord $A^2$ :\n$$A^2 = \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix} = 2A$$\nOn en déduit :\n$$A^{n+1} = A^n \\times A = (2^{n-1} A) \\times A = 2^{n-1} A^2 = 2^{n-1} (2A) = 2^n A$$\nLa propriété est donc héréditaire.\n\n**Conclusion :** Pour tout $n \\in \\mathbb{N}^*$, $A^n = 2^{n-1} A$."
+        },
+        {
+          "id": "pb1-q26",
+          "enonce": "Soient $A$ et $B$ deux matrices symétriques carrées à coefficients réels. Le produit $AB$ est une matrice symétrique.",
+          "indice": "Calculer la transposée $(AB)^T$ en utilisant la formule de transposition d'un produit : $(AB)^T = B^T A^T$.",
+          "etapes_ordonnees": [
+            "Soient $A$ et $B$ deux matrices symétriques de taille $n \\times n$, donc $A^T = A$ et $B^T = B$.",
+            "La transposée du produit vaut $(AB)^T = B^T A^T = BA$, qui n'est égale à $AB$ que si $A$ et $B$ commutent.",
+            "Prenons deux matrices symétriques $2 \\times 2$ qui ne commutent pas : $A = \\begin{pmatrix} 1 & 0 \\\\ 0 & 0 \\end{pmatrix}$ et $B = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$.",
+            "Leur produit vaut $AB = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$, qui n'est pas symétrique : l'assertion est fausse."
+          ],
+          "intrus": [
+            "Comme $A^T = A$ et $B^T = B$, on a $(AB)^T = A^T B^T = AB$, donc le produit de deux matrices symétriques est toujours symétrique."
+          ],
+          "correction_complete": "**Faux.**\n\nSi $A$ et $B$ sont symétriques ($A^T = A$ et $B^T = B$), alors :\n$$(AB)^T = B^T A^T = BA$$\nAinsi, $AB$ est symétrique si et seulement si $AB = BA$ (c'est-à-dire si $A$ et $B$ commutent), ce qui n'est pas toujours vrai.\n\n**Contre-exemple :** En dimension $2$, considérons les matrices symétriques :\n$$A = \\begin{pmatrix} 1 & 0 \\\\ 0 & 0 \\end{pmatrix} \\quad \\text{et} \\quad B = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$$\nLeur produit est :\n$$AB = \\begin{pmatrix} 1 & 0 \\\\ 0 & 0 \\end{pmatrix} \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix} = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$$\nCette matrice n'est pas symétrique."
+        }
+      ]
+    },
+    {
+      "id": "pb2-part1",
+      "titre": "Problème 2 — Partie I : Autour du triangle rectangle",
+      "contexte": "A. Une démonstration du théorème de Pythagore (James A. Garfield) : on considère un triangle $ABC$ rectangle en $A$ avec $a = BC$, $b = AC$ et $c = AB$. On construit un triangle $DEB$ ayant les mêmes dimensions que $ABC$ (rectangle en $D$ avec $DE = c$, $DB = b$, $BE = a$) tel que les points $A, B, D$ soient alignés dans cet ordre.",
+      "questions": [
+        {
+          "id": "pb2-q1",
+          "enonce": "Démontrer que les droites $(BC)$ et $(BE)$ sont perpendiculaires.",
+          "indice": "Utiliser la somme des angles dans le triangle rectangle $ABC$, l'isométrie des triangles $ABC$ et $DEB$, et l'angle plat $\\widehat{ABD}$.",
+          "etapes_ordonnees": [
+            "Dans le triangle $ABC$ rectangle en $A$, les deux angles aigus sont complémentaires : $\\widehat{ABC} + \\widehat{ACB} = \\frac{\\pi}{2}$.",
+            "Les triangles $ABC$ et $DEB$ ayant les mêmes dimensions (isométriques), on a $\\widehat{DBE} = \\widehat{ACB}$.",
+            "Les points $A, B, D$ étant alignés dans cet ordre, l'angle $\\widehat{ABD}$ est plat : $\\widehat{ABC} + \\widehat{CBE} + \\widehat{DBE} = \\pi$.",
+            "On en déduit $\\widehat{CBE} = \\pi - (\\widehat{ABC} + \\widehat{ACB}) = \\pi - \\frac{\\pi}{2} = \\frac{\\pi}{2}$, donc $(BC) \\perp (BE)$."
+          ],
+          "intrus": [
+            "D'après le théorème de Pythagore appliqué au triangle $CBE$, on a $CE^2 = BC^2 + BE^2 = 2a^2$, donc $(BC)$ et $(BE)$ sont perpendiculaires."
+          ],
+          "correction_complete": "Dans le triangle $ABC$ rectangle en $A$, la somme des mesures des angles vaut $\\pi$, d'où :\n$$\\widehat{ABC} + \\widehat{ACB} = \\pi - \\frac{\\pi}{2} = \\frac{\\pi}{2}$$\nLes triangles $ABC$ et $DEB$ ont les mêmes longueurs de côtés ($BC = BE = a$, $AC = DB = b$, $AB = DE = c$), ils sont donc isométriques. En particulier, les angles homologues opposés aux côtés de longueur $c$ sont égaux : $\\widehat{DBE} = \\widehat{ACB}$.\n\nPar ailleurs, les points $A, B$ et $D$ étant alignés dans cet ordre, l'angle $\\widehat{ABD}$ est plat :\n$$\\widehat{ABC} + \\widehat{CBE} + \\widehat{DBE} = \\pi$$\nOn en déduit :\n$$\\widehat{CBE} = \\pi - (\\widehat{ABC} + \\widehat{ACB}) = \\pi - \\frac{\\pi}{2} = \\frac{\\pi}{2}$$\nLes droites $(BC)$ et $(BE)$ sont donc perpendiculaires."
+        },
+        {
+          "id": "pb2-q2",
+          "enonce": "Justifier que le quadrilatère $ADEC$ est un trapèze.",
+          "indice": "Montrer que les droites $(AC)$ et $(DE)$ sont toutes deux perpendiculaires à la droite $(AD)$.",
+          "etapes_ordonnees": [
+            "Le triangle $ABC$ est rectangle en $A$, donc la droite $(AC)$ est perpendiculaire à $(AB)$.",
+            "Le triangle $DEB$ a les mêmes dimensions que $ABC$ (avec $DE = c$, $DB = b$, $BE = a$), il est donc rectangle en $D$, soit $(DE) \\perp (BD)$.",
+            "Comme les points $A, B, D$ sont alignés, les droites $(AB)$, $(BD)$ et $(AD)$ sont confondues.",
+            "Les droites $(AC)$ et $(DE)$ étant perpendiculaires à la même droite $(AD)$, elles sont parallèles : le quadrilatère $ADEC$ est donc un trapèze (rectangle)."
+          ],
+          "intrus": [
+            "Les côtés $[AC]$ et $[DE]$ ayant pour longueurs respectives $b$ et $c$, leurs supports sont parallèles dès que $b \\ne c$."
+          ],
+          "correction_complete": "Le triangle $ABC$ est rectangle en $A$, donc $(AC) \\perp (AB)$.\nLe triangle $DEB$ ayant les mêmes dimensions que $ABC$ (avec $DE = c = AB$ et $DB = b = AC$), il est rectangle en $D$, donc $(DE) \\perp (BD)$.\n\nLes points $A, B$ et $D$ étant alignés, les droites $(AB)$ et $(BD)$ sont confondues avec la droite $(AD)$. Ainsi, les deux droites $(AC)$ et $(DE)$ sont perpendiculaires à la même droite $(AD)$ : elles sont donc parallèles.\n\nAyant deux côtés opposés $[AC]$ et $[DE]$ parallèles, le quadrilatère $ADEC$ est un trapèze (et même un trapèze rectangle)."
+        },
+        {
+          "id": "pb2-q3",
+          "enonce": "Calculer de deux façons différentes l'aire du trapèze $ADEC$ et conclure.",
+          "indice": "Calculer l'aire directement par la formule du trapèze, puis comme somme des aires des trois triangles rectangles $ABC$, $DEB$ et $CBE$.",
+          "etapes_ordonnees": [
+            "D'une part, l'aire du trapèze $ADEC$ de bases $AC = b$ et $DE = c$ et de hauteur $AD = AB + BD = c + b$ vaut $\\mathcal{A} = \\frac{(b + c)(b + c)}{2} = \\frac{(b + c)^2}{2}$.",
+            "D'autre part, le trapèze $ADEC$ est la réunion des trois triangles rectangles disjoints (d'intérieurs disjoints) $ABC$, $DEB$ et $CBE$.",
+            "La somme de leurs aires vaut $\\mathcal{A} = \\frac{bc}{2} + \\frac{bc}{2} + \\frac{a^2}{2} = bc + \\frac{a^2}{2}$.",
+            "En égalant les deux expressions, $\\frac{b^2 + 2bc + c^2}{2} = bc + \\frac{a^2}{2}$, ce qui donne après simplification $a^2 = b^2 + c^2$ (théorème de Pythagore)."
+          ],
+          "intrus": [
+            "L'aire du trapèze vaut $\\frac{b + c}{2} \\times a$, que l'on égale à $bc + \\frac{a^2}{2}$ pour retrouver la relation de Pythagore."
+          ],
+          "correction_complete": "Calculons l'aire $\\mathcal{A}$ du trapèze $ADEC$ de deux manières :\n\n1. **Avec la formule de l'aire d'un trapèze :** Les bases sont $AC = b$ et $DE = c$, et la hauteur (perpendiculaire aux bases) est $AD = AB + BD = c + b$. D'où :\n$$\\mathcal{A} = \\frac{(\\text{Grande base} + \\text{Petite base}) \\times \\text{Hauteur}}{2} = \\frac{(b + c)(b + c)}{2} = \\frac{b^2 + 2bc + c^2}{2}$$\n\n2. **Par découpage en trois triangles :** Le trapèze $ADEC$ est partagé en trois triangles d'intérieurs deux à deux disjoints :\n   - $ABC$, rectangle en $A$, d'aire $\\frac{bc}{2}$ ;\n   - $DEB$, rectangle en $D$, d'aire $\\frac{bc}{2}$ ;\n   - $CBE$, rectangle en $B$ (d'après la question 1) et isocèle ($BC = BE = a$), d'aire $\\frac{a^2}{2}$.\n   Par additivité des aires :\n$$\\mathcal{A} = \\frac{bc}{2} + \\frac{bc}{2} + \\frac{a^2}{2} = bc + \\frac{a^2}{2}$$\n\n**Conclusion :** En égalant les deux expressions de $\\mathcal{A}$ :\n$$\\frac{b^2 + 2bc + c^2}{2} = bc + \\frac{a^2}{2} \\iff b^2 + 2bc + c^2 = 2bc + a^2 \\iff a^2 = b^2 + c^2$$\nOn a ainsi démontré le théorème de Pythagore."
+        },
+        {
+          "id": "pb2-q4",
+          "enonce": "B. Irrationalité de $\\sqrt{2}$ (Tom M. Apostol) : on suppose que $\\sqrt{2}$ est rationnel et on l'écrit sous forme d'une fraction irréductible $\\sqrt{2} = \\frac{a}{b}$ avec $(a; b) \\in (\\mathbb{N}^*)^2$. Justifier l'encadrement $1 < \\sqrt{2} < 2$.",
+          "indice": "Comparer les carrés $1^2$, $(\\sqrt{2})^2$ et $2^2$, puis utiliser la stricte croissance de la fonction racine carrée sur $[0, +\\infty[$.",
+          "etapes_ordonnees": [
+            "On compare les carrés : $1^2 = 1$, $(\\sqrt{2})^2 = 2$ et $2^2 = 4$.",
+            "On a donc l'encadrement strict $1 < 2 < 4$.",
+            "La fonction racine carrée $x \\mapsto \\sqrt{x}$ étant strictement croissante sur $[0, +\\infty[$, on applique cette fonction aux trois membres.",
+            "On obtient $\\sqrt{1} < \\sqrt{2} < \\sqrt{4}$, soit $1 < \\sqrt{2} < 2$."
+          ],
+          "intrus": [
+            "Par définition de la partie entière, $1,414$ est compris entre $1$ et $2$, donc $1 < \\sqrt{2} < 2$."
+          ],
+          "correction_complete": "On a $1 < 2 < 4$. La fonction racine carrée $x \\mapsto \\sqrt{x}$ étant strictement croissante sur $[0, +\\infty[$, on en déduit :\n$$\\sqrt{1} < \\sqrt{2} < \\sqrt{4}$$\nsoit :\n$$1 < \\sqrt{2} < 2$$"
+        },
+        {
+          "id": "pb2-q5",
+          "enonce": "Démontrer que $\\frac{a}{b} = \\frac{2b - a}{a - b}$.",
+          "indice": "Vérifier que $a - b \\ne 0$ grâce à l'encadrement précédent, puis montrer l'égalité des produits en croix en utilisant $a^2 = 2b^2$.",
+          "etapes_ordonnees": [
+            "Comme $\\frac{a}{b} = \\sqrt{2} > 1$ et $b > 0$, on a $a > b$, donc $a - b \\ne 0$ et le quotient $\\frac{2b - a}{a - b}$ est bien défini.",
+            "De $\\frac{a}{b} = \\sqrt{2}$, on tire par élévation au carré $a^2 = 2b^2$.",
+            "Calculons la différence des produits en croix : $a(a - b) - b(2b - a) = a^2 - ab - 2b^2 + ab = a^2 - 2b^2 = 0$.",
+            "Ainsi $a(a - b) = b(2b - a)$, d'où en divisant par $b(a - b) \\ne 0$ : $\\frac{a}{b} = \\frac{2b - a}{a - b}$."
+          ],
+          "intrus": [
+            "En remplaçant $a$ par $b\\sqrt{2}$, on obtient $\\frac{2b - b\\sqrt{2}}{b\\sqrt{2} - b} = \\frac{2 - \\sqrt{2}}{\\sqrt{2} - 1}$, mais cela ne prouve pas l'égalité avec $\\frac{a}{b}$."
+          ],
+          "correction_complete": "D'après la question 4, $1 < \\frac{a}{b}$ avec $b > 0$, donc $a > b$ et en particulier $a - b \\ne 0$.\nDe plus, l'égalité $\\sqrt{2} = \\frac{a}{b}$ donne en élevant au carré : $a^2 = 2b^2$.\n\nCalculons les produits en croix :\n$$a(a - b) = a^2 - ab = 2b^2 - ab = b(2b - a)$$\nComme $b \\ne 0$ et $a - b \\ne 0$, on peut diviser cette égalité par $b(a - b)$, ce qui donne :\n$$\\frac{a}{b} = \\frac{2b - a}{a - b}$$"
+        },
+        {
+          "id": "pb2-q6",
+          "enonce": "On considère un triangle $PQR$ rectangle et isocèle en $P$ tel que $PQ = PR = b$. On note $S$ le point de $[QR]$ tel que $RP = RS$ et $T$ le point d'intersection de $[PQ]$ avec la perpendiculaire à $(QR)$ passant par $S$. Faire une figure.",
+          "indice": "Tracer un triangle $PQR$ rectangle isocèle en $P$, reporter la longueur $PR$ sur l'hypoténuse $[QR]$ pour placer $S$, puis tracer la perpendiculaire à $(QR)$ en $S$.",
+          "etapes_ordonnees": [
+            "Tracer deux segments perpendiculaires $[PQ]$ et $[PR]$ de même longueur $b$ pour former le triangle rectangle isocèle $PQR$ en $P$.",
+            "Reporter au compas la longueur $RP = b$ sur l'hypoténuse $[QR]$ à partir de $R$ pour placer le point $S \\in [QR]$ (puisque $QR = b\\sqrt{2} > b$).",
+            "Tracer la droite perpendiculaire à $(QR)$ passant par $S$ et noter $T$ son point d'intersection avec le segment $[PQ]$.",
+            "Coder les angles droits en $P$ et en $S$, ainsi que l'égalité des longueurs $PQ = PR = RS = b$."
+          ],
+          "intrus": [
+            "Placer $S$ au milieu de l'hypoténuse $[QR]$ et tracer la médiane $[PS]$."
+          ],
+          "correction_complete": "**Construction de la figure :**\n1. On trace un angle droit $\\widehat{QPR}$ et on place les points $Q$ et $R$ tels que $PQ = PR = b$.\n2. Comme $QR = b\\sqrt{2} > b$, le cercle de centre $R$ et de rayon $b$ coupe le segment $[QR]$ en un unique point $S$ vérifiant $RS = RP = b$.\n3. On trace la perpendiculaire à $(QR)$ passant par $S$. Elle coupe le segment $[PQ]$ en un point $T$ (car $\\widehat{PQR} = 45^\\circ < 90^\\circ$ et $QS < QR$).\n4. On fait figurer les codages : angles droits en $P$ et $S$, et marques d'égalité sur $[PQ]$, $[PR]$ et $[RS]$."
+        },
+        {
+          "id": "pb2-q7",
+          "enonce": "Démontrer que $QR = a$.",
+          "indice": "Appliquer le théorème de Pythagore dans le triangle $PQR$ rectangle en $P$ et utiliser l'hypothèse $\\sqrt{2} = \\frac{a}{b}$.",
+          "etapes_ordonnees": [
+            "Le triangle $PQR$ est rectangle en $P$ avec $PQ = PR = b$.",
+            "D'après le théorème de Pythagore, $QR^2 = PQ^2 + PR^2 = b^2 + b^2 = 2b^2$.",
+            "Comme une longueur est positive et $b > 0$, on a $QR = b\\sqrt{2}$.",
+            "Or par hypothèse $\\sqrt{2} = \\frac{a}{b}$, donc $QR = b \\times \\frac{a}{b} = a$."
+          ],
+          "intrus": [
+            "Dans le triangle rectangle isocèle $PQR$, l'hypoténuse vaut $QR = 2b$, et comme $a = 2b$, on a $QR = a$."
+          ],
+          "correction_complete": "Dans le triangle $PQR$ rectangle en $P$, le théorème de Pythagore donne :\n$$QR^2 = PQ^2 + PR^2 = b^2 + b^2 = 2b^2$$\nComme $QR > 0$ et $b > 0$, on en déduit :\n$$QR = b\\sqrt{2}$$\nOr, par hypothèse, $\\sqrt{2} = \\frac{a}{b}$, soit $a = b\\sqrt{2}$. On a donc bien :\n$$QR = a$$"
+        },
+        {
+          "id": "pb2-q8",
+          "enonce": "Démontrer que le triangle $QST$ est rectangle isocèle en $S$.",
+          "indice": "Déterminer la mesure de l'angle $\\widehat{PQR}$ dans le triangle $PQR$, puis utiliser la somme des angles dans le triangle $QST$.",
+          "etapes_ordonnees": [
+            "Par construction, $T$ est sur la perpendiculaire à $(QR)$ passant par $S$, donc le triangle $QST$ est rectangle en $S$ ($\\widehat{QST} = \\frac{\\pi}{2}$).",
+            "Le triangle $PQR$ étant rectangle et isocèle en $P$, ses deux angles à la base mesurent $\\widehat{PQR} = \\widehat{PRQ} = \\frac{\\pi}{4}$.",
+            "Comme $S \\in [QR]$ et $T \\in [PQ]$, l'angle $\\widehat{SQT}$ est égal à $\\widehat{PQR} = \\frac{\\pi}{4}$.",
+            "Dans le triangle $QST$, $\\widehat{STQ} = \\pi - \\frac{\\pi}{2} - \\frac{\\pi}{4} = \\frac{\\pi}{4} = \\widehat{SQT}$, donc $QST$ est rectangle isocèle en $S$."
+          ],
+          "intrus": [
+            "Les droites $(TS)$ et $(PR)$ sont parallèles, donc par le théorème de Thalès, $QST$ est une réduction de $PQR$ et est donc rectangle isocèle en $S$."
+          ],
+          "correction_complete": "1. **Nature rectangle :** Par définition du point $T$, la droite $(ST)$ est perpendiculaire à $(QR)$ en $S$. Le triangle $QST$ est donc rectangle en $S$.\n2. **Nature isocèle :** Le triangle $PQR$ étant rectangle et isocèle en $P$, ses deux angles aigus sont égaux et valent :\n$$\\widehat{PQR} = \\widehat{PRQ} = \\frac{\\pi - \\frac{\\pi}{2}}{2} = \\frac{\\pi}{4}$$\nComme $S \\in [QR]$ et $T \\in [PQ]$, on a $\\widehat{SQT} = \\widehat{PQR} = \\frac{\\pi}{4}$.\nDans le triangle $QST$ rectangle en $S$, le troisième angle vaut donc :\n$$\\widehat{STQ} = \\frac{\\pi}{2} - \\widehat{SQT} = \\frac{\\pi}{2} - \\frac{\\pi}{4} = \\frac{\\pi}{4}$$\nAyant deux angles égaux ($\\widehat{SQT} = \\widehat{STQ}$), le triangle $QST$ est isocèle en $S$. Il est donc rectangle isocèle en $S$."
+        },
+        {
+          "id": "pb2-q9",
+          "enonce": "Démontrer que $\\frac{TQ}{SQ} = \\frac{2b - a}{a - b}$.",
+          "indice": "Exprimer $SQ$ en fonction de $a$ et $b$, puis utiliser l'égalité des tangentes depuis le point $T$ aux cercles ou les triangles isométriques $TPR$ et $TSR$.",
+          "etapes_ordonnees": [
+            "Comme $S \\in [QR]$ avec $QR = a$ et $RS = b$, on a $SQ = QR - RS = a - b$.",
+            "Le triangle $QST$ étant rectangle isocèle en $S$, on a $ST = SQ = a - b$.",
+            "Les triangles rectangles $TPR$ et $TSR$ ont l'hypoténuse $[TR]$ en commun et $PR = SR = b$, ils sont donc isométriques (ou par Pythagore $TP^2 = TR^2 - PR^2 = TR^2 - SR^2 = TS^2$), d'où $TP = ST = a - b$.",
+            "Enfin, comme $T \\in [PQ]$ avec $PQ = b$, on a $TQ = PQ - TP = b - (a - b) = 2b - a$, d'où $\\frac{TQ}{SQ} = \\frac{2b - a}{a - b}$."
+          ],
+          "intrus": [
+            "Dans le triangle rectangle isocèle $QST$, l'hypoténuse vaut $TQ = SQ\\sqrt{2}$, ce qui donne directement $\\frac{TQ}{SQ} = \\sqrt{2} = \\frac{2b - a}{a - b}$."
+          ],
+          "correction_complete": "- **Calcul de $SQ$ :** Puisque $S \\in [QR]$, on a :\n$$SQ = QR - RS = a - b$$\n- **Calcul de $TQ$ :** D'après la question 8, le triangle $QST$ est isocèle en $S$, donc $ST = SQ = a - b$.\nConsidérons maintenant les triangles $TPR$ (rectangle en $P$) et $TSR$ (rectangle en $S$). D'après le théorème de Pythagore :\n$$TP^2 = TR^2 - PR^2 \\quad \\text{et} \\quad TS^2 = TR^2 - SR^2$$\nComme $PR = SR = b$, on a $TP^2 = TS^2$, d'où $TP = TS = a - b$.\nEnfin, puisque $T \\in [PQ]$ et $PQ = b$, on obtient :\n$$TQ = PQ - TP = b - (a - b) = 2b - a$$\nOn en conclut que :\n$$\\frac{TQ}{SQ} = \\frac{2b - a}{a - b}$$"
+        },
+        {
+          "id": "pb2-q10",
+          "enonce": "Retrouver l'égalité de la question 5 et conclure.",
+          "indice": "Identifier le triangle $QST$ à un triangle rectangle isocèle de côtés de l'angle droit $a - b$ et d'hypoténuse $2b - a$, puis contredire l'irréductibilité de $\\frac{a}{b}$.",
+          "etapes_ordonnees": [
+            "Le triangle $QST$ est rectangle isocèle en $S$ (d'après la question 8), donc le rapport de son hypoténuse $TQ$ sur son côté $SQ$ vaut $\\frac{TQ}{SQ} = \\sqrt{2} = \\frac{a}{b}$.",
+            "En combinant avec la question 9, on retrouve l'égalité $\\frac{a}{b} = \\frac{2b - a}{a - b}$.",
+            "Or $1 < \\frac{a}{b} < 2$ avec $b > 0$ implique $b < a < 2b$, donc $0 < a - b < b$ et $0 < 2b - a < a$.",
+            "Ainsi $\\sqrt{2} = \\frac{2b - a}{a - b}$ est une écriture de $\\sqrt{2}$ comme quotient d'entiers strictement plus petits que $a$ et $b$, ce qui contredit le caractère irréductible de $\\frac{a}{b}$ : donc $\\sqrt{2}$ est irrationnel."
+          ],
+          "intrus": [
+            "Puisque $TQ = 2b - a$ et $SQ = a - b$ sont des entiers pairs, la fraction $\\frac{2b - a}{a - b}$ est réductible par $2$, ce qui est absurde."
+          ],
+          "correction_complete": "- **Identification des fractions :** D'après la question 8, le triangle $QST$ est rectangle isocèle en $S$. Par le même raisonnement qu'à la question 7, le rapport de son hypoténuse sur le côté de l'angle droit vaut $\\frac{TQ}{SQ} = \\sqrt{2} = \\frac{a}{b}$.\nEn comparant avec le résultat de la question 9, on retrouve :\n$$\\frac{a}{b} = \\frac{2b - a}{a - b}$$\n- **Conclusion (irrationalité de $\\sqrt{2}$) :** D'après la question 4, $1 < \\frac{a}{b} < 2$. Comme $b \\in \\mathbb{N}^*$, on a $b < a < 2b$, d'où :\n$$0 < a - b < b \\quad \\text{et} \\quad 0 < 2b - a < 2b - b = b < a$$\nAinsi, $2b - a$ et $a - b$ sont deux entiers naturels non nuls strictement inférieurs respectivement à $a$ et $b$. L'égalité $\\frac{a}{b} = \\frac{2b - a}{a - b}$ fournit une écriture fractionnaire de $\\sqrt{2}$ avec un dénominateur strictement inférieur à $b$, ce qui contredit l'hypothèse que $\\frac{a}{b}$ est irréductible.\n\nPar l'absurde, $\\sqrt{2}$ est un nombre irrationnel."
+        }
+      ]
+    },
+    {
+      "id": "pb2-part2",
+      "titre": "Problème 2 — Partie II : Autour du triangle équilatéral",
+      "contexte": "A. Irrationalité de $\\sqrt{3}$ : on suppose que $\\sqrt{3}$ est rationnel et on l'écrit sous forme irréductible $\\sqrt{3} = \\frac{a}{b}$ avec $(a; b) \\in (\\mathbb{N}^*)^2$. On considère un triangle équilatéral $ABC$ de côté $a$ et trois triangles équilatéraux $AGH$, $IBJ$ et $KLC$ de côté $b$ placés aux sommets $A, B, C$ à l'intérieur de $ABC$.",
+      "questions": [
+        {
+          "id": "pb2-q11",
+          "enonce": "Vérifier que $2a - 3b = \\sqrt{3}(2b - a)$.",
+          "indice": "Développer le membre de droite en remplaçant $\\sqrt{3}$ par $\\frac{a}{b}$ (ou $a$ par $b\\sqrt{3}$).",
+          "etapes_ordonnees": [
+            "Par hypothèse, $\\sqrt{3} = \\frac{a}{b}$, ce qui équivaut à $a = b\\sqrt{3}$ et $a^2 = 3b^2$.",
+            "Développons le membre de droite : $\\sqrt{3}(2b - a) = 2b\\sqrt{3} - a\\sqrt{3}$.",
+            "En remplaçant $b\\sqrt{3}$ par $a$ et $a\\sqrt{3}$ par $b(\\sqrt{3})^2 = 3b$, on obtient $2a - 3b$.",
+            "L'égalité $2a - 3b = \\sqrt{3}(2b - a)$ est donc vérifiée."
+          ],
+          "intrus": [
+            "En élevant les deux membres au carré, on obtient $(2a - 3b)^2 = 3(2b - a)^2$, ce qui implique immédiatement que $2a - 3b = \\sqrt{3}(2b - a)$."
+          ],
+          "correction_complete": "Par hypothèse, $\\sqrt{3} = \\frac{a}{b}$, donc $a = b\\sqrt{3}$ (et $a\\sqrt{3} = 3b$).\nEn développant le membre de droite :\n$$\\sqrt{3}(2b - a) = 2(b\\sqrt{3}) - a\\sqrt{3} = 2a - 3b$$\nL'égalité est donc vérifiée."
+        },
+        {
+          "id": "pb2-q12",
+          "enonce": "À partir de la formule de l'aire d'un triangle, établir l'expression de l'aire d'un triangle équilatéral en fonction de la longueur $c$ de ses côtés.",
+          "indice": "Dans un triangle équilatéral de côté $c$, la hauteur est aussi médiatrice, ce qui permet de la calculer via le théorème de Pythagore.",
+          "etapes_ordonnees": [
+            "Soit $T$ un triangle équilatéral de côté $c$ ($c > 0$) et $h$ la longueur d'une de ses hauteurs.",
+            "Dans un triangle équilatéral, la hauteur issue d'un sommet est aussi médiane et coupe le côté opposé en son milieu, formant un triangle rectangle d'hypoténuse $c$ et de côtés $h$ et $\\frac{c}{2}$.",
+            "D'après le théorème de Pythagore, $h^2 + \\left(\\frac{c}{2}\\right)^2 = c^2$, d'où $h^2 = \\frac{3}{4}c^2$ et $h = \\frac{\\sqrt{3}}{2}c$.",
+            "L'aire du triangle vaut donc $\\mathcal{A} = \\frac{\\text{base} \\times \\text{hauteur}}{2} = \\frac{c \\times \\frac{\\sqrt{3}}{2}c}{2} = \\frac{\\sqrt{3}}{4}c^2$."
+          ],
+          "intrus": [
+            "La hauteur d'un triangle équilatéral de côté $c$ vaut $h = \\frac{c}{2}$, donc son aire vaut $\\frac{c^2}{4}$."
+          ],
+          "correction_complete": "Soit un triangle équilatéral de côté $c > 0$. La hauteur issue d'un sommet est également médiane : son pied est le milieu du côté opposé.\nElle partage le triangle en deux triangles rectangles dont l'hypoténuse mesure $c$ et l'un des côtés de l'angle droit mesure $\\frac{c}{2}$.\nD'après le théorème de Pythagore, la longueur $h$ de la hauteur vérifie :\n$$h^2 + \\left(\\frac{c}{2}\\right)^2 = c^2 \\iff h^2 = c^2 - \\frac{c^2}{4} = \\frac{3c^2}{4}$$\nComme $h > 0$, on obtient $h = \\frac{\\sqrt{3}}{2}c$.\n\nL'aire $\\mathcal{A}$ du triangle équilatéral est alors :\n$$\\mathcal{A} = \\frac{c \\times h}{2} = \\frac{c \\times \\frac{\\sqrt{3}}{2}c}{2} = \\frac{\\sqrt{3}}{4}c^2$$"
+        },
+        {
+          "id": "pb2-q13",
+          "enonce": "Démontrer que l'aire du triangle $ABC$ est égale au triple de l'aire du triangle $AGH$.",
+          "indice": "Appliquer la formule de la question 12 aux côtés $a$ et $b$, et utiliser la relation $a^2 = 3b^2$.",
+          "etapes_ordonnees": [
+            "D'après la question 12, le triangle équilatéral $ABC$ de côté $a$ a pour aire $\\mathcal{A}(ABC) = \\frac{\\sqrt{3}}{4}a^2$.",
+            "De même, le triangle équilatéral $AGH$ de côté $b$ a pour aire $\\mathcal{A}(AGH) = \\frac{\\sqrt{3}}{4}b^2$.",
+            "Or l'hypothèse $\\sqrt{3} = \\frac{a}{b}$ implique $a^2 = 3b^2$.",
+            "On en déduit $\\mathcal{A}(ABC) = \\frac{\\sqrt{3}}{4}(3b^2) = 3 \\left(\\frac{\\sqrt{3}}{4}b^2\\right) = 3\\mathcal{A}(AGH)$."
+          ],
+          "intrus": [
+            "Comme le côté $a$ est égal à $3b$, l'aire est multipliée par $3$, donc $\\mathcal{A}(ABC) = 3\\mathcal{A}(AGH)$."
+          ],
+          "correction_complete": "D'après la formule établie à la question 12 :\n$$\\mathcal{A}(ABC) = \\frac{\\sqrt{3}}{4}a^2 \\quad \\text{et} \\quad \\mathcal{A}(AGH) = \\frac{\\sqrt{3}}{4}b^2$$\nOr, par hypothèse, $\\frac{a}{b} = \\sqrt{3}$, donc $a^2 = 3b^2$. En substituant dans l'aire de $ABC$ :\n$$\\mathcal{A}(ABC) = \\frac{\\sqrt{3}}{4}(3b^2) = 3 \\times \\frac{\\sqrt{3}}{4}b^2 = 3\\mathcal{A}(AGH)$$\nL'aire du triangle $ABC$ est donc bien le triple de celle du triangle $AGH$."
+        },
+        {
+          "id": "pb2-q14",
+          "enonce": "Justifier que $1 < \\sqrt{3} < 2$ et en déduire que les triangles $AGH$, $IBJ$ et $KLC$ se recouvrent comme sur la figure.",
+          "indice": "Comparer les longueurs des côtés $b$ des petits triangles à la longueur $a$ du grand triangle $ABC$ à l'aide de $b < a < 2b$.",
+          "etapes_ordonnees": [
+            "Comme $1 < 3 < 4$ et que la fonction racine carrée est strictement croissante sur $[0, +\\infty[$, on a $\\sqrt{1} < \\sqrt{3} < \\sqrt{4}$, soit $1 < \\sqrt{3} < 2$.",
+            "En multipliant par $b > 0$ avec $a = b\\sqrt{3}$, on obtient $b < a < 2b$, soit $\\frac{a}{2} < b < a$.",
+            "Puisque $b < a$, les points $G, I$ appartiennent à $]AB[$, $J, L$ à $]BC[$ et $H, K$ à $]AC[$, donc les trois petits triangles sont bien inclus dans $ABC$.",
+            "Puisque $2b > a$, on a $AG + BI = 2b > AB$, ce qui prouve que les segments $[AG]$ et $[IB]$ se chevauchent (de même sur les deux autres côtés), donc les trois triangles se recouvrent deux à deux."
+          ],
+          "intrus": [
+            "Comme $\\mathcal{A}(AGH) + \\mathcal{A}(IBJ) + \\mathcal{A}(KLC) = 3\\mathcal{A}(AGH) = \\mathcal{A}(ABC)$, les trois triangles pavent exactement $ABC$ sans se recouvrir."
+          ],
+          "correction_complete": "- **Encadrement :** On a $1 < 3 < 4$. Par stricte croissance de la fonction racine carrée sur $[0, +\\infty[$, on obtient $1 < \\sqrt{3} < 2$.\n- **Configuration géométrique :** Puisque $\\sqrt{3} = \\frac{a}{b}$ avec $b > 0$, l'encadrement précédent s'écrit $1 < \\frac{a}{b} < 2$, soit :\n$$b < a < 2b$$\n1. Comme $b < a$, les points $G$ et $I$ sont strictement entre $A$ et $B$ ($AG = BI = b < AB$), et de même sur les côtés $[BC]$ et $[CA]$. Les trois triangles $AGH$, $IBJ$ et $KLC$ sont donc bien contenus dans $ABC$.\n2. Comme $2b > a$, on a $AG + BI = 2b > AB$ : les segments $[AG]$ et $[IB]$ ont une intersection non vide de longueur $2b - a > 0$. De même sur $[BC]$ et $[CA]$, les segments se chevauchent. Les trois triangles se recouvrent donc deux à deux comme illustré sur la figure (et comme la somme de leurs aires vaut $3\\mathcal{A}(AGH) = \\mathcal{A}(ABC)$, l'aire des trois zones de recouvrement est égale à l'aire du triangle central blanc $MNP$)."
+        },
+        {
+          "id": "pb2-q15",
+          "enonce": "Ils forment ainsi quatre nouveaux triangles $IGN$, $KMH$, $PLJ$ et $MNP$. Démontrer que ces quatre triangles sont équilatéraux.",
+          "indice": "Montrer que tous les angles de ces quatre triangles mesurent $60^\\circ$ ($\\frac{\\pi}{3}$ radians) en utilisant les angles des triangles équilatéraux initiaux.",
+          "etapes_ordonnees": [
+            "Les triangles $AGH$, $IBJ$ et $KLC$ étant équilatéraux, tous leurs angles intérieurs mesurent $\\frac{\\pi}{3}$.",
+            "Dans le triangle $IGN$, les points $I$ et $G$ sont sur $(AB)$, donc $\\widehat{NIG} = \\widehat{JIB} = \\frac{\\pi}{3}$ et $\\widehat{NGI} = \\widehat{HGA} = \\frac{\\pi}{3}$ ; le troisième angle vaut $\\pi - \\frac{2\\pi}{3} = \\frac{\\pi}{3}$, donc $IGN$ est équilatéral.",
+            "Par un raisonnement identique en utilisant les angles de $AGH$, $KLC$ et $IBJ$, les triangles $KMH$ et $PLJ$ ont tous leurs angles égaux à $\\frac{\\pi}{3}$ et sont donc équilatéraux.",
+            "Enfin, les angles du triangle central $MNP$ sont opposés par le sommet aux angles $\\widehat{HMK}$, $\\widehat{ING}$ et $\\widehat{JPL}$ qui valent $\\frac{\\pi}{3}$ ; donc $MNP$ a ses trois angles égaux à $\\frac{\\pi}{3}$ et est équilatéral."
+          ],
+          "intrus": [
+            "Par symétrie centrale de la figure, les quatre triangles $IGN$, $KMH$, $PLJ$ et $MNP$ sont isométriques et donc équilatéraux."
+          ],
+          "correction_complete": "Un triangle dont tous les angles mesurent $\\frac{\\pi}{3}$ est équilatéral.\n\n- **Pour $IGN$ :** Les points $A, I, G, B$ sont alignés. Les triangles $IBJ$ et $AGH$ étant équilatéraux, on a $\\widehat{NIG} = \\widehat{JIB} = \\frac{\\pi}{3}$ et $\\widehat{NGI} = \\widehat{HGA} = \\frac{\\pi}{3}$. La somme des angles dans $IGN$ vaut $\\pi$, donc $\\widehat{ING} = \\pi - \\frac{\\pi}{3} - \\frac{\\pi}{3} = \\frac{\\pi}{3}$. Le triangle $IGN$ est donc équilatéral.\n- **Pour $KMH$ et $PLJ$ :** De manière analogue sur les côtés $[AC]$ et $[BC]$, les angles à la base de $KMH$ et $PLJ$ valent $\\frac{\\pi}{3}$, donc leur troisième angle vaut également $\\frac{\\pi}{3}$. Ainsi $KMH$ et $PLJ$ sont équilatéraux.\n- **Pour $MNP$ :** Les angles intérieurs de $MNP$ sont opposés par le sommet aux angles $\\widehat{HMK}$, $\\widehat{ING}$ et $\\widehat{JPL}$ :\n$$\\widehat{NMP} = \\widehat{HMK} = \\frac{\\pi}{3}, \\quad \\widehat{MNP} = \\widehat{ING} = \\frac{\\pi}{3}, \\quad \\widehat{MPN} = \\widehat{JPL} = \\frac{\\pi}{3}$$\nLe triangle $MNP$ a donc ses trois angles égaux à $\\frac{\\pi}{3}$ : il est lui aussi équilatéral."
+        },
+        {
+          "id": "pb2-q16",
+          "enonce": "Calculer les longueurs des côtés de ces quatre triangles équilatéraux.",
+          "indice": "Calculer d'abord $IG = AG + BI - AB$, puis déduire la longueur du côté de $MNP$ en soustrayant $KM$ et $PL$ de $KL$.",
+          "etapes_ordonnees": [
+            "Sur le segment $[AB]$ de longueur $a$, on a $AG = b$ et $BI = b$, d'où $IG = AG + BI - AB = 2b - a$.",
+            "Le triangle $IGN$ étant équilatéral, ses trois côtés mesurent $2b - a$. Par symétrie de construction sur $[AC]$ et $[BC]$, les triangles équilatéraux $KMH$ et $PLJ$ ont également des côtés de longueur $2b - a$.",
+            "Sur le segment $[KL]$ de longueur $b$ (côté du triangle équilatéral $KLC$), les points $K, M, P, L$ sont alignés dans cet ordre avec $KM = 2b - a$ et $PL = 2b - a$.",
+            "La longueur du côté du triangle équilatéral $MNP$ vaut donc $MP = KL - KM - PL = b - 2(2b - a) = 2a - 3b$."
+          ],
+          "intrus": [
+            "Les quatre triangles équilatéraux $IGN$, $KMH$, $PLJ$ et $MNP$ ont tous la même longueur de côté égale à $2b - a$."
+          ],
+          "correction_complete": "- **Côtés de $IGN$, $KMH$ et $PLJ$ :**\nSur le segment $[AB]$, on a $AB = AG + GB = b + GB$, donc $GB = a - b$. Or $IB = b$, d'où :\n$$IG = IB - GB = b - (a - b) = 2b - a$$\nLe triangle $IGN$ étant équilatéral, ses trois côtés mesurent $2b - a$.\nDe même, sur $[AC]$, $KH = 2b - a$, et sur $[BC]$, $JL = 2b - a$. Les triangles équilatéraux $KMH$ et $PLJ$ ont donc également des côtés de longueur $2b - a$.\n\n- **Côtés de $MNP$ :**\nSur le segment $[KL]$ (côté du triangle équilatéral $KLC$, donc $KL = b$), les points $K, M, P, L$ sont alignés dans cet ordre. Or $KM = KH = 2b - a$ et $PL = JL = 2b - a$. On en déduit :\n$$MP = KL - KM - PL = b - (2b - a) - (2b - a) = 2a - 3b$$\nLe triangle équilatéral $MNP$ a donc des côtés de longueur $2a - 3b$."
+        },
+        {
+          "id": "pb2-q17",
+          "enonce": "Démontrer que l'aire du triangle $MNP$ est égale au triple de l'aire du triangle $KMH$. On pourra s'appuyer sur la question 13 sans chercher à déterminer l'expression de ces aires en fonction de $a$ et $b$.",
+          "indice": "Exprimer l'aire de $ABC$ comme somme des aires des trois triangles de côté $b$ diminuée de la somme des aires des trois zones de recouvrement, plus l'aire de $MNP$.",
+          "etapes_ordonnees": [
+            "L'aire du grand triangle $ABC$ est égale à la somme des aires des trois triangles $AGH, IBJ, KLC$, à laquelle on retranche les trois triangles de recouvrement $IGN, KMH, PLJ$ (comptés deux fois) et on ajoute le triangle central blanc $MNP$.",
+            "On a ainsi : $\\mathcal{A}(ABC) = 3\\mathcal{A}(AGH) - \\big(\\mathcal{A}(IGN) + \\mathcal{A}(KMH) + \\mathcal{A}(PLJ)\\big) + \\mathcal{A}(MNP)$.",
+            "Or, d'après la question 13, $\\mathcal{A}(ABC) = 3\\mathcal{A}(AGH)$, ce qui simplifie l'égalité en $\\mathcal{A}(MNP) = \\mathcal{A}(IGN) + \\mathcal{A}(KMH) + \\mathcal{A}(PLJ)$.",
+            "Les trois triangles équilatéraux $IGN, KMH$ et $PLJ$ ayant tous le même côté $2b - a$ (question 16), ils ont la même aire, d'où $\\mathcal{A}(MNP) = 3\\mathcal{A}(KMH)$."
+          ],
+          "intrus": [
+            "Par homothétie de rapport $\\sqrt{3}$ entre $KMH$ et $MNP$, l'aire de $MNP$ est égale au triple de celle de $KMH$."
+          ],
+          "correction_complete": "Décomposons l'aire du triangle $ABC$ par additivité des aires (principe d'inclusion-exclusion) :\nL'union des trois triangles $AGH$, $IBJ$ et $KLC$ recouvre tout le triangle $ABC$ à l'exception du triangle central $MNP$, et les trois triangles $IGN$, $KMH$ et $PLJ$ sont chacun recouverts exactement deux fois.\nOn a donc :\n$$\\mathcal{A}(ABC) = \\mathcal{A}(AGH) + \\mathcal{A}(IBJ) + \\mathcal{A}(KLC) - \\mathcal{A}(IGN) - \\mathcal{A}(KMH) - \\mathcal{A}(PLJ) + \\mathcal{A}(MNP)$$\nComme $AGH$, $IBJ$ et $KLC$ sont équilatéraux de même côté $b$, ils ont même aire, et d'après la question 13, $\\mathcal{A}(ABC) = 3\\mathcal{A}(AGH)$. L'égalité devient :\n$$3\\mathcal{A}(AGH) = 3\\mathcal{A}(AGH) - \\big(\\mathcal{A}(IGN) + \\mathcal{A}(KMH) + \\mathcal{A}(PLJ)\\big) + \\mathcal{A}(MNP)$$\nd'où :\n$$\\mathcal{A}(MNP) = \\mathcal{A}(IGN) + \\mathcal{A}(KMH) + \\mathcal{A}(PLJ)$$\nEnfin, d'après les questions 15 et 16, les triangles $IGN$, $KMH$ et $PLJ$ sont équilatéraux de même côté $2b - a$, donc ils ont tous la même aire. Par conséquent :\n$$\\mathcal{A}(MNP) = 3\\mathcal{A}(KMH)$$"
+        },
+        {
+          "id": "pb2-q18",
+          "enonce": "Retrouver l'égalité de la question 11 et conclure.",
+          "indice": "Traduire $\\mathcal{A}(MNP) = 3\\mathcal{A}(KMH)$ avec la formule de la question 12, puis contredire l'irréductibilité de la fraction $\\frac{a}{b}$.",
+          "etapes_ordonnees": [
+            "D'après la question 12, $\\mathcal{A}(MNP) = \\frac{\\sqrt{3}}{4}(2a - 3b)^2$ et $\\mathcal{A}(KMH) = \\frac{\\sqrt{3}}{4}(2b - a)^2$.",
+            "L'égalité $\\mathcal{A}(MNP) = 3\\mathcal{A}(KMH)$ donne $(2a - 3b)^2 = 3(2b - a)^2$, et comme les longueurs $2a - 3b$ et $2b - a$ sont positives, on retrouve $2a - 3b = \\sqrt{3}(2b - a)$.",
+            "Ainsi $\\sqrt{3} = \\frac{2a - 3b}{2b - a}$, où $2a - 3b$ et $2b - a$ sont des entiers naturels non nuls (longueurs strictement positives).",
+            "De plus $a > b$ donne $2b - a < b$, ce qui fournit une écriture fractionnaire de $\\sqrt{3}$ avec un dénominateur strictement inférieur à $b$, contredisant l'irréductibilité de $\\frac{a}{b}$ : donc $\\sqrt{3}$ est irrationnel."
+          ],
+          "intrus": [
+            "Comme $2a - 3b > a$ et $2b - a > b$, on obtient une fraction plus grande que $\\frac{a}{b}$, ce qui est impossible."
+          ],
+          "correction_complete": "- **Obtention de l'égalité :** D'après les questions 12 et 16, les triangles équilatéraux $MNP$ (de côté $2a - 3b > 0$) et $KMH$ (de côté $2b - a > 0$) ont pour aires :\n$$\\mathcal{A}(MNP) = \\frac{\\sqrt{3}}{4}(2a - 3b)^2 \\quad \\text{et} \\quad \\mathcal{A}(KMH) = \\frac{\\sqrt{3}}{4}(2b - a)^2$$\nLa relation $\\mathcal{A}(MNP) = 3\\mathcal{A}(KMH)$ (question 17) donne :\n$$(2a - 3b)^2 = 3(2b - a)^2$$\nLes nombres $2a - 3b$ et $2b - a$ étant strictement positifs, on prend la racine carrée et on retrouve :\n$$2a - 3b = \\sqrt{3}(2b - a)$$\n\n- **Conclusion (irrationalité de $\\sqrt{3}$) :** On a donc $\\sqrt{3} = \\frac{2a - 3b}{2b - a}$.\nOr $a$ et $b$ étant des entiers, $2a - 3b$ et $2b - a$ sont deux entiers strictement positifs (car ce sont des longueurs de segments non dégénérés). De plus, comme $b < a$ (question 14), on a :\n$$0 < 2b - a < 2b - b = b$$\nOn a ainsi écrit $\\sqrt{3}$ comme quotient de deux entiers naturels non nuls avec un dénominateur $2b - a$ strictement inférieur à $b$, ce qui contredit l'irréductibilité de $\\frac{a}{b}$.\n\nPar l'absurde, $\\sqrt{3}$ est irrationnel."
+        },
+        {
+          "id": "pb2-q19",
+          "enonce": "B. Théorème de Lucas : on munit le plan complexe d'un repère orthonormé direct $(O; \\vec{u}, \\vec{v})$. On suppose que $A, B$ et $C$ sont les sommets d'un triangle équilatéral direct. On note $z_A, z_B$ et $z_C$ les affixes respectives de $A, B$ et $C$. Justifier que $\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}}$.",
+          "indice": "Interpréter le module et un argument du quotient $\\frac{z_C - z_A}{z_B - z_A}$ à l'aide des distances $AC, AB$ et de l'angle orienté $(\\overrightarrow{AB}, \\overrightarrow{AC})$.",
+          "etapes_ordonnees": [
+            "Les points $A$ et $B$ étant distincts, $z_B - z_A \\ne 0$. Le module du quotient vaut $\\left|\\frac{z_C - z_A}{z_B - z_A}\\right| = \\frac{AC}{AB} = 1$ car $ABC$ est équilatéral.",
+            "Un argument de ce quotient est $\\arg\\left(\\frac{z_C - z_A}{z_B - z_A}\\right) \\equiv (\\overrightarrow{AB}, \\overrightarrow{AC}) \\pmod{2\\pi}$.",
+            "Le triangle $ABC$ étant équilatéral direct, l'angle orienté $(\\overrightarrow{AB}, \\overrightarrow{AC})$ a pour mesure principale $\\frac{\\pi}{3}$.",
+            "Sous forme exponentielle, le nombre complexe de module $1$ et d'argument $\\frac{\\pi}{3}$ est $\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}}$."
+          ],
+          "intrus": [
+            "Le point $C$ est l'image de $B$ par la rotation de centre $O$ et d'angle $\\frac{\\pi}{3}$, donc $z_C = e^{i\\frac{\\pi}{3}} z_B$."
+          ],
+          "correction_complete": "Les sommets $A, B, C$ étant distincts, on a $z_B - z_A \\ne 0$. Déterminons le module et un argument du nombre complexe $Z = \\frac{z_C - z_A}{z_B - z_A}$ :\n- **Module :** Comme le triangle $ABC$ est équilatéral, $AC = AB$, d'où :\n$$|Z| = \\frac{|z_C - z_A|}{|z_B - z_A|} = \\frac{AC}{AB} = 1$$\n- **Argument :** Le triangle $ABC$ étant équilatéral direct, l'angle orienté $(\\overrightarrow{AB}, \\overrightarrow{AC})$ mesure $\\frac{\\pi}{3}$ radians modulo $2\\pi$. Ainsi :\n$$\\arg(Z) \\equiv (\\overrightarrow{AB}, \\overrightarrow{AC}) \\equiv \\frac{\\pi}{3} \\pmod{2\\pi}$$\n\nLe nombre complexe $Z$ a donc pour module $1$ et pour argument $\\frac{\\pi}{3}$, ce qui s'écrit :\n$$\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}}$$"
+        },
+        {
+          "id": "pb2-q20",
+          "enonce": "En utilisant l'irrationalité de $\\sqrt{3}$, déduire de la question précédente le théorème de Lucas : trois points distincts du plan à coordonnées rationnelles ne sont jamais les sommets d'un triangle équilatéral.",
+          "indice": "Supposer par l'absurde que $A, B, C$ sont à coordonnées rationnelles et forment un triangle équilatéral (quitte à échanger $B$ et $C$ pour qu'il soit direct), puis prendre la partie imaginaire de $e^{i\\frac{\\pi}{3}}$.",
+          "etapes_ordonnees": [
+            "Supposons par l'absurde qu'il existe trois points distincts $A, B, C$ à coordonnées rationnelles formant un triangle équilatéral ; quitte à échanger $B$ et $C$, on peut supposer que $ABC$ est direct.",
+            "Comme les coordonnées de $A, B, C$ sont rationnelles, les parties réelles et imaginaires de $z_C - z_A$ et $z_B - z_A$ appartiennent à $\\mathbb{Q}$.",
+            "Le corps $\\mathbb{Q}(i) = \\{x + iy \\mid (x, y) \\in \\mathbb{Q}^2\\}$ est stable par quotient non nul, donc $\\frac{z_C - z_A}{z_B - z_A} = a + ib$ avec $a, b \\in \\mathbb{Q}$.",
+            "Or, d'après la question 19, $\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}} = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, donc $\\frac{\\sqrt{3}}{2} = b \\in \\mathbb{Q}$, soit $\\sqrt{3} = 2b \\in \\mathbb{Q}$, ce qui contredit l'irrationalité de $\\sqrt{3}$."
+          ],
+          "intrus": [
+            "Si $A, B, C$ ont des coordonnées rationnelles, alors la longueur $AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$ est rationnelle, ce qui contredit immédiatement l'irrationalité de $\\sqrt{3}$."
+          ],
+          "correction_complete": "Raisonnons par l'absurde et supposons qu'il existe trois points distincts $A, B, C$ à coordonnées rationnelles qui soient les sommets d'un triangle équilatéral.\nQuitte à échanger les rôles de $B$ et $C$ (ce qui conserve le caractère équilatéral et les coordonnées rationnelles), on peut supposer que le triangle $ABC$ est direct.\n\nÉcrivons les affixes sous forme algébrique : $z_A = x_A + i y_A$, $z_B = x_B + i y_B$ et $z_C = x_C + i y_C$, où $x_A, y_A, x_B, y_B, x_C, y_C \\in \\mathbb{Q}$.\nPosons $u = z_C - z_A = \\alpha + i\\beta$ et $v = z_B - z_A = \\gamma + i\\delta \\ne 0$. Par stabilité de $\\mathbb{Q}$ par soustraction, $\\alpha, \\beta, \\gamma, \\delta \\in \\mathbb{Q}$.\nCalculons le quotient :\n$$\\frac{z_C - z_A}{z_B - z_A} = \\frac{\\alpha + i\\beta}{\\gamma + i\\delta} = \\frac{(\\alpha + i\\beta)(\\gamma - i\\delta)}{\\gamma^2 + \\delta^2} = \\frac{\\alpha\\gamma + \\beta\\delta}{\\gamma^2 + \\delta^2} + i\\frac{\\beta\\gamma - \\alpha\\delta}{\\gamma^2 + \\delta^2}$$\nPar stabilité de $\\mathbb{Q}$ par somme, produit et quotient (car $\\gamma^2 + \\delta^2 = AB^2 > 0$), la partie imaginaire de $\\frac{z_C - z_A}{z_B - z_A}$ est un nombre rationnel.\n\nOr, d'après la question 19 :\n$$\\frac{z_C - z_A}{z_B - z_A} = e^{i\\frac{\\pi}{3}} = \\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$$\nPar unicité de l'écriture algébrique, on obtient $\\frac{\\sqrt{3}}{2} \\in \\mathbb{Q}$, d'où $\\sqrt{3} \\in \\mathbb{Q}$, ce qui est absurde puisque $\\sqrt{3}$ est irrationnel.\n\nTrois points distincts du plan à coordonnées rationnelles ne peuvent donc jamais former un triangle équilatéral."
+        }
+      ]
+    },
+    {
+      "id": "pb2-part3",
+      "titre": "Problème 2 — Partie III : Irrationalité de $e$ par la méthode de Sondow",
+      "contexte": "On admet qu'il existe une unique fonction $f$ définie et dérivable sur $\\mathbb{R}$ telle que $f' = f$ et $f(0) = 1$, notée $\\exp$. Aucune autre propriété de $\\exp$ n'est supposée connue. On pose $e = \\exp(1)$.",
+      "questions": [
+        {
+          "id": "pb2-q21a",
+          "enonce": "En étudiant la fonction $\\varphi : x \\mapsto \\exp(x)\\exp(-x)$ définie sur $\\mathbb{R}$, démontrer que, pour tout réel $x$, $\\exp(x) \\ne 0$.",
+          "indice": "Dériver $\\varphi$ sur $\\mathbb{R}$ pour montrer qu'elle est constante, puis calculer $\\varphi(0)$.",
+          "etapes_ordonnees": [
+            "La fonction $\\varphi : x \\mapsto \\exp(x)\\exp(-x)$ est dérivable sur $\\mathbb{R}$ comme produit et composée de fonctions dérivables.",
+            "Pour tout $x \\in \\mathbb{R}$, $\\varphi'(x) = \\exp'(x)\\exp(-x) + \\exp(x)(-\\exp'(-x)) = \\exp(x)\\exp(-x) - \\exp(x)\\exp(-x) = 0$.",
+            "La dérivée étant nulle sur l'intervalle $\\mathbb{R}$, $\\varphi$ est constante sur $\\mathbb{R}$, égale à $\\varphi(0) = \\exp(0)\\exp(0) = 1 \\times 1 = 1$.",
+            "Ainsi, pour tout $x \\in \\mathbb{R}$, $\\exp(x)\\exp(-x) = 1 \\ne 0$, ce qui implique que $\\exp(x) \\ne 0$."
+          ],
+          "intrus": [
+            "Par propriété fondamentale de l'exponentielle, $\\exp(x)\\exp(-x) = \\exp(x - x) = \\exp(0) = 1$, donc $\\exp(x) \\ne 0$."
+          ],
+          "correction_complete": "La fonction $\\varphi : x \\mapsto \\exp(x)\\exp(-x)$ est dérivable sur $\\mathbb{R}$ comme produit et composée de fonctions dérivables sur $\\mathbb{R}$.\nEn utilisant $\\exp' = \\exp$, on obtient pour tout $x \\in \\mathbb{R}$ :\n$$\\varphi'(x) = \\exp'(x)\\exp(-x) + \\exp(x)\\big(-\\exp'(-x)\\big) = \\exp(x)\\exp(-x) - \\exp(x)\\exp(-x) = 0$$\nLa fonction $\\varphi$ a une dérivée nulle sur l'intervalle $\\mathbb{R}$ : elle est donc constante sur $\\mathbb{R}$.\nOr $\\varphi(0) = \\exp(0)\\exp(0) = 1 \\times 1 = 1$. Par conséquent :\n$$\\forall x \\in \\mathbb{R}, \\quad \\exp(x)\\exp(-x) = 1$$\nComme le produit $\\exp(x)\\exp(-x)$ vaut $1 \\ne 0$, aucun des deux facteurs ne peut être nul : pour tout $x \\in \\mathbb{R}$, $\\exp(x) \\ne 0$."
+        },
+        {
+          "id": "pb2-q21b",
+          "enonce": "En déduire que, pour tout réel $x$, $\\exp(x) > 0$ puis que la fonction $\\exp$ est strictement croissante sur $\\mathbb{R}$.",
+          "indice": "Utiliser le théorème des valeurs intermédiaires sur la fonction continue $\\exp$ qui ne s'annule pas et vaut $1 > 0$ en $0$.",
+          "etapes_ordonnees": [
+            "La fonction $\\exp$ est dérivable donc continue sur l'intervalle $\\mathbb{R}$, ne s'y annule jamais (question 21a) et vérifie $\\exp(0) = 1 > 0$.",
+            "D'après le théorème des valeurs intermédiaires, $\\exp$ garde un signe constant sur $\\mathbb{R}$, donc pour tout $x \\in \\mathbb{R}$, $\\exp(x) > 0$.",
+            "On en déduit que pour tout $x \\in \\mathbb{R}$, $\\exp'(x) = \\exp(x) > 0$.",
+            "La dérivée étant strictement positive sur $\\mathbb{R}$, la fonction $\\exp$ est strictement croissante sur $\\mathbb{R}$."
+          ],
+          "intrus": [
+            "Pour tout $x \\in \\mathbb{R}$, $\\exp(x) = \\big(\\exp(x/2)\\big)^2 \\ge 0$, et comme $\\exp(x) \\ne 0$, on a $\\exp(x) > 0$."
+          ],
+          "correction_complete": "- **Positivité :** La fonction $\\exp$ est dérivable, donc continue sur $\\mathbb{R}$. Elle ne s'annule pas sur $\\mathbb{R}$ (question 21a) et $\\exp(0) = 1 > 0$.\nSi il existait un réel $x_0$ tel que $\\exp(x_0) < 0$, d'après le théorème des valeurs intermédiaires appliqué entre $0$ et $x_0$, la fonction $\\exp$ s'annulerait, ce qui est impossible. Donc :\n$$\\forall x \\in \\mathbb{R}, \\quad \\exp(x) > 0$$\n- **Stricte croissance :** Comme $\\exp' = \\exp$, on a pour tout $x \\in \\mathbb{R}$, $\\exp'(x) > 0$. La fonction $\\exp$ est donc strictement croissante sur $\\mathbb{R}$."
+        },
+        {
+          "id": "pb2-q22a",
+          "enonce": "On pose, pour tout $n \\in \\mathbb{N}$, $S_n = \\sum_{k=0}^n \\frac{1}{k!}$ et $I_n = \\int_0^1 \\frac{(1 - t)^n}{n!} \\exp(t) \\, dt$. Démontrer que, pour tout $n \\in \\mathbb{N}$, $0 < I_n < \\frac{e}{(n+1)!}$.",
+          "indice": "Encadrer $\\exp(t)$ sur $[0, 1]$ par $1$ et $e$ grâce à la stricte croissance de $\\exp$, puis intégrer.",
+          "etapes_ordonnees": [
+            "D'après la question 21b, $\\exp$ est strictement croissante sur $[0, 1]$, donc pour tout $t \\in ]0, 1[$, $1 = \\exp(0) < \\exp(t) < \\exp(1) = e$.",
+            "Sur $]0, 1[$, on a $\\frac{(1-t)^n}{n!} > 0$, d'où $0 < \\frac{(1-t)^n}{n!} \\exp(t) < e \\frac{(1-t)^n}{n!}$.",
+            "Par croissance stricte de l'intégrale de fonctions continues sur $[0, 1]$, $0 < I_n < \\frac{e}{n!} \\int_0^1 (1 - t)^n \\, dt$.",
+            "Or $\\int_0^1 (1 - t)^n \\, dt = \\left[-\\frac{(1-t)^{n+1}}{n+1}\\right]_0^1 = \\frac{1}{n+1}$, d'où $0 < I_n < \\frac{e}{n!(n+1)} = \\frac{e}{(n+1)!}$."
+          ],
+          "intrus": [
+            "En appliquant l'inégalité de Cauchy-Schwarz à $I_n$, on majore directement l'intégrale par $\\frac{e}{(n+1)!}$."
+          ],
+          "correction_complete": "D'après la question 21b, la fonction $\\exp$ est strictement croissante sur $\\mathbb{R}$. Ainsi, pour tout $t \\in ]0, 1[$ :\n$$\\exp(0) < \\exp(t) < \\exp(1) \\iff 1 < \\exp(t) < e$$\nComme $\\frac{(1-t)^n}{n!} > 0$ pour tout $t \\in ]0, 1[$, on obtient :\n$$0 < \\frac{(1 - t)^n}{n!} \\exp(t) < e \\frac{(1 - t)^n}{n!}$$\nLes fonctions considérées étant continues sur $[0, 1]$ ($0 < 1$) et les inégalités étant strictes sur $]0, 1[$, par stricte croissance de l'intégrale :\n$$0 < I_n < \\frac{e}{n!} \\int_0^1 (1 - t)^n \\, dt$$\nOr :\n$$\\int_0^1 (1 - t)^n \\, dt = \\left[ -\\frac{(1 - t)^{n+1}}{n+1} \\right]_0^1 = 0 - \\left(-\\frac{1}{n+1}\\right) = \\frac{1}{n+1}$$\nOn en conclut que :\n$$0 < I_n < \\frac{e}{n!(n+1)} = \\frac{e}{(n+1)!}$$"
+        },
+        {
+          "id": "pb2-q22b",
+          "enonce": "Soit $n \\in \\mathbb{N}$. Exprimer $I_{n+1}$ en fonction de $n$ et de $I_n$.",
+          "indice": "Effectuer une intégration par parties dans $I_{n+1}$ (ou dans $I_n$) en dérivant $\\frac{(1-t)^{n+1}}{(n+1)!}$ et en primitivant $\\exp(t)$.",
+          "etapes_ordonnees": [
+            "Dans $I_{n+1} = \\int_0^1 \\frac{(1-t)^{n+1}}{(n+1)!} \\exp(t) \\, dt$, posons $u(t) = \\frac{(1-t)^{n+1}}{(n+1)!}$ et $v'(t) = \\exp(t)$.",
+            "Les fonctions $u$ et $v$ sont de classe $\\mathcal{C}^1$ sur $[0, 1]$ avec $u'(t) = -\\frac{(1-t)^n}{n!}$ et $v(t) = \\exp(t)$.",
+            "La formule d'intégration par parties donne $I_{n+1} = \\left[ \\frac{(1-t)^{n+1}}{(n+1)!} \\exp(t) \\right]_0^1 - \\int_0^1 \\left(-\\frac{(1-t)^n}{n!}\\right) \\exp(t) \\, dt$.",
+            "Le terme tout intégré vaut $0 - \\frac{1}{(n+1)!}\\exp(0) = -\\frac{1}{(n+1)!}$, d'où $I_{n+1} = I_n - \\frac{1}{(n+1)!}$."
+          ],
+          "intrus": [
+            "En primitivant $\\frac{(1-t)^n}{n!}$ et en dérivant $\\exp(t)$ dans $I_n$, on obtient $I_{n+1} = I_n + \\frac{1}{(n+1)!}$."
+          ],
+          "correction_complete": "Soit $n \\in \\mathbb{N}$. Dans l'intégrale $I_{n+1} = \\int_0^1 \\frac{(1 - t)^{n+1}}{(n+1)!} \\exp(t) \\, dt$, effectuons une intégration par parties en posant :\n$$u(t) = \\frac{(1 - t)^{n+1}}{(n+1)!} \\quad \\text{et} \\quad v'(t) = \\exp(t)$$\nCes fonctions sont de classe $\\mathcal{C}^1$ sur $[0, 1]$ et l'on a :\n$$u'(t) = -(n+1)\\frac{(1 - t)^n}{(n+1)!} = -\\frac{(1 - t)^n}{n!} \\quad \\text{et} \\quad v(t) = \\exp(t)$$\nLa formule d'intégration par parties donne :\n$$I_{n+1} = \\left[ \\frac{(1 - t)^{n+1}}{(n+1)!} \\exp(t) \\right]_0^1 - \\int_0^1 \\left(-\\frac{(1 - t)^n}{n!}\\right) \\exp(t) \\, dt$$\n$$I_{n+1} = \\left(0 - \\frac{1}{(n+1)!}\\exp(0)\\right) + I_n = I_n - \\frac{1}{(n+1)!}$$"
+        },
+        {
+          "id": "pb2-q22c",
+          "enonce": "Déduire de la question précédente que pour tout $n \\in \\mathbb{N}$, $e = S_n + I_n$.",
+          "indice": "Calculer $I_0$ puis procéder par récurrence sur $n \\in \\mathbb{N}$ (ou par somme télescopique).",
+          "etapes_ordonnees": [
+            "Pour $n = 0$, $S_0 = \\frac{1}{0!} = 1$ et $I_0 = \\int_0^1 \\exp(t) \\, dt = [\\exp(t)]_0^1 = \\exp(1) - \\exp(0) = e - 1$, donc $S_0 + I_0 = e$.",
+            "Hérédité : supposons $e = S_n + I_n$ pour un entier $n \\in \\mathbb{N}$.",
+            "D'après la question 22b, $I_n = I_{n+1} + \\frac{1}{(n+1)!}$, donc $e = S_n + \\frac{1}{(n+1)!} + I_{n+1}$.",
+            "Or $S_n + \\frac{1}{(n+1)!} = S_{n+1}$, d'où $e = S_{n+1} + I_{n+1}$ : par récurrence, la formule est vraie pour tout $n \\in \\mathbb{N}$."
+          ],
+          "intrus": [
+            "Par développement en série entière de la fonction exponentielle en $x = 1$, on a $e = \\sum_{k=0}^{+\\infty} \\frac{1}{k!} = S_n + I_n$."
+          ],
+          "correction_complete": "Démontrons par récurrence sur $n \\in \\mathbb{N}$ que $e = S_n + I_n$.\n- **Initialisation ($n = 0$) :**\n$$S_0 = \\frac{1}{0!} = 1 \\quad \\text{et} \\quad I_0 = \\int_0^1 \\exp(t) \\, dt = \\big[\\exp(t)\\big]_0^1 = \\exp(1) - \\exp(0) = e - 1$$\nOn a bien $S_0 + I_0 = 1 + (e - 1) = e$.\n- **Hérédité :** Supposons que pour un entier $n \\in \\mathbb{N}$, on ait $e = S_n + I_n$.\nD'après la question 22b, $I_n = I_{n+1} + \\frac{1}{(n+1)!}$. En substituant :\n$$e = S_n + \\frac{1}{(n+1)!} + I_{n+1} = S_{n+1} + I_{n+1}$$\nLa propriété est héréditaire.\n\n**Conclusion :** Pour tout $n \\in \\mathbb{N}$, $e = S_n + I_n$."
+        },
+        {
+          "id": "pb2-q22d",
+          "enonce": "Conclure de ce qui précède que $(S_n)$ converge vers $e$.",
+          "indice": "Utiliser l'encadrement $0 < I_n < \\frac{e}{(n+1)!}$ et la limite de $\\frac{1}{(n+1)!}$ quand $n \\to +\\infty$.",
+          "etapes_ordonnees": [
+            "Pour tout $n \\in \\mathbb{N}$, $(n+1)! \\ge n + 1$, donc $0 < \\frac{e}{(n+1)!} \\le \\frac{e}{n+1}$.",
+            "Comme $\\lim_{n \\to +\\infty} \\frac{e}{n+1} = 0$, d'après l'encadrement $0 < I_n < \\frac{e}{(n+1)!}$ (question 22a) et le théorème des gendarmes, $\\lim_{n \\to +\\infty} I_n = 0$.",
+            "Or, d'après la question 22c, $S_n = e - I_n$ pour tout $n \\in \\mathbb{N}$.",
+            "Par opération sur les limites, $\\lim_{n \\to +\\infty} S_n = e - 0 = e$, donc $(S_n)$ converge vers $e$."
+          ],
+          "intrus": [
+            "La suite $(S_n)$ est croissante et majorée par $3$, donc elle converge vers $e$."
+          ],
+          "correction_complete": "Pour tout $n \\in \\mathbb{N}$, on a $(n+1)! \\ge n + 1$, d'où $0 < \\frac{e}{(n+1)!} \\le \\frac{e}{n+1}$.\nComme $\\lim_{n \\to +\\infty} \\frac{e}{n+1} = 0$, on a $\\lim_{n \\to +\\infty} \\frac{e}{(n+1)!} = 0$.\nD'après l'encadrement $0 < I_n < \\frac{e}{(n+1)!}$ (question 22a) et le théorème des gendarmes, la suite $(I_n)$ converge vers $0$.\n\nEnfin, par la relation $e = S_n + I_n$ (question 22c), on a $S_n = e - I_n$, d'où :\n$$\\lim_{n \\to +\\infty} S_n = e - 0 = e$$\nLa suite $(S_n)$ converge donc vers $e$."
+        },
+        {
+          "id": "pb2-q23a",
+          "enonce": "Démontrer par récurrence que, pour tout entier $k \\ge 4$, $k! > 2^k$.",
+          "indice": "Vérifier l'inégalité pour $k = 4$ ($24 > 16$), puis utiliser que $k + 1 > 2$ pour l'hérédité.",
+          "etapes_ordonnees": [
+            "Initialisation ($k = 4$) : $4! = 24$ et $2^4 = 16$. Comme $24 > 16$, l'inégalité est vraie au rang $4$.",
+            "Hérédité : supposons que $k! > 2^k$ pour un entier $k \\ge 4$.",
+            "En multipliant par $k + 1 > 0$, on obtient $(k + 1)! = (k + 1) k! > (k + 1) 2^k$.",
+            "Or $k \\ge 4 \\implies k + 1 \\ge 5 > 2$, donc $(k + 1) 2^k > 2 \\times 2^k = 2^{k+1}$, ce qui achève la récurrence."
+          ],
+          "intrus": [
+            "Pour $k = 1$, $1! = 1 < 2^1$, donc l'inégalité est fausse."
+          ],
+          "correction_complete": "Démontrons cette propriété par récurrence sur $k \\ge 4$.\n- **Initialisation ($k = 4$) :** $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ et $2^4 = 16$. Comme $24 > 16$, la propriété est vraie au rang $4$.\n- **Hérédité :** Soit $k \\ge 4$ un entier tel que $k! > 2^k$.\nOn a $(k + 1)! = (k + 1) k!$. Comme $k + 1 > 0$, on obtient par hypothèse de récurrence :\n$$(k + 1)! > (k + 1) 2^k$$\nOr $k \\ge 4$, donc $k + 1 \\ge 5 > 2$. Comme $2^k > 0$, il vient :\n$$(k + 1) 2^k > 2 \\times 2^k = 2^{k+1}$$\nD'où $(k + 1)! > 2^{k+1}$. La propriété est héréditaire.\n\n**Conclusion :** Pour tout entier $k \\ge 4$, $k! > 2^k$."
+        },
+        {
+          "id": "pb2-q23b",
+          "enonce": "Calculer $I_1$ et $I_2$.",
+          "indice": "Utiliser directement la relation $I_n = e - S_n$ établie à la question 22c.",
+          "etapes_ordonnees": [
+            "D'après la question 22c, pour tout $n \\in \\mathbb{N}$, $I_n = e - S_n$.",
+            "Pour $n = 1$, $S_1 = \\frac{1}{0!} + \\frac{1}{1!} = 1 + 1 = 2$, d'où $I_1 = e - 2$.",
+            "Pour $n = 2$, $S_2 = S_1 + \\frac{1}{2!} = 2 + \\frac{1}{2} = \\frac{5}{2}$, d'où $I_2 = e - \\frac{5}{2}$."
+          ],
+          "intrus": [
+            "Par calcul direct sans connaître $e$, on trouve $I_1 = \\frac{1}{2}$ et $I_2 = \\frac{1}{6}$."
+          ],
+          "correction_complete": "D'après la question 22c, on sait que pour tout $n \\in \\mathbb{N}$, $I_n = e - S_n$.\n- **Calcul de $I_1$ :** On a $S_1 = \\frac{1}{0!} + \\frac{1}{1!} = 1 + 1 = 2$, d'où :\n$$I_1 = e - 2$$\n- **Calcul de $I_2$ :** On a $S_2 = S_1 + \\frac{1}{2!} = 2 + \\frac{1}{2} = \\frac{5}{2}$, d'où :\n$$I_2 = e - \\frac{5}{2}$$"
+        },
+        {
+          "id": "pb2-q23c",
+          "enonce": "Déduire du calcul de $I_2$ et de la question 22a que $e < 3$.",
+          "indice": "Appliquer la majoration de la question 22a pour $n = 2$, remplacer $I_2$ par $e - \\frac{5}{2}$ et résoudre l'inéquation en $e$.",
+          "etapes_ordonnees": [
+            "D'après la question 22a appliquée à $n = 2$, on a $I_2 < \\frac{e}{3!} = \\frac{e}{6}$.",
+            "En remplaçant $I_2$ par $e - \\frac{5}{2}$ (question 23b), on obtient $e - \\frac{5}{2} < \\frac{e}{6}$.",
+            "On regroupe les termes en $e$ : $e - \\frac{e}{6} < \\frac{5}{2}$, soit $\\frac{5}{6}e < \\frac{5}{2}$.",
+            "En multipliant par $\\frac{6}{5} > 0$, on conclut que $e < \\frac{5}{2} \\times \\frac{6}{5} = 3$."
+          ],
+          "intrus": [
+            "Comme $I_1 = e - 2 < \\frac{e}{2!}$, on en déduit directement que $\\frac{e}{2} < 2$, soit $e < 4$, ce qui implique $e < 3$."
+          ],
+          "correction_complete": "D'après la question 22a appliquée au rang $n = 2$, on a :\n$$I_2 < \\frac{e}{(2+1)!} = \\frac{e}{3!} = \\frac{e}{6}$$\nEn substituant l'expression $I_2 = e - \\frac{5}{2}$ trouvée à la question 23b :\n$$e - \\frac{5}{2} < \\frac{e}{6} \\iff e - \\frac{e}{6} < \\frac{5}{2} \\iff \\frac{5}{6}e < \\frac{5}{2}$$\nEn multipliant les deux membres par $\\frac{6}{5} > 0$, on obtient :\n$$e < \\frac{5}{2} \\times \\frac{6}{5} = 3$$"
+        },
+        {
+          "id": "pb2-q23d",
+          "enonce": "Déduire des questions précédentes que, pour tout $n \\in \\mathbb{N}^*$, $I_n < \\frac{1}{n!}$.",
+          "indice": "Utiliser $I_n < \\frac{e}{(n+1)!}$ avec $e < 3$ et comparer $3$ et $n + 1$ pour $n \\ge 2$ (puis vérifier $n = 1$ à part).",
+          "etapes_ordonnees": [
+            "D'après les questions 22a et 23c, pour tout $n \\in \\mathbb{N}^*$, $I_n < \\frac{e}{(n+1)!} < \\frac{3}{(n+1)!} = \\frac{3}{n+1} \\cdot \\frac{1}{n!}$.",
+            "Pour tout entier $n \\ge 2$, on a $n + 1 \\ge 3$, donc $\\frac{3}{n+1} \\le 1$, ce qui donne $I_n < \\frac{1}{n!}$.",
+            "Pour $n = 1$, $I_1 = e - 2$ (question 23b) et comme $e < 3$, on a $I_1 < 3 - 2 = 1 = \\frac{1}{1!}$.",
+            "L'inégalité $I_n < \\frac{1}{n!}$ est donc vérifiée pour tout $n \\in \\mathbb{N}^*$."
+          ],
+          "intrus": [
+            "Puisque $e < 3$, on a $\\frac{e}{(n+1)!} < \\frac{1}{n!}$ pour tout $n \\in \\mathbb{N}^*$ car $e < n + 1$ pour $n = 1$."
+          ],
+          "correction_complete": "D'après la question 22a et la majoration $e < 3$ (question 23c), pour tout $n \\in \\mathbb{N}^*$ :\n$$I_n < \\frac{e}{(n+1)!} < \\frac{3}{(n+1)!} = \\frac{3}{n+1} \\times \\frac{1}{n!}$$\n- **Si $n \\ge 2$ :** Alors $n + 1 \\ge 3$, donc $\\frac{3}{n+1} \\le 1$, et par conséquent :\n$$I_n < \\frac{1}{n!}$$\n- **Si $n = 1$ :** D'après la question 23b, $I_1 = e - 2$. Comme $e < 3$, on a directement :\n$$I_1 < 3 - 2 = 1 = \\frac{1}{1!}$$\n\nAinsi, pour tout $n \\in \\mathbb{N}^*$, $I_n < \\frac{1}{n!}$."
+        },
+        {
+          "id": "pb2-q23e",
+          "enonce": "Déterminer le plus petit entier naturel $k$ tel que $2^{-k} < 10^{-3}$.",
+          "indice": "Réécrire l'inéquation sous la forme $2^k > 1000$ et comparer les puissances de $2$ à $1000$.",
+          "etapes_ordonnees": [
+            "Pour $k \\in \\mathbb{N}$, l'inéquation $2^{-k} < 10^{-3}$ équivaut à $\\frac{1}{2^k} < \\frac{1}{1000}$, soit $2^k > 1000$.",
+            "La suite $(2^k)_{k \\in \\mathbb{N}}$ est strictement croissante.",
+            "On calcule $2^9 = 512 \\le 1000$ et $2^{10} = 1024 > 1000$.",
+            "Le plus petit entier naturel $k$ vérifiant $2^{-k} < 10^{-3}$ est donc $k = 10$."
+          ],
+          "intrus": [
+            "Comme $2^9 = 512$ et $2^{10} = 1024$, le plus petit entier est $k = 9$."
+          ],
+          "correction_complete": "Pour tout $k \\in \\mathbb{N}$ :\n$$2^{-k} < 10^{-3} \\iff \\frac{1}{2^k} < \\frac{1}{1000} \\iff 2^k > 1000$$\nLa suite $(2^k)_{k \\in \\mathbb{N}}$ étant strictement croissante, calculons les puissances successives de $2$ :\n$$2^9 = 512 < 1000 \\quad \\text{et} \\quad 2^{10} = 1024 > 1000$$\nLe plus petit entier naturel $k$ tel que $2^{-k} < 10^{-3}$ est donc $k = 10$."
+        },
+        {
+          "id": "pb2-q23f",
+          "enonce": "Déterminer un nombre rationnel $r$ tel que $|e - r| < 10^{-3}$. On pourra s'appuyer sur les questions 23a et 23e. En déduire une valeur décimale approchée à $10^{-3}$ près de $e$.",
+          "indice": "Prendre $r = S_{10}$, utiliser $|e - S_{10}| = I_{10} < \\frac{1}{10!} < 2^{-10} < 10^{-3}$, puis calculer $S_{10}$ numériquement.",
+          "etapes_ordonnees": [
+            "Choisissons $r = S_{10} = \\sum_{k=0}^{10} \\frac{1}{k!}$, qui est une somme finie de rationnels donc un nombre rationnel.",
+            "On a $|e - S_{10}| = I_{10}$ (question 22c et $I_{10} > 0$), et d'après la question 23d, $I_{10} < \\frac{1}{10!}$.",
+            "Comme $10 \\ge 4$, la question 23a donne $10! > 2^{10}$, d'où $\\frac{1}{10!} < 2^{-10} < 10^{-3}$ (question 23e), soit $|e - S_{10}| < 10^{-3}$.",
+            "Le calcul donne $S_{10} = \\frac{9864101}{3628800} \\approx 2,7182818...$, d'où l'encadrement $2,7172 < e < 2,7193$ : la valeur décimale approchée à $10^{-3}$ près est $2,718$."
+          ],
+          "intrus": [
+            "En prenant $r = S_6 = \\frac{1957}{720} \\approx 2,71805$, l'erreur vaut $I_6 < \\frac{1}{6!} = \\frac{1}{720} < 10^{-3}$."
+          ],
+          "correction_complete": "1. **Choix du rationnel $r$ :** Posons $r = S_{10} = \\sum_{k=0}^{10} \\frac{1}{k!}$. En tant que somme finie de nombres rationnels, $r \\in \\mathbb{Q}$.\nD'après les questions 22a et 22c, $e - S_{10} = I_{10} > 0$, donc :\n$$|e - S_{10}| = I_{10}$$\nD'après la question 23d, $I_{10} < \\frac{1}{10!}$. Or $10 \\ge 4$, donc d'après la question 23a, $10! > 2^{10}$, ce qui implique $\\frac{1}{10!} < 2^{-10}$.\nEnfin, d'après la question 23e, $2^{-10} < 10^{-3}$. Par transitivité :\n$$|e - S_{10}| < 10^{-3}$$\n\n2. **Valeur décimale approchée :**\n$$S_{10} = 1 + 1 + \\frac{1}{2} + \\frac{1}{6} + \\frac{1}{24} + \\frac{1}{120} + \\frac{1}{720} + \\frac{1}{5040} + \\frac{1}{40320} + \\frac{1}{362880} + \\frac{1}{3628800} = \\frac{9864101}{3628800} \\approx 2,7182818$$\nOn en déduit que $2,71728 < S_{10} - 10^{-3} < e < S_{10} + 10^{-3} < 2,71929$.\nAinsi, $|e - 2,718| \\le |e - S_{10}| + |S_{10} - 2,718| < 0,00028 + 0,00029 < 10^{-3}$.\nUne valeur décimale approchée de $e$ à $10^{-3}$ près est donc **$2,718$**."
+        },
+        {
+          "id": "pb2-q23g",
+          "enonce": "En utilisant la suite $(S_n)$, écrire en langage Python une fonction `approximation` telle que, pour tout entier naturel $m$, `approximation(m)` renvoie une valeur approchée de $e$ à $10^{-m}$ près. On pourra utiliser la fonction `factorial` mais on ne devra pas utiliser la valeur de $e$ fournie par le langage Python.",
+          "indice": "Utiliser une boucle `while` qui accumule les termes $\\frac{1}{n!}$ dans une variable `S` tant que `1 / factorial(n) >= 10**(-m)` (pour $n \\ge 1$).",
+          "etapes_ordonnees": [
+            "D'après la question 23d, pour tout $n \\ge 1$, $|e - S_n| = I_n < \\frac{1}{n!}$ ; il suffit donc d'arrêter la somme dès que $\\frac{1}{n!} \\le 10^{-m}$ (avec $n \\ge 1$).",
+            "On initialise `n = 1` et `S = 2.0` (qui correspond à $S_1 = \\frac{1}{0!} + \\frac{1}{1!}$).",
+            "Tant que `1 / factorial(n) >= 10**(-m)`, on incrémente `n` de `1` et on ajoute `1 / factorial(n)` à `S`.",
+            "À la sortie de la boucle, `n >= 1` vérifie $\\frac{1}{n!} < 10^{-m}$, donc `return S` renvoie une approximation de $e$ à $10^{-m}$ près."
+          ],
+          "intrus": [
+            "Tant que `abs(exp(1) - S) >= 10**(-m)`, on ajoute `1 / factorial(n)` à `S`."
+          ],
+          "correction_complete": "D'après la question 23d, pour tout entier $n \\ge 1$, l'erreur vérifie $|e - S_n| = I_n < \\frac{1}{n!}$. Il suffit donc de calculer $S_n$ jusqu'au premier entier $n \\ge 1$ tel que $\\frac{1}{n!} \\le 10^{-m}$ (ou strictement inférieur).\n\nVoici une implémentation possible en Python :\n```python\nfrom math import factorial\n\ndef approximation(m):\n    n = 1\n    S = 2.0  # Correspond à S_1 = 1/0! + 1/1!\n    seuil = 10**(-m)\n    while 1 / factorial(n) >= seuil:\n        n = n + 1\n        S = S + 1 / factorial(n)\n    return S\n```\n*(Remarque : pour $m = 0$, $10^0 = 1$ et comme $I_1 < \\frac{1}{1!} = 1$, $S_1 = 2$ est déjà une valeur approchée de $e$ à $10^0 = 1$ près.)*"
+        },
+        {
+          "id": "pb2-q24a",
+          "enonce": "On considère la suite d'intervalles $(J_n)_{n \\in \\mathbb{N}^*}$ définie par $J_n = \\left]S_n ; S_n + \\frac{1}{n!}\\right[$. En prenant comme unité $12\\text{ cm}$ et sans déterminer les extrémités des intervalles, représenter, l'un en dessous de l'autre, $J_1$, $J_2$, $J_3$ et $J_4$.",
+          "indice": "Calculer les longueurs respectives des intervalles $J_1, J_2, J_3, J_4$ en centimètres ($\\frac{12}{n!}$), et positionner chaque intervalle $J_{n+1}$ à l'intérieur de $J_n$ grâce à la relation $S_{n+1} = S_n + \\frac{1}{(n+1)!}$.",
+          "etapes_ordonnees": [
+            "La longueur de $J_n$ est $\\frac{1}{n!}$ unité, soit $\\frac{12}{n!}\\text{ cm}$ : $12\\text{ cm}$ pour $J_1$, $6\\text{ cm}$ pour $J_2$, $2\\text{ cm}$ pour $J_3$ et $0,5\\text{ cm}$ ($5\\text{ mm}$) pour $J_4$.",
+            "Pour tout $n \\ge 1$, la borne gauche de $J_{n+1}$ est $S_{n+1} = S_n + \\frac{1}{(n+1)!}$, décalée de $\\frac{12}{(n+1)!}\\text{ cm}$ à droite de celle de $J_n$.",
+            "La borne droite de $J_{n+1}$ est $S_n + \\frac{2}{(n+1)!}$, donc $J_2$ occupe la seconde moitié de $J_1$ (de $6\\text{ cm}$ à $12\\text{ cm}$), $J_3$ le deuxième tiers de $J_2$ (de $8\\text{ cm}$ à $10\\text{ cm}$).",
+            "Enfin, $J_4$ occupe le deuxième quart de $J_3$ (de $8,5\\text{ cm}$ à $9\\text{ cm}$), avec des crochets ouverts aux extrémités."
+          ],
+          "intrus": [
+            "Les intervalles $J_1, J_2, J_3, J_4$ ont tous la même extrémité gauche et sont de longueurs $12\\text{ cm}$, $6\\text{ cm}$, $4\\text{ cm}$ et $3\\text{ cm}$."
+          ],
+          "correction_complete": "La longueur de l'intervalle $J_n$ est $\\frac{1}{n!}$, ce qui représente avec une unité de $12\\text{ cm}$ :\n- Pour $J_1$ : $\\frac{12}{1!} = 12\\text{ cm}$ (segment ouvert $[0\\text{ cm} ; 12\\text{ cm}]$ en prenant $S_1$ comme origine).\n- Pour $J_2$ : $S_2 = S_1 + \\frac{1}{2!}$ (décalage de $6\\text{ cm}$ à droite de $S_1$) et longueur $\\frac{12}{2!} = 6\\text{ cm}$, soit de $6\\text{ cm}$ à $12\\text{ cm}$ (les bornes droites de $J_1$ et $J_2$ coïncident).\n- Pour $J_3$ : $S_3 = S_2 + \\frac{1}{3!}$ (décalage de $2\\text{ cm}$ à droite de $S_2$) et longueur $\\frac{12}{3!} = 2\\text{ cm}$, soit de $8\\text{ cm}$ à $10\\text{ cm}$.\n- Pour $J_4$ : $S_4 = S_3 + \\frac{1}{4!}$ (décalage de $0,5\\text{ cm}$ à droite de $S_3$) et longueur $\\frac{12}{4!} = 0,5\\text{ cm}$, soit de $8,5\\text{ cm}$ à $9\\text{ cm}$.\n\nOn trace quatre axes parallèles l'un en dessous de l'autre en mettant en évidence l'emboîtement des segments ouverts."
+        },
+        {
+          "id": "pb2-q24b",
+          "enonce": "Justifier que $J_2 = \\left]\\frac{5}{2!} ; \\frac{6}{2!}\\right[$, $J_3 = \\left]\\frac{16}{3!} ; \\frac{17}{3!}\\right[$ et $J_4 = \\left]\\frac{65}{4!} ; \\frac{66}{4!}\\right[$.",
+          "indice": "Calculer les sommes partielles $S_2, S_3, S_4$ sous la forme $\\frac{N_n}{n!}$, puis ajouter $\\frac{1}{n!}$ pour obtenir la borne supérieure.",
+          "etapes_ordonnees": [
+            "Pour $n = 2$ : $S_2 = 1 + 1 + \\frac{1}{2!} = \\frac{2 \\times 2! + 1}{2!} = \\frac{5}{2!}$, et $S_2 + \\frac{1}{2!} = \\frac{6}{2!}$, d'où $J_2 = \\left]\\frac{5}{2!} ; \\frac{6}{2!}\\right[$.",
+            "Pour $n = 3$ : $S_3 = S_2 + \\frac{1}{3!} = \\frac{5 \\times 3}{3!} + \\frac{1}{3!} = \\frac{16}{3!}$, et $S_3 + \\frac{1}{3!} = \\frac{17}{3!}$, d'où $J_3 = \\left]\\frac{16}{3!} ; \\frac{17}{3!}\\right[$.",
+            "Pour $n = 4$ : $S_4 = S_3 + \\frac{1}{4!} = \\frac{16 \\times 4}{4!} + \\frac{1}{4!} = \\frac{65}{4!}$, et $S_4 + \\frac{1}{4!} = \\frac{66}{4!}$, d'où $J_4 = \\left]\\frac{65}{4!} ; \\frac{66}{4!}\\right[$."
+          ],
+          "intrus": [
+            "En réduisant au même dénominateur, $S_3 = \\frac{15}{3!}$ et $S_4 = \\frac{64}{4!}$."
+          ],
+          "correction_complete": "- **Pour $n = 2$ :**\n$$S_2 = 1 + 1 + \\frac{1}{2!} = \\frac{4}{2!} + \\frac{1}{2!} = \\frac{5}{2!} \\quad \\text{et} \\quad S_2 + \\frac{1}{2!} = \\frac{6}{2!}$$\nd'où $J_2 = \\left]\\frac{5}{2!} ; \\frac{6}{2!}\\right[$.\n\n- **Pour $n = 3$ :**\n$$S_3 = S_2 + \\frac{1}{3!} = \\frac{5 \\times 3}{3!} + \\frac{1}{3!} = \\frac{16}{3!} \\quad \\text{et} \\quad S_3 + \\frac{1}{3!} = \\frac{17}{3!}$$\nd'où $J_3 = \\left]\\frac{16}{3!} ; \\frac{17}{3!}\\right[$.\n\n- **Pour $n = 4$ :**\n$$S_4 = S_3 + \\frac{1}{4!} = \\frac{16 \\times 4}{4!} + \\frac{1}{4!} = \\frac{65}{4!} \\quad \\text{et} \\quad S_4 + \\frac{1}{4!} = \\frac{66}{4!}$$\nd'où $J_4 = \\left]\\frac{65}{4!} ; \\frac{66}{4!}\\right[$."
+        },
+        {
+          "id": "pb2-q24c",
+          "enonce": "Démontrer que, pour tout $n \\in \\mathbb{N}^*$, $J_{n+1} \\subset J_n$.",
+          "indice": "Comparer les bornes inférieures et supérieures des deux intervalles en utilisant $S_{n+1} = S_n + \\frac{1}{(n+1)!}$ et $n + 1 \\ge 2$.",
+          "etapes_ordonnees": [
+            "Soit $n \\in \\mathbb{N}^*$. On compare d'abord les bornes gauches : $S_{n+1} = S_n + \\frac{1}{(n+1)!} > S_n$.",
+            "On compare ensuite les bornes droites : $S_{n+1} + \\frac{1}{(n+1)!} = S_n + \\frac{2}{(n+1)!} = S_n + \\frac{2}{n+1} \\cdot \\frac{1}{n!}$.",
+            "Comme $n \\ge 1$, on a $n + 1 \\ge 2$, d'où $\\frac{2}{n+1} \\le 1$ et donc $S_{n+1} + \\frac{1}{(n+1)!} \\le S_n + \\frac{1}{n!}$.",
+            "On a ainsi $S_n < S_{n+1} < S_{n+1} + \\frac{1}{(n+1)!} \\le S_n + \\frac{1}{n!}$, ce qui prouve que $J_{n+1} \\subset J_n$."
+          ],
+          "intrus": [
+            "Les deux intervalles ont même centre et la longueur de $J_{n+1}$ est strictement inférieure à celle de $J_n$, donc $J_{n+1} \\subset J_n$."
+          ],
+          "correction_complete": "Soit $n \\in \\mathbb{N}^*$. L'intervalle $J_{n+1}$ est égal à $\\left]S_{n+1} ; S_{n+1} + \\frac{1}{(n+1)!}\\right[$.\n- **Comparaison des bornes inférieures :**\n$$S_{n+1} = S_n + \\frac{1}{(n+1)!} > S_n$$\n- **Comparaison des bornes supérieures :**\n$$S_{n+1} + \\frac{1}{(n+1)!} = S_n + \\frac{2}{(n+1)!} = S_n + \\frac{2}{n+1} \\times \\frac{1}{n!}$$\nPuisque $n \\ge 1$, on a $n + 1 \\ge 2$, donc $\\frac{2}{n+1} \\le 1$, ce qui entraîne :\n$$S_{n+1} + \\frac{1}{(n+1)!} \\le S_n + \\frac{1}{n!}$$\n\nOn a donc l'encadrement :\n$$S_n < S_{n+1} < S_{n+1} + \\frac{1}{(n+1)!} \\le S_n + \\frac{1}{n!}$$\nPar conséquent, tout élément de $J_{n+1}$ appartient à $J_n$, soit $J_{n+1} \\subset J_n$."
+        },
+        {
+          "id": "pb2-q24d",
+          "enonce": "En déduire que $e \\in \\bigcap_{n=1}^{+\\infty} J_n$.",
+          "indice": "Montrer que pour tout $n \\in \\mathbb{N}^*$, $e \\in J_n$ en utilisant $e = S_n + I_n$ et $0 < I_n < \\frac{1}{n!}$.",
+          "etapes_ordonnees": [
+            "Soit $n \\in \\mathbb{N}^*$. D'après la question 22c, $e = S_n + I_n$.",
+            "Or, d'après les questions 22a et 23d, $0 < I_n < \\frac{1}{n!}$.",
+            "En ajoutant $S_n$ aux trois membres, on obtient $S_n < S_n + I_n < S_n + \\frac{1}{n!}$, soit $S_n < e < S_n + \\frac{1}{n!}$.",
+            "Ainsi, pour tout $n \\in \\mathbb{N}^*$, $e \\in J_n$, ce qui signifie que $e \\in \\bigcap_{n=1}^{+\\infty} J_n$."
+          ],
+          "intrus": [
+            "Par le théorème des segments emboîtés, l'intersection des intervalles ouverts $J_n$ est réduite à un singleton qui est nécessairement la limite $e$ de $(S_n)$."
+          ],
+          "correction_complete": "Soit $n \\in \\mathbb{N}^*$.\nD'après la question 22c, $e = S_n + I_n$.\nD'après les questions 22a et 23d, on a l'encadrement strict :\n$$0 < I_n < \\frac{1}{n!}$$\nEn ajoutant $S_n$ à chaque membre :\n$$S_n < S_n + I_n < S_n + \\frac{1}{n!} \\iff S_n < e < S_n + \\frac{1}{n!}$$\nCeci prouve que $e \\in J_n$ pour tout entier $n \\in \\mathbb{N}^*$, et donc :\n$$e \\in \\bigcap_{n=1}^{+\\infty} J_n$$"
+        },
+        {
+          "id": "pb2-q24e",
+          "enonce": "Soit $k \\in \\mathbb{N}$. Démontrer que $\\forall n \\in \\mathbb{N}^*$, $\\frac{k}{n!} \\notin J_n$.",
+          "indice": "Observer que $n! S_n$ est un entier naturel $N_n$, de sorte que $J_n = \\left]\\frac{N_n}{n!} ; \\frac{N_n + 1}{n!}\\right[$ ne contient aucune fraction de dénominateur $n!$.",
+          "etapes_ordonnees": [
+            "Pour tout $n \\in \\mathbb{N}^*$, posons $N_n = n! S_n = \\sum_{j=0}^n \\frac{n!}{j!}$. Comme chaque $j!$ divise $n!$ pour $0 \\le j \\le n$, $N_n$ est un entier naturel.",
+            "L'intervalle $J_n$ s'écrit donc $J_n = \\left]\\frac{N_n}{n!} ; \\frac{N_n + 1}{n!}\\right[$.",
+            "Si $\\frac{k}{n!} \\in J_n$ avec $k \\in \\mathbb{N}$, alors en multipliant par $n! > 0$, on obtiendrait $N_n < k < N_n + 1$.",
+            "Or il n'existe aucun entier strictement compris entre deux entiers consécutifs $N_n$ et $N_n + 1$, donc $\\frac{k}{n!} \\notin J_n$."
+          ],
+          "intrus": [
+            "Comme la fraction $\\frac{k}{n!}$ est irréductible, elle ne peut pas appartenir à un intervalle ouvert."
+          ],
+          "correction_complete": "Soit $n \\in \\mathbb{N}^*$. Écrivons $S_n$ au dénominateur $n!$ :\n$$n! S_n = \\sum_{j=0}^n \\frac{n!}{j!}$$\nPour tout $j \\in \\{0, \\dots, n\\}$, $j!$ divise $n!$ (car $\\frac{n!}{j!} = (j+1)\\cdots n \\in \\mathbb{N}$). Ainsi, $N_n = n! S_n$ est un entier naturel, et l'intervalle $J_n$ s'écrit :\n$$J_n = \\left] \\frac{N_n}{n!} ; \\frac{N_n + 1}{n!} \\right[$$\nSupposons par l'absurde qu'il existe $k \\in \\mathbb{N}$ tel que $\\frac{k}{n!} \\in J_n$. Alors :\n$$\\frac{N_n}{n!} < \\frac{k}{n!} < \\frac{N_n + 1}{n!}$$\nEn multipliant par $n! > 0$, on obtient :\n$$N_n < k < N_n + 1$$\nce qui est impossible car il n'existe aucun entier strictement compris entre les deux entiers consécutifs $N_n$ et $N_n + 1$.\n\nPar conséquent, pour tout $k \\in \\mathbb{N}$ et tout $n \\in \\mathbb{N}^*$, $\\frac{k}{n!} \\notin J_n$."
+        },
+        {
+          "id": "pb2-q24f",
+          "enonce": "Démontrer que si $e$ est rationnel alors il peut s'écrire $e = \\frac{p}{q!}$ avec $p$ et $q$ entiers naturels non nuls et conclure.",
+          "indice": "Écrire $e = \\frac{a}{b}$ avec $a, b \\in \\mathbb{N}^*$, multiplier numérateur et dénominateur par $(b-1)!$ pour faire apparaître $b!$, puis confronter aux questions 24d et 24e.",
+          "etapes_ordonnees": [
+            "Supposons par l'absurde que $e \\in \\mathbb{Q}$. Comme $e > 2 > 0$, il existe deux entiers naturels non nuls $a$ et $b$ tels que $e = \\frac{a}{b}$.",
+            "En multipliant le numérateur et le dénominateur par $(b - 1)! \\in \\mathbb{N}^*$, on obtient $e = \\frac{a(b - 1)!}{b(b - 1)!} = \\frac{p}{q!}$ en posant $p = a(b - 1)! \\in \\mathbb{N}^*$ et $q = b \\in \\mathbb{N}^*$.",
+            "D'après la question 24d, comme $q \\in \\mathbb{N}^*$, on a $e \\in J_q$, soit $\\frac{p}{q!} \\in J_q$.",
+            "Or, d'après la question 24e appliquée à $k = p$ et $n = q$, $\\frac{p}{q!} \\notin J_q$ : cette contradiction prouve que $e$ est irrationnel."
+          ],
+          "intrus": [
+            "Si $e = \\frac{p}{q!}$, alors en passant à la limite quand $q \\to +\\infty$, on obtient $e = 0$, ce qui est absurde."
+          ],
+          "correction_complete": "Supposons par l'absurde que $e$ est un nombre rationnel. Comme $e > 2 > 0$, il existe deux entiers naturels non nuls $a \\in \\mathbb{N}^*$ et $b \\in \\mathbb{N}^*$ tels que :\n$$e = \\frac{a}{b}$$\nEn multipliant le numérateur et le dénominateur par $(b - 1)! \\in \\mathbb{N}^*$, il vient :\n$$e = \\frac{a(b - 1)!}{b(b - 1)!} = \\frac{p}{q!}$$\nen posant $p = a(b - 1)! \\in \\mathbb{N}^*$ et $q = b \\in \\mathbb{N}^*$.\n\n**Conclusion :** D'après la question 24d, $e \\in \\bigcap_{n=1}^{+\\infty} J_n$, donc en particulier pour $n = q \\in \\mathbb{N}^*$, on a $e = \\frac{p}{q!} \\in J_q$.\nOr, d'après la question 24e (avec $k = p$ et $n = q$), on a $\\frac{p}{q!} \\notin J_q$, ce qui est contradictoire.\n\nAinsi, le nombre $e$ est **irrationnel**."
+        }
+      ]
+    },
+    {
+      "id": "pb2-part4",
+      "titre": "Problème 2 — Partie IV : Polygones à angles rationnels (Théorème de Niven)",
+      "contexte": "On dit qu'un angle est rationnel s'il admet une mesure en radian de la forme $r\\pi$ où $r \\in \\mathbb{Q}$. Le but de cette partie est d'établir le théorème de Niven et son application aux triangles.",
+      "questions": [
+        {
+          "id": "pb2-q25a",
+          "enonce": "A. Un premier exemple : démontrer que, pour tout réel $x$, $\\sin(3x) = 3\\sin(x) - 4\\sin^3(x)$.",
+          "indice": "Écrire $3x = 2x + x$ et utiliser les formules d'addition et de duplication du sinus et du cosinus, puis $\\cos^2(x) = 1 - \\sin^2(x)$.",
+          "etapes_ordonnees": [
+            "Pour tout $x \\in \\mathbb{R}$, on décompose $3x = 2x + x$ : $\\sin(3x) = \\sin(2x)\\cos(x) + \\cos(2x)\\sin(x)$.",
+            "On utilise les formules de duplication $\\sin(2x) = 2\\sin(x)\\cos(x)$ et $\\cos(2x) = 1 - 2\\sin^2(x)$.",
+            "On obtient $\\sin(3x) = 2\\sin(x)\\cos^2(x) + (1 - 2\\sin^2(x))\\sin(x)$.",
+            "En remplaçant $\\cos^2(x)$ par $1 - \\sin^2(x)$, on trouve $\\sin(3x) = 2\\sin(x)(1 - \\sin^2(x)) + \\sin(x) - 2\\sin^3(x) = 3\\sin(x) - 4\\sin^3(x)$."
+          ],
+          "intrus": [
+            "En utilisant la formule de Moivre $(\\cos x + i\\sin x)^3 = \\cos(3x) + i\\sin(3x)$, on obtient $\\sin(3x) = 3\\cos^2(x)\\sin(x) + \\sin^3(x)$."
+          ],
+          "correction_complete": "Soit $x \\in \\mathbb{R}$. En écrivant $3x = 2x + x$ et en appliquant la formule d'addition du sinus :\n$$\\sin(3x) = \\sin(2x)\\cos(x) + \\cos(2x)\\sin(x)$$\nEn utilisant les formules de duplication $\\sin(2x) = 2\\sin(x)\\cos(x)$ et $\\cos(2x) = 1 - 2\\sin^2(x)$, ainsi que $\\cos^2(x) = 1 - \\sin^2(x)$ :\n$$\\begin{aligned}\n\\sin(3x) &= 2\\sin(x)\\cos^2(x) + \\big(1 - 2\\sin^2(x)\\big)\\sin(x) \\\\\n&= 2\\sin(x)\\big(1 - \\sin^2(x)\\big) + \\sin(x) - 2\\sin^3(x) \\\\\n&= 2\\sin(x) - 2\\sin^3(x) + \\sin(x) - 2\\sin^3(x) \\\\\n&= 3\\sin(x) - 4\\sin^3(x)\n\\end{aligned}$$"
+        },
+        {
+          "id": "pb2-q25b",
+          "enonce": "En déduire que $\\sin\\left(\\frac{\\pi}{18}\\right)$ est une racine du polynôme $P$ défini par $P(X) = 8X^3 - 6X + 1$.",
+          "indice": "Appliquer la formule de la question 25a à $x = \\frac{\\pi}{18}$, sachant que $3 \\times \\frac{\\pi}{18} = \\frac{\\pi}{6}$ et $\\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}$.",
+          "etapes_ordonnees": [
+            "Appliquons la formule de la question 25a pour $x = \\frac{\\pi}{18}$ : $\\sin\\left(3 \\times \\frac{\\pi}{18}\\right) = 3\\sin\\left(\\frac{\\pi}{18}\\right) - 4\\sin^3\\left(\\frac{\\pi}{18}\\right)$.",
+            "Or $3 \\times \\frac{\\pi}{18} = \\frac{\\pi}{6}$ et $\\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}$.",
+            "On obtient donc $\\frac{1}{2} = 3\\sin\\left(\\frac{\\pi}{18}\\right) - 4\\sin^3\\left(\\frac{\\pi}{18}\\right)$.",
+            "En multipliant par $2$ et en passant tout dans un même membre, $8\\sin^3\\left(\\frac{\\pi}{18}\\right) - 6\\sin\\left(\\frac{\\pi}{18}\\right) + 1 = 0$, soit $P\\left(\\sin\\left(\\frac{\\pi}{18}\\right)\\right) = 0$."
+          ],
+          "intrus": [
+            "En posant $x = \\frac{\\pi}{6}$, on obtient $\\sin\\left(\\frac{\\pi}{2}\\right) = 1 = 3\\sin\\left(\\frac{\\pi}{6}\\right) - 4\\sin^3\\left(\\frac{\\pi}{6}\\right)$, d'où le résultat."
+          ],
+          "correction_complete": "En appliquant l'identité de la question 25a à $x = \\frac{\\pi}{18}$, on obtient :\n$$\\sin\\left(3 \\times \\frac{\\pi}{18}\\right) = 3\\sin\\left(\\frac{\\pi}{18}\\right) - 4\\sin^3\\left(\\frac{\\pi}{18}\\right)$$\nOr $3 \\times \\frac{\\pi}{18} = \\frac{\\pi}{6}$ et $\\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}$. L'égalité devient :\n$$\\frac{1}{2} = 3\\sin\\left(\\frac{\\pi}{18}\\right) - 4\\sin^3\\left(\\frac{\\pi}{18}\\right)$$\nEn multipliant par $2$ puis en regroupant tous les termes à gauche :\n$$8\\sin^3\\left(\\frac{\\pi}{18}\\right) - 6\\sin\\left(\\frac{\\pi}{18}\\right) + 1 = 0$$\nce qui signifie exactement que $P\\left(\\sin\\left(\\frac{\\pi}{18}\\right)\\right) = 0$, c'est-à-dire que $\\sin\\left(\\frac{\\pi}{18}\\right)$ est racine de $P$."
+        },
+        {
+          "id": "pb2-q26a",
+          "enonce": "Étudier les variations de la fonction $f : x \\mapsto 8x^3 - 6x + 1$ définie sur $\\mathbb{R}$ et dresser son tableau de variations sur $\\mathbb{R}$. On précisera les limites.",
+          "indice": "Calculer les limites en $\\pm\\infty$ par terme de plus haut degré, dériver $f$, étudier le signe de $f'(x) = 24x^2 - 6$ et calculer les extremums locaux.",
+          "etapes_ordonnees": [
+            "Limites aux bornes : par terme de plus haut degré $8x^3$, $\\lim_{x \\to -\\infty} f(x) = -\\infty$ et $\\lim_{x \\to +\\infty} f(x) = +\\infty$.",
+            "La fonction polynomiale $f$ est dérivable sur $\\mathbb{R}$ et $f'(x) = 24x^2 - 6 = 6(4x^2 - 1) = 6(2x - 1)(2x + 1)$.",
+            "$f'(x)$ s'annule en $-\\frac{1}{2}$ et $\\frac{1}{2}$, est strictement positive sur $\\left]-\\infty, -\\frac{1}{2}\\right[ \\cup \\left]\\frac{1}{2}, +\\infty\\right[$ et strictement négative sur $\\left]-\\frac{1}{2}, \\frac{1}{2}\\right[$.",
+            "Les extremums locaux valent $f\\left(-\\frac{1}{2}\\right) = 8\\left(-\\frac{1}{8}\\right) - 6\\left(-\\frac{1}{2}\\right) + 1 = 3$ et $f\\left(\\frac{1}{2}\\right) = 8\\left(\\frac{1}{8}\\right) - 6\\left(\\frac{1}{2}\\right) + 1 = -1$."
+          ],
+          "intrus": [
+            "La dérivée $f'(x) = 24x^2 - 6$ s'annule en $x = \\pm\\frac{1}{4}$, donnant un maximum local en $-\\frac{1}{4}$ et un minimum local en $\\frac{1}{4}$."
+          ],
+          "correction_complete": "- **Limites :** $f$ est une fonction polynomiale de terme de plus haut degré $8x^3$, donc :\n$$\\lim_{x \\to -\\infty} f(x) = -\\infty \\quad \\text{et} \\quad \\lim_{x \\to +\\infty} f(x) = +\\infty$$\n- **Dérivée et signe :** $f$ est dérivable sur $\\mathbb{R}$ et pour tout $x \\in \\mathbb{R}$ :\n$$f'(x) = 24x^2 - 6 = 6(4x^2 - 1) = 6(2x - 1)(2x + 1)$$\n$f'(x)$ s'annule en $x = -\\frac{1}{2}$ et $x = \\frac{1}{2}$. Comme le coefficient dominant de $f'$ est $24 > 0$, $f'(x) > 0$ sur $\\left]-\\infty, -\\frac{1}{2}\\right[ \\cup \\left]\\frac{1}{2}, +\\infty\\right[$ et $f'(x) < 0$ sur $\\left]-\\frac{1}{2}, \\frac{1}{2}\\right[$.\n- **Extremums locaux :**\n$$f\\left(-\\frac{1}{2}\\right) = 8\\left(-\\frac{1}{8}\\right) - 6\\left(-\\frac{1}{2}\\right) + 1 = -1 + 3 + 1 = 3$$\n$$f\\left(\\frac{1}{2}\\right) = 8\\left(\\frac{1}{8}\\right) - 6\\left(\\frac{1}{2}\\right) + 1 = 1 - 3 + 1 = -1$$\n- **Variations :** $f$ est strictement croissante sur $\\left]-\\infty, -\\frac{1}{2}\\right]$, strictement décroissante sur $\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$, puis strictement croissante sur $\\left[\\frac{1}{2}, +\\infty\\right[$."
+        },
+        {
+          "id": "pb2-q26b",
+          "enonce": "Justifier que le polynôme $P$ possède $3$ racines réelles $\\alpha, \\beta$ et $\\gamma$ telles que $-1 < \\alpha < -\\frac{1}{2}$, $\\frac{1}{8} < \\beta < \\frac{1}{4}$ et $\\frac{1}{2} < \\gamma < 1$.",
+          "indice": "Appliquer le théorème des valeurs intermédiaires (corollaire de la bijection monotone) sur chacun des trois intervalles en calculant les images des bornes.",
+          "etapes_ordonnees": [
+            "Sur $\\left[-1, -\\frac{1}{2}\\right]$, $f$ est continue et strictement croissante, avec $f(-1) = -8 + 6 + 1 = -1 < 0$ et $f\\left(-\\frac{1}{2}\\right) = 3 > 0$ : par le TVI strict, il existe une unique racine $\\alpha \\in \\left]-1, -\\frac{1}{2}\\right[$.",
+            "Sur $\\left[\\frac{1}{8}, \\frac{1}{4}\\right] \\subset \\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$, $f$ est continue et strictement décroissante.",
+            "On calcule $f\\left(\\frac{1}{8}\\right) = \\frac{8}{512} - \\frac{6}{8} + 1 = \\frac{1}{64} + \\frac{1}{4} = \\frac{17}{64} > 0$ et $f\\left(\\frac{1}{4}\\right) = \\frac{8}{64} - \\frac{6}{4} + 1 = \\frac{1}{8} - \\frac{1}{2} = -\\frac{3}{8} < 0$, d'où une unique racine $\\beta \\in \\left]\\frac{1}{8}, \\frac{1}{4}\\right[$.",
+            "Sur $\\left[\\frac{1}{2}, 1\\right]$, $f$ est continue et strictement croissante avec $f\\left(\\frac{1}{2}\\right) = -1 < 0$ et $f(1) = 3 > 0$, d'où une unique racine $\\gamma \\in \\left]\\frac{1}{2}, 1\\right[$ (et $P$ de degré $3$ a au plus $3$ racines)."
+          ],
+          "intrus": [
+            "Comme $\\sin\\left(\\frac{\\pi}{18}\\right)$ est racine de $P$, les deux autres racines sont $\\sin\\left(\\frac{5\\pi}{18}\\right)$ et $\\sin\\left(-\\frac{7\\pi}{18}\\right)$, ce qui prouve immédiatement l'encadrement."
+          ],
+          "correction_complete": "La fonction polynomiale $f$ est continue sur $\\mathbb{R}$. Appliquons le corollaire du théorème des valeurs intermédiaires (bijection monotone) sur trois intervalles disjoints :\n1. **Sur $\\left[-1, -\\frac{1}{2}\\right]$ :** $f$ est continue et strictement croissante. Or $f(-1) = -8 + 6 + 1 = -1 < 0$ et $f\\left(-\\frac{1}{2}\\right) = 3 > 0$. Comme $0 \\in ]-1, 3[$, l'équation $f(x) = 0$ admet une unique solution $\\alpha \\in \\left]-1, -\\frac{1}{2}\\right[$.\n2. **Sur $\\left[\\frac{1}{8}, \\frac{1}{4}\\right]$ :** Cet intervalle est inclus dans $\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$, où $f$ est continue et strictement décroissante. Or :\n$$f\\left(\\frac{1}{8}\\right) = 8 \\times \\frac{1}{512} - \\frac{6}{8} + 1 = \\frac{1}{64} + \\frac{1}{4} = \\frac{17}{64} > 0$$\n$$f\\left(\\frac{1}{4}\\right) = 8 \\times \\frac{1}{64} - \\frac{6}{4} + 1 = \\frac{1}{8} - \\frac{3}{2} + 1 = -\\frac{3}{8} < 0$$\nComme $0 \\in \\left]-\\frac{3}{8}, \\frac{17}{64}\\right[$, l'équation $f(x) = 0$ admet une unique solution $\\beta \\in \\left]\\frac{1}{8}, \\frac{1}{4}\\right[$.\n3. **Sur $\\left[\\frac{1}{2}, 1\\right]$ :** $f$ est continue et strictement croissante. Or $f\\left(\\frac{1}{2}\\right) = -1 < 0$ et $f(1) = 8 - 6 + 1 = 3 > 0$. Il existe donc une unique solution $\\gamma \\in \\left]\\frac{1}{2}, 1\\right[$.\n\nLe polynôme $P$ étant de degré $3$, il admet au plus $3$ racines : $\\alpha, \\beta$ et $\\gamma$ sont donc exactement les $3$ racines réelles de $P$."
+        },
+        {
+          "id": "pb2-q27a",
+          "enonce": "On souhaite démontrer que les nombres $\\alpha, \\beta$ et $\\gamma$ sont irrationnels. Pour cela, on suppose que $P$ admet une racine rationnelle $r = \\frac{s}{t}$ écrite sous forme irréductible ($s \\in \\mathbb{Z}, t \\in \\mathbb{N}^*, \\text{pgcd}(s, t) = 1$). Soient $a$ et $b$ deux entiers premiers entre eux. Démontrer que, pour tout $k \\in \\mathbb{N}^*$, $a$ et $b^k$ sont premiers entre eux.",
+          "indice": "Utiliser le théorème de Bézout (ou la décomposition en facteurs premiers / lemme de Gauss) par récurrence sur $k \\in \\mathbb{N}^*$.",
+          "etapes_ordonnees": [
+            "Démontrons par récurrence sur $k \\in \\mathbb{N}^*$ que $\\text{pgcd}(a, b^k) = 1$. Pour $k = 1$, $a$ et $b$ sont premiers entre eux par hypothèse.",
+            "Hérédité : supposons $a$ et $b^k$ premiers entre eux pour un entier $k \\ge 1$.",
+            "D'après le théorème de Bézout, il existe $u, v \\in \\mathbb{Z}$ tels que $au + bv = 1$ et il existe $u', v' \\in \\mathbb{Z}$ tels que $au' + b^k v' = 1$.",
+            "En multipliant ces deux égalités : $1 = (au + bv)(au' + b^k v') = a(auu' + b^k uv' + bvu') + b^{k+1}(vv')$, ce qui prouve par réciproque du théorème de Bézout que $a$ et $b^{k+1}$ sont premiers entre eux."
+          ],
+          "intrus": [
+            "Si $a$ et $b$ sont premiers entre eux, alors $a^k$ et $b^k$ ont même parité, donc $a$ et $b^k$ sont premiers entre eux."
+          ],
+          "correction_complete": "Démontrons par récurrence sur $k \\in \\mathbb{N}^*$ que $a$ et $b^k$ sont premiers entre eux.\n- **Initialisation ($k = 1$) :** $a$ et $b^1 = b$ sont premiers entre eux par hypothèse.\n- **Hérédité :** Supposons que pour un entier $k \\ge 1$, $a$ et $b^k$ soient premiers entre eux.\nD'après le théorème de Bézout :\n  - Comme $a \\wedge b = 1$, il existe $(u, v) \\in \\mathbb{Z}^2$ tel que $au + bv = 1$.\n  - Comme $a \\wedge b^k = 1$, il existe $(u', v') \\in \\mathbb{Z}^2$ tel que $au' + b^k v' = 1$.\nEn multipliant ces deux égalités membre à membre :\n$$1 = (au + bv)(au' + b^k v') = a\\big(auu' + b^k u v' + b v u'\\big) + b^{k+1}(v v')$$\nLes coefficients $U = auu' + b^k u v' + b v u'$ et $V = v v'$ sont des entiers relatifs tels que $aU + b^{k+1}V = 1$. D'après la réciproque du théorème de Bézout, $a$ et $b^{k+1}$ sont premiers entre eux.\n\n**Conclusion :** Pour tout $k \\in \\mathbb{N}^*$, $a$ et $b^k$ sont premiers entre eux."
+        },
+        {
+          "id": "pb2-q27b",
+          "enonce": "Justifier que $8s^3 - 6st^2 + t^3 = 0$.",
+          "indice": "Écrire $P\\left(\\frac{s}{t}\\right) = 0$ et multiplier l'égalité par $t^3$.",
+          "etapes_ordonnees": [
+            "Par hypothèse, $r = \\frac{s}{t}$ est une racine de $P$, donc $P\\left(\\frac{s}{t}\\right) = 0$.",
+            "Cela s'écrit $8\\left(\\frac{s}{t}\\right)^3 - 6\\left(\\frac{s}{t}\\right) + 1 = 0$, soit $\\frac{8s^3}{t^3} - \\frac{6s}{t} + 1 = 0$.",
+            "Comme la fraction est bien définie, $t \\ne 0$, et en multipliant les deux membres par $t^3$, on obtient $8s^3 - 6st^2 + t^3 = 0$."
+          ],
+          "intrus": [
+            "Comme $\\frac{s}{t}$ est irréductible, on identifie directement $s$ et $t$ aux racines du polynôme $8s^3 - 6st^2 + t^3$."
+          ],
+          "correction_complete": "Puisque $r = \\frac{s}{t}$ (avec $t \\ne 0$) est une racine du polynôme $P$, on a $P\\left(\\frac{s}{t}\\right) = 0$, soit :\n$$8\\frac{s^3}{t^3} - 6\\frac{s}{t} + 1 = 0$$\nEn multipliant les deux membres par $t^3$, on obtient :\n$$8s^3 - 6st^2 + t^3 = 0$$"
+        },
+        {
+          "id": "pb2-q27c",
+          "enonce": "Déduire des questions précédentes que $t \\in \\{-2 ; -1 ; 1 ; 2\\}$.",
+          "indice": "Factoriser par $t$ les termes contenant $t$ dans $8s^3 - 6st^2 + t^3 = 0$ pour montrer que $t$ divise $8s^3$, puis appliquer le lemme de Gauss.",
+          "etapes_ordonnees": [
+            "De $8s^3 - 6st^2 + t^3 = 0$, on isole $8s^3$ : $8s^3 = t(6st - t^2)$.",
+            "Comme $6st - t^2 \\in \\mathbb{Z}$, l'entier non nul $t$ divise $8s^3$.",
+            "La fraction $\\frac{s}{t}$ étant irréductible, $t$ et $s$ sont premiers entre eux ; d'après la question 27a, $t$ et $s^3$ sont également premiers entre eux.",
+            "D'après le lemme de Gauss, $t$ divise $8$, dont les diviseurs dans $\\mathbb{Z}$ sont $\\{\\pm 1, \\pm 2, \\pm 4, \\pm 8\\}$ — en fait on montre aussi que $t$ divise $8$ (si $t$ est signé dans $\\mathbb{Z}$, les diviseurs de $8$ sont $\\{\\pm 1, \\pm 2, \\pm 4, \\pm 8\\}$, mais de plus si $4 \\mid t$, $t = 4t'$ donne $8s^3 = 16(6st' - 4t'^2)$ donc $2 \\mid s$, absurde car $s \\wedge t = 1$ ! Ainsi $t$ ne peut pas être multiple de $4$, d'où $t \\in \\{-2 ; -1 ; 1 ; 2\\}$)."
+          ],
+          "intrus": [
+            "D'après le lemme de Gauss, $t$ divise $8$, donc $t$ peut aussi valoir $\\pm 4$ ou $\\pm 8$, ce qui ne gêne pas la suite."
+          ],
+          "correction_complete": "D'après la question 27b :\n$$8s^3 = 6st^2 - t^3 = t(6st - t^2)$$\nComme $6st - t^2 \\in \\mathbb{Z}$, $t$ divise $8s^3$.\nOr la fraction $\\frac{s}{t}$ est irréductible, donc $t$ et $s$ sont premiers entre eux. D'après la question 27a appliquée à $k = 3$, $t$ et $s^3$ sont premiers entre eux.\nPar le lemme de Gauss, $t$ divise $8$. Les diviseurs de $8$ dans $\\mathbb{Z}$ sont $\\{-8, -4, -2, -1, 1, 2, 4, 8\\}$.\n\nMontrons de plus que $4$ ne divise pas $t$ : si $4$ divisait $t$, on pourrait écrire $t = 4k$ ($k \\in \\mathbb{Z}$), et l'égalité $8s^3 = 6st^2 - t^3$ deviendrait :\n$$8s^3 = 96sk^2 - 64k^3 = 16(6sk^2 - 4k^3) \\implies s^3 = 2(6sk^2 - 4k^3)$$\nAinsi $2$ diviserait $s^3$, donc $2$ diviserait $s$, ce qui contredirait $\\text{pgcd}(s, t) = 1$ (puisque $2$ divise aussi $t = 4k$).\n\nPar conséquent, $t$ est un diviseur de $8$ non multiple de $4$, ce qui impose :\n$$t \\in \\{-2 ; -1 ; 1 ; 2\\}$$"
+        },
+        {
+          "id": "pb2-q27d",
+          "enonce": "Aboutir à une contradiction et conclure.",
+          "indice": "Lister toutes les valeurs rationnelles possibles de $r = \\frac{s}{t}$ dans $]-1, 1[$ lorsque $t \\in \\{-2 ; -1 ; 1 ; 2\\}$, et vérifier qu'aucune n'est racine de $P$ (ou contredire les encadrements de la question 26b).",
+          "etapes_ordonnees": [
+            "D'après la question 26b, toute racine réelle $r$ de $P$ appartient à $]-1, 1[$, donc $|s| < |t|$.",
+            "Comme $t \\in \\{-2 ; -1 ; 1 ; 2\\}$ et $|s| < |t|$, les seules valeurs possibles pour $s$ sont $s \\in \\{-1, 0, 1\}$, ce qui ne laisse que trois candidats rationnels pour $r = \\frac{s}{t}$ : $r \\in \\left\\{-\\frac{1}{2}, 0, \\frac{1}{2}\\right\\}$.",
+            "Or on a déjà calculé à la question 26a que $P\\left(-\\frac{1}{2}\\right) = 3 \\ne 0$, $P(0) = 1 \\ne 0$ et $P\\left(\\frac{1}{2}\\right) = -1 \\ne 0$ (et aucun de ces trois nombres n'appartient aux intervalles de $\\alpha, \\beta, \\gamma$ de la question 26b).",
+            "Aucune de ces valeurs n'est racine de $P$ : cette contradiction prouve que $P$ n'a aucune racine rationnelle, donc $\\alpha, \\beta$ et $\\gamma$ sont irrationnels."
+          ],
+          "intrus": [
+            "Comme $r = \\frac{1}{2}$ est racine de $P$, on aboutit à une contradiction avec $t = 1$."
+          ],
+          "correction_complete": "D'après la question 26b, les trois racines réelles $\\alpha, \\beta, \\gamma$ de $P$ appartiennent toutes à l'intervalle $]-1, 1[$.\nSi $r = \\frac{s}{t}$ est une racine rationnelle de $P$, on a donc $|r| < 1$, soit $|s| < |t|$.\nPuisque $t \\in \\{-2 ; -1 ; 1 ; 2\\}$ (question 27c), on a $|t| \\le 2$, d'où $|s| < 2$, soit $s \\in \\{-1, 0, 1\}$.\nLes seules fractions irréductibles possibles vérifiant ces conditions sont :\n$$r \\in \\left\\{-\\frac{1}{2} ; 0 ; \\frac{1}{2}\\right\\}$$\nOr :\n- $P\\left(-\\frac{1}{2}\\right) = 3 \\ne 0$,\n- $P(0) = 1 \\ne 0$,\n- $P\\left(\\frac{1}{2}\\right) = -1 \\ne 0$.\n(On peut aussi observer qu'aucun de ces trois nombres n'appartient à $\\left]-1, -\\frac{1}{2}\\right[ \\cup \\left]\\frac{1}{8}, \\frac{1}{4}\\right[ \\cup \\left]\\frac{1}{2}, 1\\right[$.)\n\nOn aboutit à une contradiction. Le polynôme $P$ n'admet donc aucune racine rationnelle : les trois nombres $\\alpha, \\beta$ et $\\gamma$ sont irrationnels."
+        },
+        {
+          "id": "pb2-q28",
+          "enonce": "Existe-t-il un triangle rectangle dont les côtés ont des longueurs rationnelles et dont un angle mesure $\\frac{\\pi}{18}$ ?",
+          "indice": "Dans un tel triangle rectangle, exprimer $\\sin\\left(\\frac{\\pi}{18}\\right)$ comme quotient des longueurs de deux côtés, puis utiliser la question 27d.",
+          "etapes_ordonnees": [
+            "Supposons par l'absurde qu'il existe un triangle rectangle dont les côtés ont des longueurs rationnelles $a, b, c \\in \\mathbb{Q}_+^*$ (avec $c$ l'hypoténuse) et dont un angle aigu mesure $\\frac{\\pi}{18}$.",
+            "Dans ce triangle rectangle, le sinus de l'angle de mesure $\\frac{\\pi}{18}$ est égal au rapport de la longueur du côté opposé sur la longueur de l'hypoténuse, soit $\\sin\\left(\\frac{\\pi}{18}\\right) = \\frac{a}{c}$ (ou $\\frac{b}{c}$).",
+            "Par stabilité de $\\mathbb{Q}$ par quotient non nul, $\\sin\\left(\\frac{\\pi}{18}\\right)$ serait un nombre rationnel.",
+            "Or, d'après la question 25b, $\\sin\\left(\\frac{\\pi}{18}\\right)$ est l'une des racines réelles $\\alpha, \\beta, \\gamma$ de $P$, qui sont toutes irrationnelles (question 27d) : il n'existe donc pas de tel triangle."
+          ],
+          "intrus": [
+            "Oui, il suffit de choisir l'hypoténuse égale à $1$ et le côté opposé égal à $\\sin\\left(\\frac{\\pi}{18}\\right)$."
+          ],
+          "correction_complete": "**Non, un tel triangle n'existe pas.**\n\nRaisonnons par l'absurde et supposons qu'il existe un triangle rectangle dont les côtés ont des longueurs rationnelles et dont un angle aigu mesure $\\frac{\\pi}{18}$ radians.\nDans un triangle rectangle, le sinus d'un angle aigu est égal au rapport de la longueur du côté opposé à cet angle sur la longueur de l'hypoténuse.\nLes longueurs des côtés étant rationnelles et non nulles, leur quotient $\\sin\\left(\\frac{\\pi}{18}\\right)$ serait un nombre rationnel.\n\nOr, d'après la question 25b, $\\sin\\left(\\frac{\\pi}{18}\\right)$ est une racine réelle du polynôme $P(X) = 8X^3 - 6X + 1$. Et d'après la question 27d, toutes les racines réelles de $P$ sont irrationnelles.\nOn aboutit à une contradiction : il n'existe donc aucun triangle rectangle à côtés rationnels possédant un angle de mesure $\\frac{\\pi}{18}$."
+        },
+        {
+          "id": "pb2-q29a",
+          "enonce": "B. Théorème de Niven : on considère un polynôme $P$ défini par $P(X) = \\sum_{k=0}^d c_k X^k$ de degré $d \\in \\mathbb{N}^*$ et dont les coefficients $c_k$ appartiennent à $\\mathbb{Z}$. On suppose que $P$ est unitaire ($c_d = 1$) et que $r = \\frac{s}{t}$ est une racine rationnelle non nulle de $P$ écrite sous forme irréductible ($s \\in \\mathbb{Z}^*, t \\in \\mathbb{N}^*$). Justifier que $s^d = -t \\sum_{k=0}^{d-1} c_k s^k t^{d - k - 1}$.",
+          "indice": "Écrire $P\\left(\\frac{s}{t}\\right) = 0$, isoler le terme dominant $\\left(\\frac{s}{t}\\right)^d$, puis multiplier par $t^d$.",
+          "etapes_ordonnees": [
+            "Comme $P$ est unitaire ($c_d = 1$) et que $r = \\frac{s}{t}$ est racine de $P$, on a $\\left(\\frac{s}{t}\\right)^d + \\sum_{k=0}^{d-1} c_k \\left(\\frac{s}{t}\\right)^k = 0$.",
+            "On isole le terme de degré $d$ : $\\frac{s^d}{t^d} = -\\sum_{k=0}^{d-1} c_k \\frac{s^k}{t^k}$.",
+            "En multipliant les deux membres par $t^d$ ($t \\ne 0$), il vient $s^d = -\\sum_{k=0}^{d-1} c_k s^k t^{d - k}$.",
+            "Pour chaque $k \\in \\{0, \\dots, d-1\\}$, on a $d - k \\ge 1$, donc on peut factoriser par $t$ : $s^d = -t \\sum_{k=0}^{d-1} c_k s^k t^{d - k - 1}$."
+          ],
+          "intrus": [
+            "En dérivant $P(X)$ et en évaluant en $r = \\frac{s}{t}$, on obtient directement l'égalité demandée."
+          ],
+          "correction_complete": "Puisque $P$ est unitaire ($c_d = 1$) et que $r = \\frac{s}{t}$ ($t \\ne 0$) est racine de $P$, on a $P\\left(\\frac{s}{t}\\right) = 0$, ce qui s'écrit :\n$$\\left(\\frac{s}{t}\\right)^d + \\sum_{k=0}^{d-1} c_k \\left(\\frac{s}{t}\\right)^k = 0 \\iff \\frac{s^d}{t^d} = -\\sum_{k=0}^{d-1} c_k \\frac{s^k}{t^k}$$\nEn multipliant les deux membres par $t^d$, on obtient :\n$$s^d = -\\sum_{k=0}^{d-1} c_k s^k t^{d-k}$$\nOr, pour tout $k \\in \\{0, \\dots, d-1\\}$, l'exposant $d - k - 1$ est un entier naturel ($d - k - 1 \\ge 0$), donc on peut factoriser par $t$ dans chaque terme de la somme :\n$$s^d = -t \\sum_{k=0}^{d-1} c_k s^k t^{d - k - 1}$$"
+        },
+        {
+          "id": "pb2-q29b",
+          "enonce": "En déduire que $r$ est un entier. On pourra utiliser le résultat de la question 27a.",
+          "indice": "Montrer que $t$ divise $s^d$ et est premier avec $s^d$ (d'après 27a), puis conclure par le lemme de Gauss que $t = 1$.",
+          "etapes_ordonnees": [
+            "Dans l'égalité $s^d = -t \\sum_{k=0}^{d-1} c_k s^k t^{d - k - 1}$, chaque terme $c_k s^k t^{d - k - 1}$ appartient à $\\mathbb{Z}$ car $c_k, s, t \\in \\mathbb{Z}$ et $k \\ge 0, d - k - 1 \\ge 0$.",
+            "Ainsi $t$ divise $s^d$.",
+            "Comme $\\frac{s}{t}$ est irréductible, $t$ et $s$ sont premiers entre eux ; d'après la question 27a (avec $d \\in \\mathbb{N}^*$), $t$ et $s^d$ sont premiers entre eux.",
+            "D'après le lemme de Gauss, $t$ divise $1$, et comme $t \\in \\mathbb{N}^*$, on a $t = 1$, d'où $r = \\frac{s}{1} = s \\in \\mathbb{Z}$."
+          ],
+          "intrus": [
+            "Comme $t$ divise $s^d$, $t$ divise $s$, ce qui implique $r = \\frac{s}{t} \\in \\mathbb{Z}$."
+          ],
+          "correction_complete": "Dans l'identité de la question 29a, pour tout $k \\in \\{0, \\dots, d-1\\}$, les exposants $k$ et $d - k - 1$ sont des entiers naturels et les nombres $c_k, s, t$ sont des entiers relatifs. Par conséquent, la somme $M = -\\sum_{k=0}^{d-1} c_k s^k t^{d-k-1}$ est un entier relatif, et :\n$$s^d = t M$$\nAinsi, $t$ divise $s^d$.\n\nPar ailleurs, la fraction $\\frac{s}{t}$ étant irréductible, les entiers $t$ et $s$ sont premiers entre eux. D'après la question 27a (appliquée à $d \\in \\mathbb{N}^*$), $t$ et $s^d$ sont également premiers entre eux.\nD'après le lemme de Gauss, $t$ divise $1$. Comme $t \\in \\mathbb{N}^*$, on en déduit $t = 1$, et donc $r = \\frac{s}{1} = s \\in \\mathbb{Z}$."
+        },
+        {
+          "id": "pb2-q30a",
+          "enonce": "Soit la suite de polynômes $(P_n)_{n \\in \\mathbb{N}}$ définie par $P_0(X) = 2$, $P_1(X) = X$ et $\\forall n \\in \\mathbb{N}$, $P_{n+2}(X) = X P_{n+1}(X) - P_n(X)$. Calculer $P_2(X)$, $P_3(X)$ et $P_4(X)$.",
+          "indice": "Appliquer successivement la relation de récurrence pour $n = 0$, $n = 1$ et $n = 2$ en développant et réduisant.",
+          "etapes_ordonnees": [
+            "Pour $n = 0$ : $P_2(X) = X P_1(X) - P_0(X) = X \\cdot X - 2 = X^2 - 2$.",
+            "Pour $n = 1$ : $P_3(X) = X P_2(X) - P_1(X) = X(X^2 - 2) - X = X^3 - 3X$.",
+            "Pour $n = 2$ : $P_4(X) = X P_3(X) - P_2(X) = X(X^3 - 3X) - (X^2 - 2) = X^4 - 4X^2 + 2$."
+          ],
+          "intrus": [
+            "$P_2(X) = X^2 - 2$, $P_3(X) = X^3 - 2X - 2$ et $P_4(X) = X^4 - 2X^2 - 2X - 2$."
+          ],
+          "correction_complete": "En appliquant la relation de récurrence $P_{n+2}(X) = X P_{n+1}(X) - P_n(X)$ :\n- **Pour $n = 0$ :**\n$$P_2(X) = X P_1(X) - P_0(X) = X^2 - 2$$\n- **Pour $n = 1$ :**\n$$P_3(X) = X P_2(X) - P_1(X) = X(X^2 - 2) - X = X^3 - 3X$$\n- **Pour $n = 2$ :**\n$$P_4(X) = X P_3(X) - P_2(X) = X(X^3 - 3X) - (X^2 - 2) = X^4 - 4X^2 + 2$$"
+        },
+        {
+          "id": "pb2-q30b",
+          "enonce": "Démontrer par récurrence que, pour tout $n \\in \\mathbb{N}^*$, $P_n$ est un polynôme unitaire de degré $n$ à coefficients entiers.",
+          "indice": "Faire une récurrence double (à deux pas) sur $n \\in \\mathbb{N}^*$ en initialisant aux rangs $n = 1$ et $n = 2$.",
+          "etapes_ordonnees": [
+            "On procède par récurrence double sur $n \\in \\mathbb{N}^*$. Initialisation : $P_1(X) = X$ est unitaire de degré $1$ à coefficients dans $\\mathbb{Z}$, et $P_2(X) = X^2 - 2$ est unitaire de degré $2$ à coefficients dans $\\mathbb{Z}$.",
+            "Hérédité : supposons la propriété vraie aux rangs $n$ et $n + 1$ ($n \\ge 1$). Alors $P_{n+1}(X) = X^{n+1} + Q(X)$ avec $\\deg(Q) \\le n$ et $Q \\in \\mathbb{Z}[X]$, et $\\deg(P_n) = n$ avec $P_n \\in \\mathbb{Z}[X]$.",
+            "Par la relation de récurrence, $P_{n+2}(X) = X P_{n+1}(X) - P_n(X) = X^{n+2} + \\big(X Q(X) - P_n(X)\\big)$.",
+            "Comme $\\deg(X Q(X) - P_n(X)) \\le n + 1 < n + 2$ et que $\\mathbb{Z}[X]$ est stable par somme, produit et opposé, $P_{n+2}$ est bien unitaire de degré $n + 2$ à coefficients entiers."
+          ],
+          "intrus": [
+            "Par récurrence simple, comme $\\deg(X P_{n+1}(X)) = n + 2$, le degré de $P_{n+2}$ vaut $n + 2$ dès le rang $n = 0$."
+          ],
+          "correction_complete": "Démontrons par récurrence double sur $n \\in \\mathbb{N}^*$ la propriété $\\mathcal{H}_n$ : « $P_n$ est un polynôme unitaire de degré $n$ à coefficients dans $\\mathbb{Z}$ ».\n\n- **Initialisation ($n = 1$ et $n = 2$) :**\n  - $P_1(X) = X$ est unitaire de degré $1$ à coefficients entiers ($1 \\in \\mathbb{Z}$).\n  - $P_2(X) = X^2 - 2$ est unitaire de degré $2$ à coefficients entiers ($1, 0, -2 \\in \\mathbb{Z}$).\n  Donc $\\mathcal{H}_1$ et $\\mathcal{H}_2$ sont vraies.\n\n- **Hérédité :** Soit $n \\ge 1$ un entier tel que $\\mathcal{H}_n$ et $\\mathcal{H}_{n+1}$ soient vraies.\nAlors $P_{n+1}(X) = X^{n+1} + Q(X)$ où $Q \\in \\mathbb{Z}[X]$ avec $\\deg(Q) \\le n$, et $P_n \\in \\mathbb{Z}[X]$ avec $\\deg(P_n) = n$.\nD'après la relation de récurrence :\n$$P_{n+2}(X) = X P_{n+1}(X) - P_n(X) = X^{n+2} + X Q(X) - P_n(X)$$\nComme $\\deg(X Q(X)) \\le n + 1$ et $\\deg(P_n) = n \\le n + 1$, le polynôme $R(X) = X Q(X) - P_n(X)$ est à coefficients dans $\\mathbb{Z}$ et de degré inférieur ou égal à $n + 1$.\nPar conséquent, $P_{n+2}(X) = X^{n+2} + R(X)$ est un polynôme unitaire de degré $n + 2$ à coefficients entiers : $\\mathcal{H}_{n+2}$ est vraie.\n\n**Conclusion :** Pour tout $n \\in \\mathbb{N}^*$, $P_n$ est un polynôme unitaire de degré $n$ à coefficients entiers."
+        },
+        {
+          "id": "pb2-q30c",
+          "enonce": "Soit $x \\in \\mathbb{R}$. Démontrer par récurrence que, pour tout $n \\in \\mathbb{N}$, $P_n(2\\cos(x)) = 2\\cos(nx)$.",
+          "indice": "Faire une récurrence double sur $n \\in \\mathbb{N}$ et utiliser la formule trigonométrique $\\cos((n+2)x) + \\cos(nx) = 2\\cos(x)\\cos((n+1)x)$.",
+          "etapes_ordonnees": [
+            "On procède par récurrence double sur $n \\in \\mathbb{N}$. Initialisation : $P_0(2\\cos x) = 2 = 2\\cos(0 \\cdot x)$ et $P_1(2\\cos x) = 2\\cos(x) = 2\\cos(1 \\cdot x)$.",
+            "Hérédité : supposons que $P_n(2\\cos x) = 2\\cos(nx)$ et $P_{n+1}(2\\cos x) = 2\\cos((n+1)x)$ pour un entier $n \\in \\mathbb{N}$.",
+            "On a $P_{n+2}(2\\cos x) = 2\\cos(x) P_{n+1}(2\\cos x) - P_n(2\\cos x) = 4\\cos(x)\\cos((n+1)x) - 2\\cos(nx)$.",
+            "Or, par formule d'addition, $\\cos((n+2)x) + \\cos(nx) = 2\\cos(x)\\cos((n+1)x)$, d'où $P_{n+2}(2\\cos x) = 2\\big(\\cos((n+2)x) + \\cos(nx)\\big) - 2\\cos(nx) = 2\\cos((n+2)x)$."
+          ],
+          "intrus": [
+            "Par formule de Moivre, $(2\\cos x)^n = 2\\cos(nx)$, ce qui démontre directement la propriété."
+          ],
+          "correction_complete": "Soit $x \\in \\mathbb{R}$. Démontrons par récurrence double sur $n \\in \\mathbb{N}$ que $P_n(2\\cos(x)) = 2\\cos(nx)$.\n\n- **Initialisation ($n = 0$ et $n = 1$) :**\n  - $P_0(2\\cos(x)) = 2 = 2\\cos(0) = 2\\cos(0 \\cdot x)$.\n  - $P_1(2\\cos(x)) = 2\\cos(x) = 2\\cos(1 \\cdot x)$.\n\n- **Hérédité :** Supposons la relation vraie aux rangs $n$ et $n + 1$ ($n \\in \\mathbb{N}$). Alors :\n$$P_{n+2}(2\\cos(x)) = 2\\cos(x) P_{n+1}(2\\cos(x)) - P_n(2\\cos(x)) = 4\\cos(x)\\cos((n+1)x) - 2\\cos(nx)$$\nOr, d'après les formules d'addition du cosinus :\n$$\\cos((n+2)x) = \\cos((n+1)x + x) = \\cos((n+1)x)\\cos(x) - \\sin((n+1)x)\\sin(x)$$\n$$\\cos(nx) = \\cos((n+1)x - x) = \\cos((n+1)x)\\cos(x) + \\sin((n+1)x)\\sin(x)$$\nEn additionnant ces deux égalités, on obtient $\\cos((n+2)x) + \\cos(nx) = 2\\cos(x)\\cos((n+1)x)$, soit $4\\cos(x)\\cos((n+1)x) = 2\\cos((n+2)x) + 2\\cos(nx)$.\nEn remplaçant dans $P_{n+2}(2\\cos(x))$ :\n$$P_{n+2}(2\\cos(x)) = 2\\cos((n+2)x) + 2\\cos(nx) - 2\\cos(nx) = 2\\cos((n+2)x)$$\nLa propriété est donc héréditaire.\n\n**Conclusion :** Pour tout $n \\in \\mathbb{N}$ et tout $x \\in \\mathbb{R}$, $P_n(2\\cos(x)) = 2\\cos(nx)$."
+        },
+        {
+          "id": "pb2-q31a",
+          "enonce": "On considère un rationnel $r = \\frac{s}{t}$ écrit sous forme irréductible ($s \\in \\mathbb{Z}, t \\in \\mathbb{N}^*$). Déterminer un polynôme unitaire $Q$ à coefficients entiers tel que $Q(2\\cos(r\\pi)) = 0$. On pourra utiliser le polynôme $P_t$ défini dans la question précédente.",
+          "indice": "Calculer $P_t(2\\cos(r\\pi)) = 2\\cos(s\\pi) = 2(-1)^s$, puis poser $Q(X) = P_t(X) - 2(-1)^s$.",
+          "etapes_ordonnees": [
+            "D'après la question 30c appliquée à $n = t \\in \\mathbb{N}^*$ et $x = r\\pi = \\frac{s}{t}\\pi$, on a $P_t(2\\cos(r\\pi)) = 2\\cos(t \\cdot \\frac{s}{t}\\pi) = 2\\cos(s\\pi)$.",
+            "Comme $s \\in \\mathbb{Z}$, on sait que $\\cos(s\\pi) = (-1)^s$, d'où $P_t(2\\cos(r\\pi)) = 2(-1)^s$.",
+            "On définit alors le polynôme $Q(X) = P_t(X) - 2(-1)^s$.",
+            "Comme $t \\ge 1$, $P_t$ est unitaire de degré $t \\ge 1$ à coefficients entiers (question 30b), et retrancher la constante entière $2(-1)^s$ conserve le degré $t$, le coefficient dominant $1$ et les coefficients dans $\\mathbb{Z}$, tout en assurant $Q(2\\cos(r\\pi)) = 0$."
+          ],
+          "intrus": [
+            "En prenant directement $Q(X) = P_t(X)$, on a $Q(2\\cos(r\\pi)) = 2\\cos(s\\pi) = 0$."
+          ],
+          "correction_complete": "Appliquons la formule de la question 30c avec $n = t \\in \\mathbb{N}^*$ et $x = r\\pi = \\frac{s}{t}\\pi$ :\n$$P_t\\big(2\\cos(r\\pi)\\big) = 2\\cos\\left(t \\times \\frac{s}{t}\\pi\\right) = 2\\cos(s\\pi)$$\nComme $s \\in \\mathbb{Z}$, on a $\\cos(s\\pi) = (-1)^s$, d'où :\n$$P_t\\big(2\\cos(r\\pi)\\big) = 2(-1)^s$$\nPosons alors :\n$$Q(X) = P_t(X) - 2(-1)^s$$\n- D'après la question 30b, comme $t \\in \\mathbb{N}^*$, $P_t$ est un polynôme unitaire de degré $t \\ge 1$ à coefficients dans $\\mathbb{Z}$. En lui retranchant la constante entière $2(-1)^s \\in \\{-2, 2\\} \\subset \\mathbb{Z}$, le polynôme $Q$ reste unitaire de degré $t \\ge 1$ à coefficients entiers.\n- De plus, $Q\\big(2\\cos(r\\pi)\\big) = P_t\\big(2\\cos(r\\pi)\\big) - 2(-1)^s = 0$."
+        },
+        {
+          "id": "pb2-q31b",
+          "enonce": "En déduire une démonstration du théorème de Niven : si $\\theta$ est un angle rationnel tel que $\\cos(\\theta)$ est rationnel alors $\\cos(\\theta) \\in \\left\\{-1 ; -\\frac{1}{2} ; 0 ; \\frac{1}{2} ; 1\\right\\}$.",
+          "indice": "Appliquer la question 29b au nombre rationnel $2\\cos(\\theta)$ (racine de $Q$), puis encadrer $2\\cos(\\theta)$ entre $-2$ et $2$.",
+          "etapes_ordonnees": [
+            "Soit $\\theta = r\\pi$ ($r \\in \\mathbb{Q}$) un angle rationnel tel que $\\cos(\\theta) \\in \\mathbb{Q}$. Alors $u = 2\\cos(\\theta)$ est un nombre rationnel.",
+            "D'après la question 31a, $u = 2\\cos(r\\pi)$ est racine du polynôme unitaire $Q \\in \\mathbb{Z}[X]$ de degré $t \\ge 1$.",
+            "Si $u = 0$, $u \\in \\mathbb{Z}$ ; si $u \\ne 0$, la question 29b garantit également que $u \\in \\mathbb{Z}$. Dans tous les cas, $2\\cos(\\theta) \\in \\mathbb{Z}$.",
+            "Or $-1 \\le \\cos(\\theta) \\le 1 \\iff -2 \\le 2\\cos(\\theta) \\le 2$, donc $2\\cos(\\theta) \\in \\{-2, -1, 0, 1, 2\\}$, ce qui donne $\\cos(\\theta) \\in \\left\\{-1 ; -\\frac{1}{2} ; 0 ; \\frac{1}{2} ; 1\\right\\}$."
+          ],
+          "intrus": [
+            "Comme $\\cos(\\theta)$ est racine de $Q$, la question 29b implique que $\\cos(\\theta) \\in \\mathbb{Z}$, d'où $\\cos(\\theta) \\in \\{-1 ; 0 ; 1\\}$."
+          ],
+          "correction_complete": "Soit $\\theta = r\\pi$ (avec $r = \\frac{s}{t} \\in \\mathbb{Q}$ sous forme irréductible, $t \\in \\mathbb{N}^*$) un angle rationnel tel que $\\cos(\\theta) \\in \\mathbb{Q}$.\nPosons $u = 2\\cos(\\theta)$. Comme $\\cos(\\theta) \\in \\mathbb{Q}$, on a $u \\in \\mathbb{Q}$.\n\nD'après la question 31a, $u$ est une racine du polynôme $Q$, qui est unitaire de degré $t \\ge 1$ et à coefficients dans $\\mathbb{Z}$.\n- Si $u = 0$, alors $u \\in \\mathbb{Z}$.\n- Si $u \\ne 0$, alors d'après la question 29b appliquée au polynôme $Q$ et à sa racine rationnelle non nulle $u$, on a également $u \\in \\mathbb{Z}$.\n\nAinsi, dans tous les cas, $2\\cos(\\theta) \\in \\mathbb{Z}$.\nPar ailleurs, pour tout réel $\\theta$, on a $-1 \\le \\cos(\\theta) \\le 1$, ce qui équivaut à :\n$$-2 \\le 2\\cos(\\theta) \\le 2$$\nLes seuls entiers relatifs compris entre $-2$ et $2$ étant $-2, -1, 0, 1$ et $2$, on a :\n$$2\\cos(\\theta) \\in \\{-2 ; -1 ; 0 ; 1 ; 2\\}$$\nEn divisant par $2$, on conclut que :\n$$\\cos(\\theta) \\in \\left\\{-1 ; -\\frac{1}{2} ; 0 ; \\frac{1}{2} ; 1\\right\\}$$"
+        },
+        {
+          "id": "pb2-q32",
+          "enonce": "C. Applications du théorème de Niven : triangles à côtés et angles rationnels. On considère un triangle (non aplati) $ABC$ dont les trois côtés ont des longueurs rationnelles. Démontrer que les cosinus des trois angles $\\hat{A}$, $\\hat{B}$ et $\\hat{C}$ sont des nombres rationnels.",
+          "indice": "Appliquer la formule d'Al-Kashi (loi des cosinus) dans le triangle $ABC$.",
+          "etapes_ordonnees": [
+            "Notons $a = BC$, $b = AC$ et $c = AB$ les longueurs des trois côtés du triangle $ABC$. Par hypothèse, $a, b, c \\in \\mathbb{Q}_+^*$.",
+            "D'après la formule d'Al-Kashi, $a^2 = b^2 + c^2 - 2bc\\cos(\\hat{A})$.",
+            "Comme $b \\ne 0$ et $c \\ne 0$ (triangle non aplati), on en déduit $\\cos(\\hat{A}) = \\frac{b^2 + c^2 - a^2}{2bc}$.",
+            "Par stabilité de $\\mathbb{Q}$ par somme, produit et quotient non nul, $\\cos(\\hat{A}) \\in \\mathbb{Q}$ (et par permutation circulaire des côtés, $\\cos(\\hat{B}) \\in \\mathbb{Q}$ et $\\cos(\\hat{C}) \\in \\mathbb{Q}$)."
+          ],
+          "intrus": [
+            "Par la loi des sinus $\\frac{a}{\\sin \\hat{A}} = \\frac{b}{\\sin \\hat{B}} = \\frac{c}{\\sin \\hat{C}}$, les sinus sont rationnels et donc les cosinus le sont aussi."
+          ],
+          "correction_complete": "Posons $a = BC$, $b = AC$ et $c = AB$. Le triangle $ABC$ étant non aplati et à côtés rationnels, on a $a, b, c \\in \\mathbb{Q}_+^*$.\nD'après le théorème d'Al-Kashi appliqué dans le triangle $ABC$ :\n$$a^2 = b^2 + c^2 - 2bc\\cos(\\hat{A})$$\nComme $2bc \\ne 0$, on peut isoler $\\cos(\\hat{A})$ :\n$$\\cos(\\hat{A}) = \\frac{b^2 + c^2 - a^2}{2bc}$$\nL'ensemble $\\mathbb{Q}$ étant stable par addition, soustraction, multiplication et division par un rationnel non nul, on en déduit que $\\cos(\\hat{A}) \\in \\mathbb{Q}$.\n\nPar permutation circulaire des sommets $A, B, C$, on obtient de même :\n$$\\cos(\\hat{B}) = \\frac{a^2 + c^2 - b^2}{2ac} \\in \\mathbb{Q} \\quad \\text{et} \\quad \\cos(\\hat{C}) = \\frac{a^2 + b^2 - c^2}{2ab} \\in \\mathbb{Q}$$"
+        },
+        {
+          "id": "pb2-q33",
+          "enonce": "En déduire que si le triangle $ABC$ possède trois angles rationnels alors le triangle $ABC$ est équilatéral. On pourra utiliser le théorème de Niven.",
+          "indice": "Appliquer le théorème de Niven aux trois angles $\\hat{A}, \\hat{B}, \\hat{C} \\in ]0, \\pi[$ pour montrer qu'ils appartiennent à $\\left\\{\\frac{\\pi}{3}, \\frac{\\pi}{2}, \\frac{2\\pi}{3}\\right\\}$, puis utiliser que $\\hat{A} + \\hat{B} + \\hat{C} = \\pi$.",
+          "etapes_ordonnees": [
+            "D'après la question 32, $\\cos(\\hat{A})$, $\\cos(\\hat{B})$ et $\\cos(\\hat{C})$ sont rationnels, et par hypothèse les angles $\\hat{A}, \\hat{B}, \\hat{C}$ sont rationnels.",
+            "D'après le théorème de Niven (question 31b), les cosinus de ces trois angles appartiennent à $\\left\\{-1 ; -\\frac{1}{2} ; 0 ; \\frac{1}{2} ; 1\\right\\}$.",
+            "Comme le triangle $ABC$ est non aplati, chaque angle géométrique appartient à $]0, \\pi[$ (ce qui exclut $\\cos = \\pm 1$), donc $\\hat{A}, \\hat{B}, \\hat{C} \\in \\left\\{\\frac{\\pi}{3} ; \\frac{\\pi}{2} ; \\frac{2\\pi}{3}\\right\\}$.",
+            "Or la somme des trois angles vaut $\\hat{A} + \\hat{B} + \\hat{C} = \\pi$ : la seule façon d'obtenir $\\pi$ comme somme de trois éléments de $\\left\\{\\frac{\\pi}{3} ; \\frac{\\pi}{2} ; \\frac{2\\pi}{3}\\right\\}$ est $\\hat{A} = \\hat{B} = \\hat{C} = \\frac{\\pi}{3}$, donc $ABC$ est équilatéral."
+          ],
+          "intrus": [
+            "Si le triangle $ABC$ est rectangle, alors un de ses angles vaut $\\frac{\\pi}{2}$ et les deux autres valent $\\frac{\\pi}{4}$, qui sont aussi rationnels, donc ce cas est possible."
+          ],
+          "correction_complete": "Supposons que le triangle non aplati $ABC$ (à côtés rationnels) possède trois angles rationnels $\\hat{A}$, $\\hat{B}$ et $\\hat{C}$.\nD'après la question 32, les nombres $\\cos(\\hat{A})$, $\\cos(\\hat{B})$ et $\\cos(\\hat{C})$ sont tous rationnels.\nOn peut donc appliquer le théorème de Niven (question 31b) à chacun des trois angles :\n$$\\cos(\\hat{A}), \\cos(\\hat{B}), \\cos(\\hat{C}) \\in \\left\\{-1 ; -\\frac{1}{2} ; 0 ; \\frac{1}{2} ; 1\\right\\}$$\n\nComme le triangle $ABC$ est non aplati, les mesures en radians de ses angles géométriques vérifient $\\hat{A}, \\hat{B}, \\hat{C} \\in ]0, \\pi[$. Sur $]0, \\pi[$, la fonction cosinus est strictement décroissante et prend ses valeurs dans $]-1, 1[$, ce qui exclut $-1$ et $1$. On a donc :\n$$\\cos(\\hat{A}), \\cos(\\hat{B}), \\cos(\\hat{C}) \\in \\left\\{-\\frac{1}{2} ; 0 ; \\frac{1}{2}\\right\\}$$\nce qui correspond aux seules mesures d'angles suivantes :\n$$\\hat{A}, \\hat{B}, \\hat{C} \\in \\left\\{\\frac{\\pi}{3} ; \\frac{\\pi}{2} ; \\frac{2\\pi}{3}\\right\\}$$\n\nEnfin, la somme des angles d'un triangle vaut $\\hat{A} + \\hat{B} + \\hat{C} = \\pi$.\n- Si l'un des angles valait $\\frac{2\\pi}{3}$, la somme des deux autres vaudrait $\\frac{\\pi}{3}$, ce qui est impossible puisque chaque angle est supérieur ou égal à $\\frac{\\pi}{3}$.\n- Si l'un des angles valait $\\frac{\\pi}{2}$, la somme des deux autres vaudrait $\\frac{\\pi}{2}$, ce qui est également impossible car la somme de deux éléments de $\\left\\{\\frac{\\pi}{3} ; \\frac{\\pi}{2}\\right\\}$ vaut au minimum $\\frac{2\\pi}{3} > \\frac{\\pi}{2}$.\n\nLa seule combinaison possible est donc $\\hat{A} = \\hat{B} = \\hat{C} = \\frac{\\pi}{3}$. Le triangle $ABC$ est par conséquent **équilatéral**."
+        }
+      ]
+    }
+  ]
+}
