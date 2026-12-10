@@ -4,78 +4,239 @@
   "exercices": [
     {
       "id": "ex1",
-      "titre": "Exercice 1 : Vrai / Faux raisonné",
-      "contexte": "Pour chacune des affirmations suivantes, indiquer si elle est vraie ou fausse en justifiant rigoureusement la réponse.",
+      "titre": "Exercice 1 : Vrai / Faux",
+      "contexte": "Les assertions suivantes sont-elles vraies ou fausses ? Justifier la réponse donnée. Toute réponse non argumentée ne sera pas prise en compte.",
       "questions": [
         {
           "id": "q1",
-          "enonce": "Affirmation 1 : Pour tout $n \\in \\mathbb{N}^*$, on a $\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{n\\pi}{2}$.",
-          "indice": "Utiliser la relation de linéarisation $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$ ou la $\\pi$-périodicité de $\\sin^2$.",
+          "enonce": "Assertion 1. Soit $f$ une fonction dérivable sur $\\mathbb{R}$. Si $a$ est un réel tel que $f'(a) = 0$, alors $f$ admet en $a$ un minimum local ou un maximum local.",
+          "indice": "Penser à un point d'inflexion à tangente horizontale, par exemple avec une fonction polynomiale simple.",
           "etapes_ordonnees": [
-            "L'affirmation est VRAIE. On linéarise d'abord l'intégrande : pour tout $x \\in \\mathbb{R}$, $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$.",
-            "Par linéarité de l'intégrale, $\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{1}{2}\\int_0^{n\\pi} 1\\,dx - \\frac{1}{2}\\int_0^{n\\pi} \\cos(2x)\\,dx$.",
-            "On calcule une primitive de $x \\mapsto \\cos(2x)$, soit $x \\mapsto \\frac{\\sin(2x)}{2}$, ce qui donne $\\left[\\frac{\\sin(2x)}{2}\\right]_0^{n\\pi} = \\frac{\\sin(2n\\pi) - \\sin(0)}{2} = 0$.",
-            "Il reste $\\frac{1}{2}[x]_0^{n\\pi} = \\frac{n\\pi}{2}$, ce qui prouve l'égalité pour tout $n \\in \\mathbb{N}^*$."
+            "L'assertion est FAUSSE. Pour exhiber un contre-exemple, considérons la fonction $f : x \\mapsto x^3$, qui est dérivable sur $\\mathbb{R}$ avec $f'(x) = 3x^2$.",
+            "En $a = 0$, on a bien $f'(0) = 0$ (et $f(0) = 0$).",
+            "Or, pour tout $x < 0$, $f(x) = x^3 < 0 = f(0)$, et pour tout $x > 0$, $f(x) = x^3 > 0 = f(0)$.",
+            "Dans tout voisinage ouvert de $0$, $f$ prend des valeurs strictement inférieures et strictement supérieures à $f(0)$, donc $f$ n'admet ni minimum local ni maximum local en $0$."
           ],
           "intrus": [
-            "On intègre par parties en posant $u(x) = \\sin(x)$ et $v'(x) = \\sin(x)$, ce qui donne directement $\\int_0^{n\\pi} \\sin^2(x)\\,dx = 0$.",
-            "Comme $\\sin(n\\pi) = 0$, la fonction $\\sin^2$ est impaire et son intégrale sur $[0, n\\pi]$ est nulle."
+            "L'assertion est VRAIE d'après le théorème de Fermat sur les extrema locaux.",
+            "Si $f'(a) = 0$ et $f''(a) = 0$, alors $f$ admet nécessairement un maximum local en $a$."
           ],
-          "correction_complete": "L'affirmation est **VRAIE**.\n\nPour tout $x \\in \\mathbb{R}$, la formule de duplication $\\cos(2x) = 1 - 2\\sin^2(x)$ donne :\n$$\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$$\n\nEn intégrant sur $[0, n\\pi]$ avec $n \\in \\mathbb{N}^*$ :\n$$\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{1}{2}\\left[x - \\frac{\\sin(2x)}{2}\\right]_0^{n\\pi} = \\frac{1}{2}\\left(n\\pi - \\frac{\\sin(2n\\pi)}{2} - 0\\right) = \\frac{n\\pi}{2}$$\ncar $\\sin(2n\\pi) = 0$ pour tout entier $n$."
+          "correction_complete": "L'assertion est **FAUSSE**.\n\nLa condition $f'(a) = 0$ est une condition *nécessaire* pour qu'une fonction dérivable admette un extremum local en $a$, mais elle n'est pas *suffisante*.\n\n**Contre-exemple :** Soit $f : \\mathbb{R} \\to \\mathbb{R}$ définie par $f(x) = x^3$.\n- $f$ est dérivable sur $\\mathbb{R}$ et $f'(x) = 3x^2$, donc $f'(0) = 0$.\n- Pourtant, $f$ est strictement croissante sur $\\mathbb{R}$ : pour tout $x < 0$, $f(x) < f(0)$, et pour tout $x > 0$, $f(x) > f(0)$.\nAinsi, $f$ n'admet ni minimum local ni maximum local en $0$."
         },
         {
           "id": "q2",
-          "enonce": "Affirmation 2 : Pour tout $n \\in \\mathbb{N}^*$, on pose $I_n = \\int_0^1 \\frac{x^n}{1+x^2}\\,dx$. La série $\\sum_{n \\ge 1} I_n$ est convergente.",
-          "indice": "Encadrer $\\frac{x^n}{1+x^2}$ sur $[0, 1]$ et comparer $I_n$ à $\\frac{1}{n+1}$, puis conclure sur la série.",
+          "enonce": "Assertion 2. Soit $n \\in \\mathbb{N}$. $\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{n\\pi}{2}$.",
+          "indice": "Utiliser la relation de linéarisation $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$ et vérifier aussi le cas $n = 0$.",
           "etapes_ordonnees": [
-            "L'affirmation est FAUSSE. Pour tout $x \\in [0, 1]$, on a $1 \\le 1 + x^2 \\le 2$, donc $\\frac{x^n}{2} \\le \\frac{x^n}{1+x^2}$.",
-            "Par croissance de l'intégrale sur $[0, 1]$, on obtient $I_n \\ge \\frac{1}{2}\\int_0^1 x^n\\,dx = \\frac{1}{2(n+1)}$ pour tout $n \\ge 1$.",
-            "Or la série de terme général $\\frac{1}{2(n+1)}$ est divergente (par comparaison avec la série harmonique $\\sum \\frac{1}{n}$).",
-            "Par le théorème de comparaison pour les séries à termes positifs ($I_n \\ge 0$), la série $\\sum_{n \\ge 1} I_n$ diverge."
+            "L'assertion est VRAIE. Pour $n = 0$, les deux membres valent $0$, donc l'égalité est vérifiée.",
+            "Pour tout $x \\in \\mathbb{R}$, on linéarise l'intégrande : $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$.",
+            "Par linéarité de l'intégrale, $\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{1}{2}\\left[x - \\frac{\\sin(2x)}{2}\\right]_0^{n\\pi}$.",
+            "Comme $\\sin(2n\\pi) = \\sin(0) = 0$, on obtient $\\frac{1}{2}(n\\pi - 0) = \\frac{n\\pi}{2}$ pour tout $n \\in \\mathbb{N}$."
           ],
           "intrus": [
-            "Comme $\\lim_{n \\to +\\infty} I_n = 0$ par le théorème de convergence dominée, la série $\\sum_{n \\ge 1} I_n$ converge.",
-            "Sur $[0, 1]$, on a $I_n \\le \\int_0^1 x^n\\,dx = \\frac{1}{n+1}$, ce qui suffit pour conclure que la série converge."
+            "On intègre par parties en posant $u(x) = \\sin(x)$ et $v'(x) = \\sin(x)$, ce qui donne $\\int_0^{n\\pi} \\sin^2(x)\\,dx = 0$.",
+            "L'égalité est fausse pour $n = 0$ car l'intégrale vaut $1$."
           ],
-          "correction_complete": "L'affirmation est **FAUSSE**.\n\nPour tout $n \\in \\mathbb{N}^*$ et tout $x \\in [0, 1]$, on a $0 \\le x^2 \\le 1$, donc $1 \\le 1 + x^2 \\le 2$. Ainsi :\n$$\\frac{x^n}{2} \\le \\frac{x^n}{1 + x^2}$$\n\nEn intégrant sur $[0, 1]$ :\n$$I_n \\ge \\frac{1}{2}\\int_0^1 x^n\\,dx = \\frac{1}{2(n+1)}$$\n\nLa série harmonique $\\sum_{n \\ge 1} \\frac{1}{n+1}$ étant divergente et les termes étant positifs, le critère de comparaison assure que la série $\\sum_{n \\ge 1} I_n$ est **divergente**."
+          "correction_complete": "L'assertion est **VRAIE**.\n\nPour tout $x \\in \\mathbb{R}$, la formule de duplication $\\cos(2x) = 1 - 2\\sin^2(x)$ donne :\n$$\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$$\nEn intégrant sur $[0, n\\pi]$ pour $n \\in \\mathbb{N}$ (y compris $n = 0$) :\n$$\\int_0^{n\\pi} \\sin^2(x)\\,dx = \\frac{1}{2}\\left[x - \\frac{\\sin(2x)}{2}\\right]_0^{n\\pi} = \\frac{1}{2}\\left(n\\pi - \\frac{\\sin(2n\\pi)}{2}\\right) = \\frac{n\\pi}{2}$$\ncar $\\sin(2n\\pi) = 0$."
         },
         {
           "id": "q3",
-          "enonce": "Affirmation 3 : Pour tout entier $n \\ge 2$ et tout entier $a$ premier avec $n$, on a $a^{n-1} \\equiv 1 \\pmod{n}$.",
-          "indice": "Tester l'affirmation sur un entier composé $n$, par exemple $n = 4$ ou $n = 6$, et penser au théorème d'Euler qui fait intervenir $\\varphi(n)$.",
+          "enonce": "Assertion 3. Soit $t$ un réel différent de $1$. Dans le plan complexe, on note $A$ le point d'affixe $t$, $B$ le point d'affixe $1$, et $C$ le point d'affixe $1 + i(1 - t)$. Le triangle $ABC$ est isocèle et rectangle.",
+          "indice": "Calculer le quotient complexe $\\frac{z_C - z_B}{z_A - z_B}$ et interpréter son module et son argument.",
           "etapes_ordonnees": [
-            "L'affirmation est FAUSSE. Le résultat vrai en général est le théorème d'Euler : $a^{\\varphi(n)} \\equiv 1 \\pmod{n}$ lorsque $\\gcd(a, n) = 1$.",
-            "Pour exhiber un contre-exemple, choisissons $n = 4$ et $a = 3$, qui vérifient bien $\\gcd(3, 4) = 1$.",
-            "On calcule $a^{n-1} = 3^3 = 27$. Or $27 = 6 \\times 4 + 3 \\equiv 3 \\pmod{4}$.",
-            "Comme $3 \\not\\equiv 1 \\pmod{4}$, la congruence $a^{n-1} \\equiv 1 \\pmod{n}$ est en défaut pour $n = 4$ et $a = 3$."
+            "L'assertion est VRAIE. Comme $t \\neq 1$, les points $A$ et $B$ sont distincts ($z_A - z_B = t - 1 \\neq 0$).",
+            "On calcule le quotient $\\frac{z_C - z_B}{z_A - z_B} = \\frac{1 + i(1 - t) - 1}{t - 1} = \\frac{i(1 - t)}{t - 1} = -i$.",
+            "En prenant le module, $\\frac{BC}{BA} = |-i| = 1$, donc $BC = BA$ : le triangle $ABC$ est isocèle en $B$.",
+            "En prenant l'argument, $(\\overrightarrow{BA}, \\overrightarrow{BC}) \\equiv \\arg(-i) \\equiv -\\frac{\\pi}{2} \\pmod{2\\pi}$, donc $(BA) \\perp (BC)$ : le triangle $ABC$ est rectangle isocèle en $B$."
           ],
           "intrus": [
-            "L'affirmation est VRAIE d'après le petit théorème de Fermat généralisé à tout anneau $\\mathbb{Z}/n\\mathbb{Z}$."
+            "On a $\\frac{z_C - z_A}{z_B - z_A} = i$, donc le triangle est rectangle isocèle en $A$.",
+            "Comme $t$ est quelconque, les longueurs $AB$ et $BC$ sont différentes en général."
           ],
-          "correction_complete": "L'affirmation est **FAUSSE**.\n\nLe petit théorème de Fermat s'applique lorsque $n$ est **premier** (auquel cas $\\varphi(n) = n - 1$). Pour $n$ composé, le théorème d'Euler donne $a^{\\varphi(n)} \\equiv 1 \\pmod{n}$, mais pas nécessairement $a^{n-1} \\equiv 1 \\pmod{n}$.\n\n**Contre-exemple :** Prenons $n = 4$ et $a = 3$. On a $\\gcd(3, 4) = 1$, mais :\n$$3^{4-1} = 3^3 = 27 \\equiv 3 \\not\\equiv 1 \\pmod{4}$$"
+          "correction_complete": "L'assertion est **VRAIE**.\n\nNotons $z_A = t$, $z_B = 1$ et $z_C = 1 + i(1 - t)$. Comme $t \\neq 1$, $z_A - z_B = t - 1 \\neq 0$. On calcule :\n$$\\frac{z_C - z_B}{z_A - z_B} = \\frac{i(1 - t)}{t - 1} = -i$$\nOn en déduit simultanément :\n- $\\frac{BC}{BA} = |-i| = 1$, soit $BC = BA$ ;\n- $(\\overrightarrow{BA}, \\overrightarrow{BC}) \\equiv \\arg(-i) \\equiv -\\frac{\\pi}{2} \\pmod{2\\pi}$.\n\nLe triangle $ABC$ est donc **isocèle et rectangle en $B$**."
+        },
+        {
+          "id": "q4",
+          "enonce": "Assertion 4. On désigne par $\\mathbb{R}[X]$ le $\\mathbb{R}$-espace vectoriel des polynômes à coefficients réels. Si $P \\in \\mathbb{R}[X]$ est de degré impair, alors il existe $x \\in \\mathbb{R}$ tel que $P(x) = 0$.",
+          "indice": "Étudier les limites de $P(x)$ en $+\\infty$ et $-\\infty$, puis appliquer le théorème des valeurs intermédiaires.",
+          "etapes_ordonnees": [
+            "L'assertion est VRAIE. Soit $P(X) = a_n X^n + \\dots + a_0$ avec $n = \\deg(P)$ impair et $a_n \\neq 0$.",
+            "En factorisant par le terme dominant, $P(x) \\sim a_n x^n$ en $\\pm\\infty$. Comme $n$ est impair, $x^n$ tend vers $+\\infty$ en $+\\infty$ et vers $-\\infty$ en $-\\infty$.",
+            "Ainsi, $\\lim_{x \\to -\\infty} P(x)$ et $\\lim_{x \\to +\\infty} P(x)$ sont infinies et de signes contraires (selon le signe de $a_n$).",
+            "Il existe donc $u < v$ tels que $P(u)P(v) < 0$. La fonction polynomiale $P$ étant continue sur $[u, v]$, le théorème des valeurs intermédiaires fournit $x \\in ]u, v[$ tel que $P(x) = 0$."
+          ],
+          "intrus": [
+            "Par le théorème de d'Alembert-Gauss, tout polynôme de $\\mathbb{R}[X]$ admet au moins une racine réelle.",
+            "Si $P$ est de degré impair, son polynôme dérivé $P'$ s'annule en un réel $x$, donc $P(x) = 0$."
+          ],
+          "correction_complete": "L'assertion est **VRAIE**.\n\nÉcrivons $P(X) = \\sum_{k=0}^{n} a_k X^k$ avec $n = \\deg(P)$ impair et $a_n \\neq 0$.\n\nComme $P(x) = a_n x^n\\left(1 + \\sum_{k=0}^{n-1} \\frac{a_k}{a_n} x^{k-n}\\right)$ et que $n$ est impair :\n- Si $a_n > 0$, $\\lim_{-\\infty} P = -\\infty$ et $\\lim_{+\\infty} P = +\\infty$.\n- Si $a_n < 0$, $\\lim_{-\\infty} P = +\\infty$ et $\\lim_{+\\infty} P = -\\infty$.\n\nDans les deux cas, il existe $u < v$ tels que $P(u)$ et $P(v)$ soient de signes opposés. Comme $P$ est continue sur $\\mathbb{R}$, le **théorème des valeurs intermédiaires** assure l'existence d'au moins un réel $x \\in ]u, v[$ tel que $P(x) = 0$."
+        },
+        {
+          "id": "q5",
+          "enonce": "Assertion 5. On désigne par $\\mathbb{R}_1[X]$ le $\\mathbb{R}$-espace vectoriel des polynômes réels de degré au plus $1$. L'application $\\phi : \\mathbb{R}_1[X] \\times \\mathbb{R}_1[X] \\to \\mathbb{R}$ définie par $\\phi(P, Q) = P(0)Q(0) + P(1)Q(1)$ est un produit scalaire.",
+          "indice": "Vérifier les 4 propriétés : bilinéarité, symétrie, positivité et caractère défini ($\\phi(P, P) = 0 \\implies P = 0$ en utilisant $\\deg P \\le 1$).",
+          "etapes_ordonnees": [
+            "L'assertion est VRAIE. L'application $\\phi$ est clairement symétrique ($\\phi(P, Q) = \\phi(Q, P)$) et bilinéaire par linéarité de l'évaluation en $0$ et en $1$.",
+            "Pour tout $P \\in \\mathbb{R}_1[X]$, $\\phi(P, P) = P(0)^2 + P(1)^2 \\ge 0$, donc $\\phi$ est positive.",
+            "Si $\\phi(P, P) = 0$, alors $P(0)^2 + P(1)^2 = 0$, d'où $P(0) = 0$ et $P(1) = 0$.",
+            "Or $P$ est de degré au plus $1$ et admet au moins deux racines distinctes ($0$ et $1$) : c'est donc le polynôme nul $P = 0$. Ainsi $\\phi$ est définie positive."
+          ],
+          "intrus": [
+            "L'assertion est FAUSSE car $P(X) = X(X-1)$ vérifie $\\phi(P, P) = 0$ tout en étant non nul.",
+            "Il manque l'inégalité de Cauchy-Schwarz pour que $\\phi$ soit un produit scalaire."
+          ],
+          "correction_complete": "L'assertion est **VRAIE**.\n\n1. **Symétrie :** $\\phi(Q, P) = Q(0)P(0) + Q(1)P(1) = \\phi(P, Q)$.\n2. **Bilinéarité :** Pour $\\lambda, \\mu \\in \\mathbb{R}$ et $P_1, P_2, Q \\in \\mathbb{R}_1[X]$, $(\\lambda P_1 + \\mu P_2)(a) = \\lambda P_1(a) + \\mu P_2(a)$ pour $a \\in \\{0, 1\\}$, donc $\\phi$ est linéaire à gauche (et à droite par symétrie).\n3. **Positivité :** $\\phi(P, P) = P(0)^2 + P(1)^2 \\ge 0$.\n4. **Caractère défini :** Si $\\phi(P, P) = 0$, alors $P(0) = P(1) = 0$. Un polynôme de degré $\\le 1$ ayant $2$ racines distinctes est nécessairement le polynôme nul ($P = 0$).\n\nDonc $\\phi$ est bien un produit scalaire sur $\\mathbb{R}_1[X]$."
+        },
+        {
+          "id": "q6",
+          "enonce": "Assertion 6. Soit $n \\ge 2$ un entier. Soient $\\omega_0, \\dots, \\omega_{n-1} \\in \\mathbb{C}$ les $n$ racines $n$-ièmes de l'unité, et soit $p \\in \\llbracket 1, n - 1 \\rrbracket$. Alors $\\sum_{k=0}^{n-1} \\omega_k^p = 0$.",
+          "indice": "Écrire $\\omega_k = \\omega^k$ avec $\\omega = e^{2i\\pi/n}$, puis reconnaître une somme géométrique de raison $\\omega^p \\neq 1$.",
+          "etapes_ordonnees": [
+            "L'assertion est VRAIE. Les $n$ racines $n$-ièmes de l'unité sont les $\\omega_k = e^{2ik\\pi/n} = \\omega^k$ pour $k \\in \\llbracket 0, n-1 \\rrbracket$, où $\\omega = e^{2i\\pi/n}$.",
+            "On réécrit la somme : $\\sum_{k=0}^{n-1} \\omega_k^p = \\sum_{k=0}^{n-1} (\\omega^p)^k$.",
+            "Comme $1 \\le p \\le n - 1$, on a $0 < \\frac{2p\\pi}{n} < 2\\pi$, donc la raison $\\omega^p = e^{2ip\\pi/n}$ est différente de $1$.",
+            "Par la formule des sommes géométriques, $\\sum_{k=0}^{n-1} (\\omega^p)^k = \\frac{1 - (\\omega^p)^n}{1 - \\omega^p} = \\frac{1 - (\\omega^n)^p}{1 - \\omega^p} = \\frac{1 - 1^p}{1 - \\omega^p} = 0$."
+          ],
+          "intrus": [
+            "On utilise la formule de Viète : la somme vaut $(-1)^p$ fois le coefficient de $X^{n-p}$ dans $X^n - 1$, qui vaut $1$.",
+            "Comme $\\omega_0 = 1$, la somme vaut au moins $1$ et ne peut pas être nulle."
+          ],
+          "correction_complete": "L'assertion est **VRAIE**.\n\nEn posant $\\omega = e^{2i\\pi/n}$, les racines $n$-ièmes de l'unité sont $\\omega_k = \\omega^k$ pour $k \\in \\llbracket 0, n-1 \\rrbracket$. Ainsi :\n$$\\sum_{k=0}^{n-1} \\omega_k^p = \\sum_{k=0}^{n-1} (\\omega^p)^k$$\nComme $p \\in \\llbracket 1, n-1 \\rrbracket$, on a $\\omega^p = e^{2ip\\pi/n} \\neq 1$ (car $n \\nmid p$). La somme des termes d'une suite géométrique donne :\n$$\\sum_{k=0}^{n-1} (\\omega^p)^k = \\frac{1 - (\\omega^p)^n}{1 - \\omega^p} = \\frac{1 - (\\omega^n)^p}{1 - \\omega^p} = \\frac{1 - 1}{1 - \\omega^p} = 0$$"
+        },
+        {
+          "id": "q7",
+          "enonce": "Assertion 7. L'équation différentielle $\\forall x \\in \\mathbb{R},\\ (1 - x)y'(x) + y(x) = 0$ admet au moins une solution définie sur $\\mathbb{R}$ autre que la fonction nulle.",
+          "indice": "Tester une fonction affine simple comme $y(x) = 1 - x$, ou résoudre d'abord sur $]-\\infty, 1[$ et $]1, +\\infty[$ puis vérifier le recollement en $1$.",
+          "etapes_ordonnees": [
+            "L'assertion est VRAIE. Considérons la fonction $y : \\mathbb{R} \\to \\mathbb{R}$ définie par $y(x) = 1 - x$.",
+            "La fonction $y$ est dérivable sur $\\mathbb{R}$ tout entier et sa dérivée est $y'(x) = -1$ pour tout $x \\in \\mathbb{R}$.",
+            "Pour tout $x \\in \\mathbb{R}$, on a $(1 - x)y'(x) + y(x) = (1 - x)(-1) + (1 - x) = 0$.",
+            "De plus $y(0) = 1 \\neq 0$, donc $y$ est bien une solution non nulle définie (et dérivable) sur $\\mathbb{R}$."
+          ],
+          "intrus": [
+            "L'assertion est FAUSSE : sur $]1, +\\infty[$, les solutions sont de la forme $\\frac{\\lambda}{1 - x}$, qui ne se prolongent en $1$ que si $\\lambda = 0$.",
+            "D'après le théorème de Cauchy-Lipschitz, il y a une unique solution sur $\\mathbb{R}$ passant par $(1, 0)$, qui est nécessairement la fonction nulle."
+          ],
+          "correction_complete": "L'assertion est **VRAIE**.\n\nL'équation $(1 - x)y'(x) + y(x) = 0$ n'est pas résolue en $y'$ au point $x = 1$ (coefficient dominant nul), ce qui permet l'existence de solutions non nulles passant par $(1, 0)$.\n\nEn effet, posons $y(x) = 1 - x$ pour tout $x \\in \\mathbb{R}$.\n- $y$ est dérivable sur $\\mathbb{R}$ et $y'(x) = -1$.\n- Pour tout $x \\in \\mathbb{R}$ : $(1 - x)y'(x) + y(x) = -(1 - x) + (1 - x) = 0$.\n- $y(0) = 1 \\neq 0$.\n\n*(Remarque : plus généralement, l'ensemble des solutions sur $\\mathbb{R}$ est la droite vectorielle $\\{x \\mapsto C(1 - x) \\mid C \\in \\mathbb{R}\\}$.)*"
         }
       ]
     },
     {
       "id": "ex2",
-      "titre": "Exercice 2 : Réduction d'endomorphismes",
-      "contexte": "Soit $E$ un $\\mathbb{R}$-espace vectoriel de dimension finie $d \\ge 1$ et $u \\in \\mathcal{L}(E)$ un endomorphisme de $E$.",
+      "titre": "Exercice 2 : Une suite d'intégrales",
+      "contexte": "On étudie la suite $(I_n)_{n \\in \\mathbb{N}}$ définie par $I_0 = 1$ et, pour $n \\ge 1$, $I_n = \\int_0^1 \\frac{dx}{\\prod_{k=1}^n (x + k)} = \\int_0^1 \\frac{dx}{(x+1)(x+2)\\cdots(x+n)}$.",
       "questions": [
         {
-          "id": "q4",
-          "enonce": "On suppose que $u^2 - 3u + 2\\,\\mathrm{id}_E = 0$. Démontrer que $u$ est diagonalisable.",
-          "indice": "Identifier un polynôme annulateur de $u$ et vérifier s'il est scindé à racines simples sur $\\mathbb{R}$.",
+          "id": "q1",
+          "enonce": "1. Rappeler le développement en série entière de la fonction exponentielle en précisant son rayon de convergence.",
+          "indice": "Utiliser le critère de d'Alembert sur $a_n = \\frac{1}{n!}$ et rappeler la formule de Taylor-reste intégral ou de Taylor-Lagrange.",
           "etapes_ordonnees": [
-            "Le polynôme $P(X) = X^2 - 3X + 2$ est un polynôme annulateur de $u$ puisque $P(u) = 0$.",
-            "On factorise $P(X)$ dans $\\mathbb{R}[X]$ : $P(X) = (X - 1)(X - 2)$.",
-            "Le polynôme $P$ est donc scindé sur $\\mathbb{R}$ et ses racines $1$ et $2$ sont simples (distinctes).",
-            "D'après le critère de diagonalisabilité par polynôme annulateur (ou le lemme des noyaux : $E = \\ker(u - \\mathrm{id}_E) \\oplus \\ker(u - 2\\,\\mathrm{id}_E)$), $u$ est diagonalisable."
+            "Pour tout $x \\in \\mathbb{R}$, on considère la série entière $\\sum_{n \\ge 0} \\frac{x^n}{n!}$ de terme général $a_n x^n$ avec $a_n = \\frac{1}{n!} > 0$.",
+            "On applique la règle de d'Alembert : $\\frac{a_{n+1}}{a_n} = \\frac{n!}{(n+1)!} = \\frac{1}{n+1} \\xrightarrow[n\\to+\\infty]{} 0$, donc le rayon de convergence est $R = +\\infty$.",
+            "Pour tout $x \\in \\mathbb{R}$, l'inégalité de Taylor-Lagrange donne $\\left|\\exp(x) - \\sum_{k=0}^n \\frac{x^k}{k!}\\right| \\le \\frac{|x|^{n+1}}{(n+1)!} e^{|x|} \\xrightarrow[n\\to+\\infty]{} 0$.",
+            "On en conclut que pour tout $x \\in \\mathbb{R}$ (et même $x \\in \\mathbb{C}$), $\\exp(x) = \\sum_{n=0}^{+\\infty} \\frac{x^n}{n!}$ avec $R = +\\infty$."
           ],
           "intrus": [
-            "On calcule le polynôme caractéristique $\\chi_u(X) = X^2 - 3X + 2$, ce qui prouve que $\\dim E = 2$.",
-            "Comme $u^2 - 3u + 2\\,\\mathrm{id}_E = 0$, $0$ est valeur propre de $u$."
+            "Par la règle de Cauchy, $\\sqrt[n]{n!} \\to 1$, donc le rayon de convergence vaut $R = 1$.",
+            "Le développement $\\exp(x) = \\sum_{n=0}^{+\\infty} \\frac{x^n}{n!}$ n'est valable que sur $]-1, 1[$."
           ],
-          "correction_complete": "Considérons le polynôme $P(X) = X^2 - 3X + 2 \\in \\mathbb{R}[X]$. Par hypothèse, $P(u) = u^2 - 3u + 2\\,\\mathrm{id}_E = 0$, donc $P$ est un polynôme annulateur de $u$.\n\nOr $P$ se factorise en :\n$$P(X) = (X - 1)(X - 2)$$\n\nAinsi, $P$ est scindé sur $\\mathbb{R}$ à racines simples ($1 \\neq 2$). Par le lemme des noyaux :\n$$E = \\ker(u - \\mathrm{id}_E) \\oplus \\ker(u - 2\\,\\mathrm{id}_E)$$\nChaque sous-espace propre (éventuellement réduit à $\\{0\\}$ si une des valeurs $1$ ou $2$ n'est pas valeur propre) est en somme directe et leur somme vaut $E$, donc $u$ est **diagonalisable**."
+          "correction_complete": "La série entière $\\sum_{n \\ge 0} \\frac{x^n}{n!}$ a pour coefficients $a_n = \\frac{1}{n!} > 0$. Comme $\\frac{a_{n+1}}{a_n} = \\frac{1}{n+1} \\to 0$, son rayon de convergence est **$R = +\\infty$**.\n\nPar l'inégalité de Taylor-Lagrange sur $[0, x]$ (ou $[x, 0]$), le reste d'ordre $n$ est majoré par $\\frac{|x|^{n+1}}{(n+1)!} e^{|x|} \\xrightarrow[n\\to+\\infty]{} 0$. Ainsi :\n$$\\forall x \\in \\mathbb{R},\\quad \\exp(x) = \\sum_{n=0}^{+\\infty} \\frac{x^n}{n!}$$"
+        },
+        {
+          "id": "q2",
+          "enonce": "2. (a)-(c) Calculer $I_1$, décomposer $\\frac{1}{(x+1)(x+2)}$ en éléments simples sur $[0, 1]$, puis calculer $I_2$.",
+          "indice": "Pour $I_2$, chercher $a, b \\in \\mathbb{R}$ tels que $\\frac{1}{(x+1)(x+2)} = \\frac{a}{x+1} + \\frac{b}{x+2}$ en évaluant en $x = -1$ et $x = -2$ (ou par mise au même dénominateur).",
+          "etapes_ordonnees": [
+            "Pour $n = 1$, $I_1 = \\int_0^1 \\frac{dx}{x+1} = \\big[\\ln(x+1)\\big]_0^1 = \\ln(2) - \\ln(1) = \\ln(2)$.",
+            "Pour la décomposition en éléments simples, $\\frac{a}{x+1} + \\frac{b}{x+2} = \\frac{(a+b)x + (2a+b)}{(x+1)(x+2)}$ ; par identification avec $1$, on obtient $a + b = 0$ et $2a + b = 1$, soit $a = 1$ et $b = -1$.",
+            "Ainsi, pour tout $x \\in [0, 1]$, $\\frac{1}{(x+1)(x+2)} = \\frac{1}{x+1} - \\frac{1}{x+2}$.",
+            "On intègre : $I_2 = \\int_0^1 \\left(\\frac{1}{x+1} - \\frac{1}{x+2}\\right)dx = \\left[\\ln\\left(\\frac{x+1}{x+2}\\right)\\right]_0^1 = \\ln\\left(\\frac{2}{3}\\right) - \\ln\\left(\\frac{1}{2}\\right) = \\ln\\left(\\frac{4}{3}\\right)$."
+          ],
+          "intrus": [
+            "On obtient $a = 1$ et $b = 1$, ce qui donne $I_2 = \\ln(2) + \\ln(3/2) = \\ln(3)$.",
+            "Par intégration par parties, $I_1 = \\left[\\frac{1}{(x+1)^2}\\right]_0^1 = -\\frac{3}{4}$."
+          ],
+          "correction_complete": "- **Calcul de $I_1$ :**\n$$I_1 = \\int_0^1 \\frac{dx}{x+1} = \\big[\\ln(x+1)\\big]_0^1 = \\ln(2)$$\n- **Décomposition :** Pour tout $x \\in [0, 1]$,\n$$\\frac{1}{(x+1)(x+2)} = \\frac{1}{x+1} - \\frac{1}{x+2}$$\n- **Calcul de $I_2$ :**\n$$I_2 = \\int_0^1 \\left(\\frac{1}{x+1} - \\frac{1}{x+2}\\right)dx = \\big[\\ln(x+1) - \\ln(x+2)\\big]_0^1 = \\ln\\left(\\frac{2}{3}\\right) - \\ln\\left(\\frac{1}{2}\\right) = \\ln\\left(\\frac{4}{3}\\right)$$"
+        },
+        {
+          "id": "q3",
+          "enonce": "3. (a)-(b) Établir que $\\forall n \\in \\mathbb{N},\\ \\frac{1}{(n+1)!} \\le I_n \\le \\frac{1}{n!}$, en déduire la convergence de $\\sum I_n$ et trouver $\\alpha \\in \\mathbb{R}$ tel que $\\alpha - 1 \\le \\sum_{n=0}^{+\\infty} I_n \\le \\alpha$.",
+          "indice": "Pour $x \\in [0, 1]$ et $k \\in \\llbracket 1, n \\rrbracket$, encadrer $x + k$ entre $k$ et $k + 1$, puis sommer l'encadrement de $I_n$ pour $n \\ge 0$.",
+          "etapes_ordonnees": [
+            "Pour $n = 0$, $\\frac{1}{1!} \\le I_0 = 1 \\le \\frac{1}{0!}$ est vrai. Pour $n \\ge 1$ et $x \\in [0, 1]$, on a $k \\le x + k \\le k + 1$ pour tout $k \\in \\llbracket 1, n \\rrbracket$.",
+            "En faisant le produit puis en passant à l'inverse (positivité), $\\frac{1}{(n+1)!} \\le \\frac{1}{\\prod_{k=1}^n (x+k)} \\le \\frac{1}{n!}$, puis en intégrant sur $[0, 1]$ : $\\frac{1}{(n+1)!} \\le I_n \\le \\frac{1}{n!}$.",
+            "Comme $0 \\le I_n \\le \\frac{1}{n!}$ et que $\\sum_{n \\ge 0} \\frac{1}{n!} = e$ converge, le critère de comparaison des séries à termes positifs assure que $\\sum_{n \\ge 0} I_n$ converge.",
+            "En sommant l'encadrement pour $n \\ge 0$, $\\sum_{n=0}^{+\\infty} \\frac{1}{(n+1)!} = e - 1 \\le \\sum_{n=0}^{+\\infty} I_n \\le \\sum_{n=0}^{+\\infty} \\frac{1}{n!} = e$, ce qui convient avec $\\alpha = e$."
+          ],
+          "intrus": [
+            "On a $\\sum_{n=0}^{+\\infty} \\frac{1}{(n+1)!} = e$, donc $\\alpha = e + 1$.",
+            "Comme $I_n \\to 0$, la série $\\sum I_n$ converge nécessairement sans avoir besoin de majoration."
+          ],
+          "correction_complete": "- **Encadrement :** Pour $n = 0$, $1 \\le I_0 \\le 1$. Pour $n \\ge 1$ et $x \\in [0, 1]$, on a $k \\le x + k \\le k + 1$, donc par produit :\n$$n! \\le \\prod_{k=1}^n (x+k) \\le (n+1)! \\implies \\frac{1}{(n+1)!} \\le \\frac{1}{\\prod_{k=1}^n (x+k)} \\le \\frac{1}{n!}$$\nEn intégrant sur $[0, 1]$ (longueur $1$), il vient $\\frac{1}{(n+1)!} \\le I_n \\le \\frac{1}{n!}$.\n- **Convergence et encadrement de la somme :** Les séries $\\sum \\frac{1}{n!}$ et $\\sum \\frac{1}{(n+1)!}$ convergent (de sommes respectives $e$ et $e - 1$). Par comparaison à termes positifs, $\\sum I_n$ converge et :\n$$e - 1 \\le \\sum_{n=0}^{+\\infty} I_n \\le e$$\nOn peut donc prendre **$\\alpha = e$**."
+        },
+        {
+          "id": "q4",
+          "enonce": "4. (a)-(b) Justifier que $\\forall t \\in [0, 1]$, $1 + t \\le \\exp(t)$, puis établir que $t - t^2 \\le \\ln(1+t)$ et $\\exp(t - t^2) \\le 1 + t$.",
+          "indice": "Pour $t - t^2 \\le \\ln(1+t)$, étudier les variations de $g(t) = \\ln(1+t) - (t - t^2)$ sur $[0, 1]$ en calculant $g'(t)$.",
+          "etapes_ordonnees": [
+            "La fonction $\\exp$ étant convexe sur $\\mathbb{R}$, sa courbe est au-dessus de sa tangente en $0$ d'équation $y = 1 + t$, d'où $1 + t \\le \\exp(t)$ pour tout $t \\in [0, 1]$.",
+            "Posons $g(t) = \\ln(1+t) - t + t^2$ sur $[0, 1]$. Elle est dérivable et $g'(t) = \\frac{1}{1+t} - 1 + 2t = \\frac{t(1 + 2t)}{1+t}$.",
+            "Pour tout $t \\in [0, 1]$, $g'(t) \\ge 0$, donc $g$ est croissante sur $[0, 1]$ ; comme $g(0) = 0$, on a $g(t) \\ge 0$, soit $t - t^2 \\le \\ln(1+t)$.",
+            "Par croissance stricte de la fonction exponentielle sur $\\mathbb{R}$, on obtient $\\exp(t - t^2) \\le \\exp(\\ln(1+t)) = 1 + t$ pour tout $t \\in [0, 1]$."
+          ],
+          "intrus": [
+            "On applique le théorème de Rolle à $g$ sur $[0, 1]$ pour montrer que $g(t) \\ge 0$.",
+            "Pour $t \\in [0, 1]$, on a $\\ln(1+t) \\le t - \\frac{t^2}{2}$, ce qui prouve immédiatement que $t - t^2 \\le \\ln(1+t)$ sans étude de fonction."
+          ],
+          "correction_complete": "- **Inégalité $1 + t \\le \\exp(t)$ :** Par convexité de $\\exp$ sur $\\mathbb{R}$ (ou étude de $t \\mapsto e^t - 1 - t$ de dérivée $e^t - 1 \\ge 0$ sur $[0, 1]$), on a $1 + t \\le \\exp(t)$.\n- **Inégalité $t - t^2 \\le \\ln(1+t)$ :** Soit $g(t) = \\ln(1+t) - t + t^2$ sur $[0, 1]$. On a :\n$$g'(t) = \\frac{1}{1+t} - 1 + 2t = \\frac{1 - (1+t) + 2t(1+t)}{1+t} = \\frac{t(1 + 2t)}{1+t} \\ge 0$$\nDonc $g$ est croissante sur $[0, 1]$, et $g(t) \\ge g(0) = 0$, soit $t - t^2 \\le \\ln(1+t)$.\n- **Passage à l'exponentielle :** Par croissance de $\\exp$, $\\exp(t - t^2) \\le \\exp(\\ln(1+t)) = 1 + t$."
+        },
+        {
+          "id": "q5",
+          "enonce": "5. (a)-(c) On pose $H_n = \\sum_{k=1}^n \\frac{1}{k}$ et $S_n = \\sum_{k=1}^n \\frac{1}{k^2}$. Rappeler la définition et la CNS de convergence d'une série de Riemann, en déduire la convergence de $(S_n)$ et préciser $\\lim_{n\\to+\\infty} H_n$.",
+          "indice": "Une série de Riemann $\\sum \\frac{1}{n^\\alpha}$ converge ssi $\\alpha > 1$.",
+          "etapes_ordonnees": [
+            "Une série de Riemann est une série numérique de la forme $\\sum_{n \\ge 1} \\frac{1}{n^\\alpha}$ avec $\\alpha \\in \\mathbb{R}$ ; elle converge si et seulement si $\\alpha > 1$.",
+            "La suite $(S_n)_{n \\ge 1}$ est la suite des sommes partielles de la série de Riemann $\\sum_{k \\ge 1} \\frac{1}{k^2}$ (ici $\\alpha = 2 > 1$).",
+            "Cette série étant convergente, la suite $(S_n)_{n \\in \\mathbb{N}^*}$ converge (vers $\\frac{\\pi^2}{6}$).",
+            "La suite $(H_n)_{n \\ge 1}$ est la suite des sommes partielles de la série harmonique $\\sum_{k \\ge 1} \\frac{1}{k}$ ($\\alpha = 1 \\le 1$), qui est une série divergente à termes positifs : donc $\\lim_{n\\to+\\infty} H_n = +\\infty$."
+          ],
+          "intrus": [
+            "Une série de Riemann converge si et seulement si $\\alpha \\ge 1$, donc $(H_n)$ et $(S_n)$ convergent toutes les deux.",
+            "Comme $\\frac{1}{n} \\to 0$, la suite $(H_n)$ converge vers $0$."
+          ],
+          "correction_complete": "- **Séries de Riemann :** Ce sont les séries $\\sum_{n \\ge 1} \\frac{1}{n^\\alpha}$ ($\\alpha \\in \\mathbb{R}$). Elles convergent si et seulement si **$\\alpha > 1$**.\n- **Convergence de $(S_n)$ :** $S_n = \\sum_{k=1}^n \\frac{1}{k^2}$ correspond à $\\alpha = 2 > 1$, donc la série converge et la suite $(S_n)$ est **convergente**.\n- **Limite de $(H_n)$ :** $H_n = \\sum_{k=1}^n \\frac{1}{k}$ correspond à $\\alpha = 1$ (série harmonique, divergente). Les termes étant positifs, $(H_n)$ est croissante non majorée, donc :\n$$\\lim_{n\\to+\\infty} H_n = +\\infty$$"
+        },
+        {
+          "id": "q6",
+          "enonce": "6. (a)-(d) Établir que $\\frac{1 - \\exp(-H_n)}{n!H_n} \\le I_n \\le \\frac{1 - \\exp(-(H_n - S_n))}{n!(H_n - S_n)}$, puis en déduire que $I_n \\sim \\frac{1}{n! H_n}$.",
+          "indice": "Factoriser $\\prod_{k=1}^n (x+k) = n!\\prod_{k=1}^n (1 + \\frac{x}{k})$, appliquer la question 4 avec $t = \\frac{x}{k} \\in [0, 1]$, intégrer $x \\mapsto e^{-ax}$ sur $[0, 1]$, puis passer au quotient par $\\frac{1}{n!H_n}$.",
+          "etapes_ordonnees": [
+            "On factorise $\\prod_{k=1}^n (x+k) = n!\\prod_{k=1}^n \\left(1 + \\frac{x}{k}\\right)$. En appliquant la question 4 à $t = \\frac{x}{k} \\in [0, 1]$ et en multipliant les inégalités positives pour $k = 1, \\dots, n$, on obtient $n!\\exp(xH_n - x^2 S_n) \\le \\prod_{k=1}^n (x+k) \\le n!\\exp(xH_n)$.",
+            "On passe à l'inverse puis on utilise $x^2 \\le x$ sur $[0, 1]$ (donc $-xH_n + x^2 S_n \\le -x(H_n - S_n)$) : $\\frac{1}{n!}\\exp(-xH_n) \\le \\frac{1}{\\prod_{k=1}^n (x+k)} \\le \\frac{1}{n!}\\exp(-x(H_n - S_n))$.",
+            "On intègre sur $[0, 1]$ en notant que $\\int_0^1 e^{-ax}\\,dx = \\frac{1 - e^{-a}}{a}$ pour $a > 0$ (pour $n \\ge 2$, $H_n - S_n > 0$), ce qui donne $\\frac{1 - e^{-H_n}}{n!H_n} \\le I_n \\le \\frac{1 - e^{-(H_n - S_n)}}{n!(H_n - S_n)}$.",
+            "En multipliant par $n!H_n$, on obtient $1 - e^{-H_n} \\le n!H_n I_n \\le \\frac{H_n}{H_n - S_n}(1 - e^{-(H_n - S_n)})$. Comme $H_n \\to +\\infty$ et $(S_n)$ converge, les deux bornes tendent vers $1$, d'où $n!H_n I_n \\to 1$, soit $I_n \\sim \\frac{1}{n!H_n}$."
+          ],
+          "intrus": [
+            "Comme $\\int_0^1 e^{-ax}\\,dx = \\frac{e^{-a}}{a}$, on trouve directement $I_n \\sim \\frac{e^{-H_n}}{n!H_n}$.",
+            "Pour tout $x \\in [0, 1]$, $x^2 \\ge x$, ce qui inverse le sens de la majoration."
+          ],
+          "correction_complete": "1. On écrit $\\prod_{k=1}^n (x+k) = n!\\prod_{k=1}^n \\left(1 + \\frac{x}{k}\\right)$. D'après la question 4 avec $t = \\frac{x}{k} \\in [0, 1]$, $\\exp\\left(\\frac{x}{k} - \\frac{x^2}{k^2}\\right) \\le 1 + \\frac{x}{k} \\le \\exp\\left(\\frac{x}{k}\\right)$. Par produit :\n$$n!\\exp(xH_n - x^2 S_n) \\le \\prod_{k=1}^n (x+k) \\le n!\\exp(xH_n)$$\n2. En passant à l'inverse et en utilisant $x^2 \\le x$ sur $[0, 1]$ (donc $x^2 S_n - xH_n \\le x(S_n - H_n)$) :\n$$\\frac{1}{n!}\\exp(-xH_n) \\le \\frac{1}{\\prod_{k=1}^n (x+k)} \\le \\frac{1}{n!}\\exp(-x(H_n - S_n))$$\n3. En intégrant sur $[0, 1]$ (et $H_n - S_n > 0$ dès que $n \\ge 2$) :\n$$\\frac{1 - e^{-H_n}}{n!H_n} \\le I_n \\le \\frac{1 - e^{-(H_n - S_n)}}{n!(H_n - S_n)}$$\n4. Comme $H_n \\to +\\infty$ et $(S_n)$ est bornée, $H_n - S_n \\to +\\infty$ et $\\frac{H_n}{H_n - S_n} \\to 1$. Par le théorème des gendarmes, $n!H_n I_n \\to 1$, donc **$I_n \\sim \\frac{1}{n!H_n}$**."
+        },
+        {
+          "id": "q7",
+          "enonce": "7. (a)-(c) Pour $n \\ge 2$, on pose $u_n = H_n - \\ln(n)$. Montrer que $u_n = \\frac{1}{n} + \\sum_{k=1}^{n-1}\\left(\\frac{1}{k} - \\int_k^{k+1} \\frac{dt}{t}\\right)$, que $(u_n)_{n\\ge 2}$ converge, puis que $I_n \\sim \\frac{1}{n!\\ln(n)}$.",
+          "indice": "Utiliser la relation de Chasles pour $\\ln(n) = \\int_1^n \\frac{dt}{t} = \\sum_{k=1}^{n-1} \\int_k^{k+1} \\frac{dt}{t}$, puis montrer que $(u_n)$ est décroissante minorée par $0$.",
+          "etapes_ordonnees": [
+            "Par la relation de Chasles, $\\ln(n) = \\int_1^n \\frac{dt}{t} = \\sum_{k=1}^{n-1} \\int_k^{k+1} \\frac{dt}{t}$, d'où $u_n = \\sum_{k=1}^n \\frac{1}{k} - \\sum_{k=1}^{n-1} \\int_k^{k+1} \\frac{dt}{t} = \\frac{1}{n} + \\sum_{k=1}^{n-1}\\left(\\frac{1}{k} - \\int_k^{k+1}\\frac{dt}{t}\\right)$.",
+            "Pour tout $t \\in [k, k+1]$, $\\frac{1}{k+1} \\le \\frac{1}{t} \\le \\frac{1}{k}$, donc $0 \\le \\frac{1}{k} - \\int_k^{k+1}\\frac{dt}{t}$ : ainsi $u_n \\ge \\frac{1}{n} > 0$.",
+            "On calcule $u_{n+1} - u_n = \\frac{1}{n+1} - \\int_n^{n+1} \\frac{dt}{t} = \\int_n^{n+1} \\left(\\frac{1}{n+1} - \\frac{1}{t}\\right)dt \\le 0$, donc $(u_n)_{n \\ge 2}$ est décroissante et minorée par $0$ : elle converge vers un réel $\\gamma \\in \\mathbb{R}$.",
+            "Comme $H_n = \\ln(n) + u_n$ et $(u_n)$ converge, $\\frac{H_n}{\\ln(n)} = 1 + \\frac{u_n}{\\ln(n)} \\to 1$, donc $H_n \\sim \\ln(n)$ et par transitivité de l'équivalence, $I_n \\sim \\frac{1}{n!\\ln(n)}$."
+          ],
+          "intrus": [
+            "Comme $u_n$ converge vers $\\gamma \\neq 0$, on obtient $H_n \\sim \\gamma \\ln(n)$.",
+            "On a $u_{n+1} - u_n = \\frac{1}{n} - \\ln\\left(1 + \\frac{1}{n}\\right) \\ge 0$, donc $(u_n)$ est croissante."
+          ],
+          "correction_complete": "1. On écrit $\\ln(n) = \\int_1^n \\frac{dt}{t} = \\sum_{k=1}^{n-1} \\int_k^{k+1} \\frac{dt}{t}$, ce qui donne immédiatement :\n$$u_n = \\frac{1}{n} + \\sum_{k=1}^{n-1}\\left(\\frac{1}{k} - \\int_k^{k+1}\\frac{dt}{t}\\right)$$\n2. Sur $[k, k+1]$, $\\frac{1}{t} \\le \\frac{1}{k}$, donc chaque terme de la somme est positif ou nul et $u_n \\ge \\frac{1}{n} > 0$.\n3. De plus, $u_{n+1} - u_n = \\frac{1}{n+1} - \\int_n^{n+1} \\frac{dt}{t} \\le 0$ car $\\frac{1}{t} \\ge \\frac{1}{n+1}$ sur $[n, n+1]$. Décroissante et minorée par $0$, $(u_n)$ converge (vers la constante d'Euler $\\gamma$).\n4. Ainsi $\\frac{H_n}{\\ln(n)} = 1 + \\frac{u_n}{\\ln(n)} \\xrightarrow[n\\to+\\infty]{} 1$, soit $H_n \\sim \\ln(n)$, d'où :\n$$I_n \\sim \\frac{1}{n!\\ln(n)}$$"
         }
       ]
     }
